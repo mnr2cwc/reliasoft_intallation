@@ -13,7 +13,7 @@ dynamic = ["optional-dependencies"]
 packages = ["xfmea_rsdb"]
 py-modules = [
     "xfmea_project", "xfmea_standard", "xfmea_reader", "xfmea_jet",
-    "xfmea_write", "xfmea_add", "xfmea_effects",
+    "xfmea_write", "xfmea_add", "xfmea_effects", "xfmea_tester",
 ]
 
 [tool.setuptools.package-data]

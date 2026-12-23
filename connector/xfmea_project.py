@@ -1,4 +1,4 @@
-"""Project-level reads and copy-only edits for offline Standard FMEA test files."""
+"""Project-level reads and edits for offline Standard FMEA test files."""
 from contextlib import closing, contextmanager
 from copy import deepcopy
 import sys
@@ -81,10 +81,10 @@ def _assemble(project_id, analysis_rows, ordered_rows):
     return result
 
 
-def open_project(path, project_id, *, output=None):
-    """Persistent Windows session. Supply a new output filename to enable edits."""
+def open_project(path, project_id, *, output=None, in_place=False):
+    """Windows session. In-place edits require explicit commit. Copies save on clean exit."""
     from xfmea_rsdb import session
-    return session(path, project_id, output=output)
+    return session(path, project_id, output=output, in_place=in_place)
 
 
 def read_project(path, project_id):

@@ -2,7 +2,43 @@
 
 Open one project for a batch of reads, edits and inserts. The connector starts one 32-bit Windows PowerShell process and keeps one ReliaSoft `RSConnection` open until the Python `with` block ends. It uses the installed 2023 database component and your existing login. There is no need for a second Python installation, Java, VB.NET, an Access driver in 64-bit Python or additional Python packages.
 
-Use **closed, offline Standard FMEA test files** on a local drive that supports hard links, such as NTFS. This is an experimental integration with the installed database component. Keep production and shared repositories out of this workflow.
+Use **closed, offline Standard FMEA test files**. This is an experimental integration with the installed database component. Keep production and shared repositories out of this workflow. The separate copy workflow needs a local drive that supports hard links, such as NTFS.
+
+## Interactive tester with in-place editing
+
+Close the file in XFMEA first. From the repo root, run this command with your normal 64-bit Windows Python. You can also run [xfmea_tester.py](xfmea_tester.py) in your IDE and paste the database path when prompted. No pip install is needed.
+
+```powershell
+python .\connector\xfmea_tester.py "C:\Work\Test.rsr23" --project 1
+```
+
+The tester opens the selected file directly. **Save changes that file immediately.** Use a test database you can restore, especially for the first Windows test. To browse a temporary snapshot instead, add `--read-only`. The project ID defaults to 1. You can also set `DATABASE` and `PROJECT_ID` at the top of the script.
+
+| Key | Action |
+| --- | --- |
+| 1 | Show the hierarchy and record IDs. |
+| 2 | Choose a type and ID to read every supported field. |
+| 3 | Create a top-level item or choose a parent for a function, failure mode, effect or cause. |
+| 4 | Edit a record. Enter a field number or name, then a value. Repeat for additional fields. |
+| 5 | Check the displayed data against the open database, including pending changes. |
+| 6 | Roll back changes since the last save and continue. |
+| 7 | Commit in place, check the saved data and stay connected. |
+| 0 | Exit. If there are unsaved changes, confirm discard or return to the menu. |
+
+For example, press **4**, select **4** for Effect, enter its ID, enter `description` and the new text, then press Enter at the next field prompt. Use **7** to save, then **0** to close before opening the file in XFMEA. Use `:back` to cancel a form or `:clear` to clear an optional field.
+
+In-place Python calls use the same workflow.
+
+```python
+from xfmea_project import open_project
+
+with open_project(r"C:\Work\Test.rsr23", project_id=1, in_place=True) as project:
+    print(project.get("effect", 1))
+    project.update("effect", 1, description="Loss of cooling")
+    project.commit()
+```
+
+In-place mode requires an explicit commit. Leaving the block discards pending edits. Earlier saves remain in the selected file. Opening a writable RSDB session may update login metadata or create a local Backup directory independently of your edits.
 
 ## Verify the effect in XFMEA
 
@@ -18,7 +54,7 @@ This uses the installed ReliaSoft 2023 libraries to edit a fresh copy of `RSData
 
 If ReliaSoft is installed outside its default Program Files location, set `$env:XFMEA_API_DIR` to the trusted installed directory containing `RSDB.DLL` and `RSOfficeDataStructures.DLL`. Windows must allow the 32-bit Windows PowerShell script to run under your normal workplace policy.
 
-## Keep one connection open in Python
+## Keep one connection open and save to a new file
 
 Run your script from inside `connector` or add that folder to your IDE's Python source path. Alternatively, install the package once with `python -m pip install .\connector` from the repo root. Its default installation has no runtime pip dependencies. Running the included scripts from the repo skips the package build entirely.
 
@@ -44,10 +80,10 @@ with open_project(source, project_id=1, output=output) as project:
 print(output)
 ```
 
-- Omit `output` for a read-only session. RSDB opens a temporary snapshot, keeping connection metadata off the original.
+- Omit both `output` and `in_place` for a read-only session. RSDB opens a temporary snapshot, keeping connection metadata off the original.
 - `get(kind, id)` and `records()` return copies of cached records including pending edits. `refresh()` rereads the project on the same connection and checks it against the cache.
 - `update()` and `add()` execute immediately in a transaction. `commit()` verifies the changes and saves them to the private working file. `rollback()` discards only the current transaction. Neither operation reconnects.
-- A normal exit commits any pending changes, closes the worker and publishes the file. A read-only session or a session with no committed changes produces no output. An exception leaving the block discards the whole working copy, including earlier commits. A failed connection is never retried automatically.
+- With `output` set, a normal exit commits any pending changes, closes the worker and publishes the file. A read-only session or a session with no committed changes produces no output. An exception leaving the block discards the whole working copy, including earlier commits. A failed connection is never retried automatically.
 - Use one caller per session. Batch related changes before committing. Reopening a project in a new `with` block starts a new connection.
 
 ## Try it in your IDE

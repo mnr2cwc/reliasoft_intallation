@@ -1,4 +1,4 @@
-"""Persistent connection to an offline XFMEA 2023 working copy on Windows."""
+"""Persistent connection to a closed XFMEA 2023 file on Windows."""
 from contextlib import contextmanager
 from copy import deepcopy
 from datetime import datetime, timezone
@@ -163,7 +163,7 @@ class ProjectSession:
         if self._closed:
             raise RuntimeError("Project session is closed")
         if edit and not self._writable:
-            raise PermissionError("Supply an output filename to enable changes")
+            raise PermissionError("Supply an output filename or choose in_place=True to enable changes")
         if self._editor and self._editor._failed:
             raise RuntimeError("Failed write. Roll back or discard this session.")
 
@@ -192,30 +192,54 @@ class ProjectSession:
         self._check(edit=True)
         return self._editor.add(kind, parent_id, **fields)
 
+    @property
+    def pending(self):
+        """Whether a transaction is open, including one that needs rollback."""
+        return self._store.pending
+
+    @property
+    def needs_rollback(self):
+        """A write failed after validation and may have made partial changes."""
+        return self._editor is not None and self._editor._failed
+
+    @staticmethod
+    def _verify_counters(store, counters):
+        for name, counter in counters.items():
+            if _one(store, "rsNextID", "TableNm", name)["ID"] != counter:
+                raise RuntimeError(f"Counter verification failed for {name}")
+
     def commit(self):
-        """Commit to the staging file. Publication waits for normal context exit."""
+        """Commit to the open file and check the saved data on the same connection."""
         self._check(edit=True)
         if not self._store.pending:
             return
-        self.refresh()
+        # Check links and counters before the irreversible commit as well as after.
         expected = self._data
+        check = _Store(self._conn, self._project_id)
+        if check.records() != expected:
+            raise RuntimeError("Database read-back differs from the project session")
         counters = self._editor._counters.copy()
-        self._conn.request("commit")
+        if counters:
+            Editor(check, self._project_id, self.user_id, expected)
+            self._verify_counters(check, counters)
+        try:
+            self._conn.request("commit")
+        except Exception as exc:
+            self._closed = True
+            raise RuntimeError(f"Commit outcome unknown. Check the file before retrying. {exc}") from exc
         self._store.pending = False
         try:
             self._reload()
             if self._data != expected:
                 raise RuntimeError("Committed project differs from requested changes")
-            for name, counter in counters.items():
-                if _one(self._store, "rsNextID", "TableNm", name)["ID"] != counter:
-                    raise RuntimeError(f"Counter verification failed for {name}")
-        except BaseException:
+            self._verify_counters(self._store, counters)
+        except Exception as exc:
             self._closed = True
-            raise
+            raise RuntimeError(f"Commit completed but verification failed. {exc}") from exc
         self._saved = True
 
     def rollback(self):
-        """Discard pending changes and keep earlier commits on the private copy."""
+        """Discard pending changes and keep earlier commits."""
         if self._closed or not self._writable:
             raise RuntimeError("No writable session")
         if self._store.pending:
@@ -229,15 +253,18 @@ class _NoChanges(Exception):
 
 
 @contextmanager
-def _working_file(source, output):
+def _working_file(source, output, in_place):
     if output is not None:
         with _stage_copy(source, output) as path:
             yield path
     else:
-        # RSDB can maintain login/connection records even for read operations.
         source = Path(source).resolve(strict=True)
-        if source.suffix.lower() != ".rsr23":
+        if source.suffix.lower() != ".rsr23" or not source.is_file():
             raise ValueError("Expected an .rsr23 file")
+        if in_place:
+            yield source
+            return
+        # RSDB can maintain login/connection records even for read operations.
         with TemporaryDirectory() as folder:
             path = Path(folder) / "read.rsr23"
             shutil.copyfile(source, path)
@@ -245,16 +272,21 @@ def _working_file(source, output):
 
 
 @contextmanager
-def session(source, project_id, *, output=None):
+def session(source, project_id, *, output=None, in_place=False):
     _positive(project_id)
-    writable = output is not None
+    if type(in_place) is not bool or (in_place and output is not None):
+        raise ValueError("Use in_place=True only without an output path")
+    writable = in_place or output is not None
     try:
-        with _working_file(source, output) as path:
+        with _working_file(source, output, in_place) as path:
             with connect(path, project_id, writable) as connection:
                 project = ProjectSession(connection, project_id, writable)
                 try:
                     yield project
-                    if writable:
+                    if in_place:
+                        if project.pending:
+                            connection.request("rollback")
+                    elif writable:
                         project.commit()
                         if not project._saved:
                             raise _NoChanges
