@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" class="_Skins_HTML5___Side_Navigation" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../" data-mc-has-content-body="True" data-mc-toc-path="Getting Started|Quick Tour" data-mc-conditions="Primary.quick_tour" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic;Default" data-mc-preload-images="false" data-mc-in-preview-mode="false">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><title>Using Fault Trees</title>
+        <script type="text/javascript" async="async" src="" data-consent-src="https://www.googletagmanager.com/gtag/js?id=UA-73405023-4" data-category-consent="cookie_cat_statistic">
+        </script>
+        <link href="../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/foundation.6.2.3.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <style>/*&lt;meta /&gt;*/
+
+.button.previous-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.next-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.separator-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.print-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.needs-pie
+{
+	behavior: url('../Resources/Scripts/PIE-no-motw.htc');
+}
+
+</style>
+        <link href="resources/stylesheets/styles.css" rel="stylesheet" type="text/css" />
+        <script src="../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../Resources/Scripts/purify.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.config.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/foundation.6.2.3_custom.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/plugins.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/MadCapAll.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="https://code.jquery.com/jquery-2.2.4.min.js">
+        </script>
+        <script>/*<![CDATA[*/
+			if (window.location.hostname == 'help.reliasoft.com') {
+			const head = document.getElementsByTagName('head')[0];
+			const script = document.createElement('script');
+			script.type = 'text/javascript';
+			script.src = 'https://policy.app.cookieinformation.com/uc.js';
+			head.appendChild(script);
+			}/*]]>*/
+		</script>
+        <script type="text/javascript">/* <![CDATA[ */
+			window.dataLayer = window.dataLayer || [];
+			function gtag(){dataLayer.push(arguments);}
+			gtag('js', new Date());
+
+			gtag('config', 'UA-73405023-4');
+		/* ]]> */</script>
+        <script type="text/javascript" data-category-consent="cookie_cat_statistic">/* <![CDATA[ */	
+			$(document).ready(function(){
+			/* ----- record search terms with no results ------ */      
+			if($(".total-results").length == 0) {
+			/* not search results page */
+			} else {
+			/* check for any DOM changes in results number */
+			$(".total-results").on('DOMSubtreeModified', function () {
+			var totalResults = $(this).text();
+			/* strip quotes from term string */
+			var searchTerm = $(".query").text().replace(/\"/g, "");
+			/* if results number equals zero, send analytics event */
+			if (totalResults == "0") {
+			gtag('event', 'No results', {
+			'event_category': 'search',
+			'event_label': searchTerm,
+			});
+			}
+			});
+			}
+			});
+		/* ]]> */</script>
+    </head>
+    <body>
+        <div class="foundation-wrap off-canvas-wrapper">
+            <div class="off-canvas-wrapper-inner" data-off-canvas-wrapper="">
+                <aside class="off-canvas position-left" role="navigation" id="offCanvas" data-off-canvas="" data-position="left" data-mc-ignore="true">
+                    <ul class="off-canvas-accordion vertical menu off-canvas-list" data-accordion-menu="" data-mc-back-link="Back" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="True" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True">
+                    </ul>
+                </aside>
+                <div class="off-canvas-content inner-wrap" data-off-canvas-content="">
+                    <div data-sticky-container="" class="title-bar-container">
+                        <nav class="title-bar tab-bar sticky" role="banner" data-sticky="" data-options="marginTop:0" style="width:100%" data-sticky-on="only screen and (max-width: 1279px)" data-mc-ignore="true"><a class="skip-to-content fluid-skip showOnFocus" href="#">Skip To Main Content</a>
+                            <div class="middle title-bar-section outer-row clearfix">
+                                <div class="menu-icon-container relative clearfix">
+                                    <div class="central-account-wrapper">
+                                        <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                            <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                                <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <button class="menu-icon" aria-label="Show Navigation Panel" data-toggle="offCanvas"><span></span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="title-bar-layout outer-row">
+                                <div class="logo-wrapper"><a class="logo" href="current_application_intro.htm" alt="Logo"></a>
+                                </div>
+                                <div class="navigation-wrapper nocontent">
+                                    <ul class="navigation clearfix" role="navigation" data-mc-css-tree-node-has-children="has-children" data-mc-css-sub-menu="sub-menu" data-mc-expand-event="mouseenter" data-mc-top-nav-menu="True" data-mc-max-depth="3" data-mc-include-icon="False" data-mc-include-indicator="False" data-mc-include-children="True" data-mc-include-siblings="True" data-mc-include-parent="True" data-mc-toc="True">
+                                        <li class="placeholder" style="visibility:hidden"><a>placeholder</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="central-account-wrapper">
+                                    <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                        <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                            <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="nav-search-wrapper">
+                                    <div class="nav-search row">
+                                        <form class="search" action="#">
+                                            <div class="search-bar search-bar-container needs-pie">
+                                                <input class="search-field needs-pie" type="search" aria-label="Search Field" placeholder="Search" />
+                                                <div class="search-filter-wrapper"><span class="invisible-label" id="search-filters-label">Filter: </span>
+                                                    <div class="search-filter" aria-haspopup="true" aria-controls="sf-content" aria-expanded="false" aria-label="Search Filter" title="All Files" role="button" tabindex="0">
+                                                    </div>
+                                                    <div class="search-filter-content" id="sf-content">
+                                                        <ul>
+                                                            <li>
+                                                                <button class="mc-dropdown-item" aria-labelledby="search-filters-label filterSelectorLabel-00001"><span id="filterSelectorLabel-00001">All Files</span>
+                                                                </button>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                                <div class="search-submit-wrapper" dir="ltr">
+                                                    <div class="search-submit" title="Search" role="button" tabindex="0"><span class="invisible-label">Submit Search</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </nav>
+                    </div>
+                    <div class="main-section">
+                        <div class="row outer-row sidenav-layout">
+                            <nav class="sidenav-wrapper">
+                                <div class="sidenav-container">
+                                    <ul class="off-canvas-accordion vertical menu sidenav" data-accordion-menu="" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu accordion-menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="False" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True" data-mc-side-nav-menu="True">
+                                    </ul>
+                                </div>
+                            </nav>
+                            <div class="body-container">
+                                <div data-mc-content-body="True">
+                                    <p class="page-title"> <span class="mc-variable Primary.Product variable">BlockSim</span> Version <span class="mc-variable Primary.Version4digit variable">2023</span> <span class="mc-variable Primary.Publication variable">Online Help</span></p>
+                                    <div class="nocontent">
+                                        <div class="MCBreadcrumbsBox_0 breadcrumbs" role="navigation" aria-label="Breadcrumbs" data-mc-breadcrumbs-divider=" / " data-mc-breadcrumbs-count="3" data-mc-toc="True"><span class="MCBreadcrumbsPrefix"> </span>
+                                        </div>
+                                    </div>
+                                    <div class="buttons popup-container clearfix topicToolbarProxy mc-component nocontent" style="mc-topic-toolbar-items: Home PreviousTopic NextTopic Back Forward Separator Print;">
+                                        <div class="button-group-container-left">
+                                            <button class="button needs-pie previous-topic-button" title="Navigate previous" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate previous">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <button class="button needs-pie next-topic-button" title="Navigate next" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate next">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <div class="button-separator">
+                                            </div>
+                                            <button class="button needs-pie print-button" title="Print">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Print">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div role="main" id="mc-main-content">
+                                        <div class="wrapper">
+                                            <div class="leftCol">
+                                                <h1>
+                                                    <img src="images/quicktour.png" alt="" style="border: none;" align="left" border="0" data-mc-conditions="Primary.online_only,Primary.Exclude_fr_standalone_tour" /><span class="mc-variable System.Title variable">Using Fault Trees</span>
+                                                </h1>
+                                                <p>BlockSim's <a href="fault_trees.htm" data-mc-exclude-action="unbind" data-mc-conditions="Primary.Exclude_fr_standalone_tour">fault trees</a> can be 
+		 configured as <a href="analytical_diagrams.htm" data-mc-exclude-action="unbind" data-mc-conditions="Primary.Exclude_fr_standalone_tour">analytical diagrams</a> 
+		 (which use the <MadCap:conditionalText data-mc-conditions="Primary.BDD">exact mathematical solution</MadCap:conditionalText> for the system model but 
+		 impose limitations on what can be modeled and what results can 
+		 be obtained) or <a href="simulation_diagrams.htm" data-mc-exclude-action="unbind" data-mc-conditions="Primary.Exclude_fr_standalone_tour">simulation diagrams</a> 
+		 (which provide more modeling options and results but must be analyzed 
+		 with discrete event simulation).</p>
+                                                <p>Fault trees and reliability block diagrams (RBDs) can be used 
+		 together in the same analysis (e.g., a subdiagram block in a fault 
+		 tree can point to an RBD and vice versa).</p>
+                                                <p>The basic steps for using an analytical fault tree are:</p>
+                                                <ol style="list-style: decimal;">
+                                                    <li value="1"><a targets="t1" href="#" class="MCToggler MCTogglerHead MCTogglerHotSpot MCToggler_Open toggler MCTogglerHotSpot_ MCHotSpotImage" data-mc-targets="t1"><img class="MCToggler_Image_Icon" src="../Skins/Default/Stylesheets/Images/transparent.gif" height="13" width="16" alt="Closed" data-mc-alt2="Open" />Add 
+			 fault tree diagram</a>
+                                                    </li>
+                                                    <div style="display: none;" data-mc-target-name="t1">
+                                                        <p>Right-click the Fault Trees folder in the current project 
+				 explorer and choose <span style="font-weight: bold;">Add 
+				 Analytical Fault Tree</span>.</p>
+                                                        <p style="text-align: center;">
+                                                            <img src="images/qt_fault_tree_add.png" alt="" style="border: none;" border="0" />
+                                                        </p>
+                                                    </div>
+                                                    <li style="font-weight: normal;" value="2"><a style="font-weight: normal;" targets="t2" href="#" class="MCToggler MCTogglerHead MCTogglerHotSpot MCToggler_Open toggler MCTogglerHotSpot_ MCHotSpotImage" data-mc-targets="t2"><img class="MCToggler_Image_Icon" src="../Skins/Default/Stylesheets/Images/transparent.gif" height="13" width="16" alt="Closed" data-mc-alt2="Open" />Add 
+			 gates</a>
+                                                    </li>
+                                                    <div style="display: none;" data-mc-target-name="t2">
+                                                        <p>Right-click inside 
+				 the diagram and choose the type of gate to add.<MadCap:conditionalText data-mc-conditions="Primary.Exclude_fr_standalone_tour"> 
+				 (See <a href="fault_tree_block_types.htm">Fault Tree Block Types</a>.)</MadCap:conditionalText></p>
+                                                        <p style="text-align: center;">
+                                                            <img src="images/qt_fault_tree_add_gate.png" alt="" style="border: none;" border="0" />
+                                                        </p>
+                                                    </div>
+                                                    <li style="font-weight: normal;" value="3"><a style="font-weight: normal;" targets="t3" href="#" class="MCToggler MCTogglerHead MCTogglerHotSpot MCToggler_Open toggler MCTogglerHotSpot_ MCHotSpotImage" data-mc-targets="t3"><img class="MCToggler_Image_Icon" src="../Skins/Default/Stylesheets/Images/transparent.gif" height="13" width="16" alt="Closed" data-mc-alt2="Open" />Add events</a>
+                                                    </li>
+                                                    <div style="display: none;" data-mc-target-name="t3">
+                                                        <p>Right-click a gate and choose <span style="font-weight: bold;">Fault 
+				 Tree &gt; Add Event &gt; [Type of Event]</span>. When 
+				 a gate is selected, the event will be added below the 
+				 gate, already connected.</p>
+                                                        <p style="text-align: center;">
+                                                            <img src="images/qt_fault_tree_add_event.png" alt="" style="border: none;" border="0" />
+                                                        </p>
+                                                    </div>
+                                                    <li style="font-weight: normal;" value="4"><a style="font-weight: normal;" targets="t4" href="#" class="MCToggler MCTogglerHead MCTogglerHotSpot MCToggler_Open toggler MCTogglerHotSpot_ MCHotSpotImage" data-mc-targets="t4"><img class="MCToggler_Image_Icon" src="../Skins/Default/Stylesheets/Images/transparent.gif" height="13" width="16" alt="Closed" data-mc-alt2="Open" />Connect blocks (if applicable)</a>
+                                                    </li>
+                                                    <div style="display: none;" data-mc-target-name="t4">
+                                                        <p>If you need to create a new connection, hold down the 
+				 <span style="font-weight: bold;">ALT</span> key, click 
+				 the source block and drag a line to the destination block.</p>
+                                                        <p style="text-align: center;">
+                                                            <img src="images/qt_fault_tree_connect.png" alt="" style="border: none;" border="0" />
+                                                        </p>
+                                                    </div>
+                                                    <li style="font-weight: normal;" value="5"><a style="font-weight: normal;" targets="t5" href="#" class="MCToggler MCTogglerHead MCTogglerHotSpot MCToggler_Open toggler MCTogglerHotSpot_ MCHotSpotImage" data-mc-targets="t5"><img class="MCToggler_Image_Icon" src="../Skins/Default/Stylesheets/Images/transparent.gif" height="13" width="16" alt="Closed" data-mc-alt2="Open" />Set block properties</a>
+                                                    </li>
+                                                    <div style="display: none;" data-mc-target-name="t5">
+                                                        <p>To edit a block's properties, right-click it and choose 
+				 <span style="font-weight: bold;">Block Properties</span>. 
+				 For gate blocks, you can change the name and identifiers. 
+				 For event blocks, specify any operational and cost properties 
+				 and use <span style="font-style: italic;">universal reliability 
+				 definitions</span> (URDs) to specify the reliability properties.<MadCap:conditionalText data-mc-conditions="Primary.Exclude_fr_standalone_tour"> 
+				 (See <a href="creating_and_selecting_resources.htm">Creating 
+				 and Selecting Resources</a>.)</MadCap:conditionalText></p>
+                                                        <ul style="list-style: disc;">
+                                                            <li>To select an existing URD, click inside the 
+					 <span style="font-weight: bold;">URD</span> field.</li>
+                                                            <li>To create a new URD, click inside the <span style="font-weight: bold;">Model - Reliability</span> 
+					 field and follow the wizard. You can create a new 
+					 model (left) or select an existing model (right). 
+					 Existing models may have been manually created, or 
+					 may have been <a href="publishing_models.htm" data-mc-exclude-action="unbind" data-mc-conditions="Primary.Exclude_fr_standalone_tour">published 
+					 from other analyses</a> in BlockSim, Weibull++ or 
+					 Lambda Predict.</li>
+                                                        </ul>
+                                                        <p style="text-align: center;"><a class="MCPopupThumbnailLink MCPopupThumbnailHover" href="images/qt_fault_tree_models.png" data-mc-popup-alt=""><img class="MCPopupThumbnail img" data-mc-width="859" data-mc-height="325" src="images/qt_fault_tree_models_thumb_900_0.png" style="border: none;mc-thumbnail: hover;mc-thumbnail-max-width: 900px;mc-thumbnail-max-height: auto;" alt="" tabindex="" /></a>
+                                                        </p>
+                                                    </div>
+                                                    <li style="font-weight: normal;" value="6"><a style="font-weight: normal;" targets="t6" href="#" class="MCToggler MCTogglerHead MCTogglerHotSpot MCToggler_Open toggler MCTogglerHotSpot_ MCHotSpotImage" data-mc-targets="t6"><img class="MCToggler_Image_Icon" src="../Skins/Default/Stylesheets/Images/transparent.gif" height="13" width="16" alt="Closed" data-mc-alt2="Open" />Analyze the diagram</a>
+                                                    </li>
+                                                    <div style="display: none;" data-mc-target-name="t6">
+                                                        <p>Click the <span style="font-weight: bold;">Analyze</span> 
+				 icon on the control panel.</p>
+                                                        <p style="text-align: center;">
+                                                            <img src="images/icon_calculate.png" alt="" style="border: none;" border="0" />
+                                                        </p>
+                                                        <p>To view the calculated reliability or unreliability 
+				 at a specific time for each block, select <span style="font-weight: bold;">Show 
+				 Results</span> on the control panel and specify the time. To view the algebraic equations for the system reliability, 
+				 <span style="font-style: italic;">pdf</span> and failure 
+				 rate, click the <span style="font-weight: bold;">Results 
+				 valid as of</span> field on the control panel.<MadCap:conditionalText data-mc-conditions="Primary.Exclude_fr_standalone_tour"> 
+				 (See <a href="equation_viewer.htm">Equation Viewer</a>.)</MadCap:conditionalText> <MadCap:conditionalText data-mc-conditions="Primary.BDD">Note that starting in Version 2022, you have a choice of analysis methods for analytical fault trees; algebraic equations are available only for the Equation analysis type, not for the new Binary Decision Diagram analysis types.<MadCap:conditionalText data-mc-conditions="Primary.Exclude_fr_standalone_tour"> (See <a href="fault_tree_analysis.htm#Fault_Tree_Analysis_Types">Fault Tree Analysis Types</a>.)</MadCap:conditionalText></MadCap:conditionalText></p>
+                                                        <p style="text-align: center;">
+                                                            <img src="images/qt_fault_tree_show_results.png" alt="" style="border: none;" border="0" />
+                                                        </p>
+                                                        <p style="text-align: center;">
+                                                            <img src="images/qt_fault_tree_system_equation.png" alt="" style="border: none;" border="0" />
+                                                        </p>
+                                                    </div>
+                                                    <li style="font-weight: normal;" value="7"><a style="font-weight: normal;" targets="t7" href="#" class="MCToggler MCTogglerHead MCTogglerHotSpot MCToggler_Open toggler MCTogglerHotSpot_ MCHotSpotImage" data-mc-targets="t7"><img class="MCToggler_Image_Icon" src="../Skins/Default/Stylesheets/Images/transparent.gif" height="13" width="16" alt="Closed" data-mc-alt2="Open" />Calculate metrics</a>
+                                                    </li>
+                                                    <div style="display: none;" data-mc-target-name="t7">
+                                                        <p>Click the <span style="font-weight: bold;">QCP</span> 
+				 icon on the control panel to open the Quick Calculation 
+				 Pad.<MadCap:conditionalText data-mc-conditions="Primary.Exclude_fr_standalone_tour"> 
+				 (See <a href="analytical_quick_calculation_pad__qcp_.htm">Analytical 
+				 QCP</a> 
+				 for available calculations.)</MadCap:conditionalText></p>
+                                                        <p style="text-align: center;">
+                                                            <img src="images/icon_qcp.png" alt="" style="border: none;" border="0" />
+                                                        </p>
+                                                        <p style="text-align: center;">
+                                                            <img src="images/qt_fault_tree_qcp.png" alt="" style="border: none;" border="0" />
+                                                        </p>
+                                                    </div>
+                                                    <li style="font-weight: normal;" value="8"><a style="font-weight: normal;" targets="t8" href="#" class="MCToggler MCTogglerHead MCTogglerHotSpot MCToggler_Open toggler MCTogglerHotSpot_ MCHotSpotImage" data-mc-targets="t8"><img class="MCToggler_Image_Icon" src="../Skins/Default/Stylesheets/Images/transparent.gif" height="13" width="16" alt="Closed" data-mc-alt2="Open" />View plots</a>
+                                                    </li>
+                                                    <div style="display: none;" data-mc-target-name="t8">
+                                                        <p>Click the <span style="font-weight: bold;">Plot</span> 
+				 icon on the control panel to open the plot sheet.<MadCap:conditionalText data-mc-conditions="Primary.Exclude_fr_standalone_tour"> 
+				 (See <a href="analytical_plots.htm">Analytical Plots</a> 
+				 for available plot types.)</MadCap:conditionalText></p>
+                                                        <p style="text-align: center;">
+                                                            <img src="images/icon_plot.png" alt="" style="border: none;" border="0" />
+                                                        </p>
+                                                        <p style="text-align: center;">
+                                                            <img src="images/qt_fault_tree_plot.png" alt="" style="border: none;" border="0" />
+                                                        </p>
+                                                    </div>
+                                                </ol>
+                                                <MadCap:conditionalText data-mc-conditions="Primary.online_only">
+                                                    <div class="bottom-nav">
+                                                        <p class="bottom-nav-left"><a href="current_application_using_databases_and_projects.htm">« 
+			 previous topic</a>
+                                                        </p>
+                                                        <p class="bottom-nav-right"><a href="using_simulation_rbds.htm">next 
+			 topic »</a>
+                                                        </p>
+                                                    </div>
+                                                </MadCap:conditionalText>
+                                                <!-- closing leftCol div -->
+                                            </div>
+                                            <div class="rightCol" data-mc-conditions="Primary.online_only">
+                                                <h4>Quick Tour</h4>
+                                                <ul class="quick-tour">
+                                                    <li><a href="quick_tour_of_blocksim.htm">Tour Intro</a>
+                                                    </li>
+                                                    <li><a href="current_application_using_databases_and_projects.htm">Databases 
+			 &amp; Projects</a>
+                                                    </li>
+                                                    <li style="font-weight: bold;">Fault 
+			 Trees</li>
+                                                    <li><a href="using_simulation_rbds.htm">Simulation 
+			 RBDs</a>
+                                                    </li>
+                                                    <li><a href="using_event_analysis_flowcharts.htm">Event Analysis 
+			 Flowcharts</a>
+                                                    </li>
+                                                    <li><a href="more_analyses_and_tools.htm">More Analyses &amp; Tools</a>
+                                                    </li>
+                                                </ul>
+                                                <!-- closing rightCol div -->
+                                            </div>
+                                            <!-- closing wrapper div -->
+                                        </div>
+                                    </div>
+                                    <p class="footer-text"><a href="copyright.htm"><span style="text-decoration: none;">© </span><span class="mc-variable Primary.Year variable">2023</span><span style="text-decoration: none;"> </span><span class="mc-variable Primary.Company variable">Hottinger Bruel &amp; Kjaer Inc.</span><span style="text-decoration: none;"> All rights reserved.</span></a>
+                                    </p>
+                                    <script type="text/javascript">/*<![CDATA[*/$('a[target="_blank"]').attr("rel", "noopener");/*]]>*/</script>
+                                </div>
+                            </div>
+                        </div>
+                    </div><a data-close="true"></a>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>
