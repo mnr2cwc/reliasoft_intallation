@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" class="_Skins_HTML5___Side_Navigation" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../" data-mc-has-content-body="True" data-mc-toc-path="Reliability Data Warehouse" data-mc-conditions="Primary.RGA,Primary.Weibull" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic;Default" data-mc-preload-images="false" data-mc-in-preview-mode="false">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><title>Data Fields for XFRACAS Data Collections</title>
+        <script type="text/javascript" async="async" src="" data-consent-src="https://www.googletagmanager.com/gtag/js?id=UA-73405023-4" data-category-consent="cookie_cat_statistic">
+        </script>
+        <link href="../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/foundation.6.2.3.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <style>/*&lt;meta /&gt;*/
+
+.button.previous-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.next-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.separator-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.print-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.needs-pie
+{
+	behavior: url('../Resources/Scripts/PIE-no-motw.htc');
+}
+
+</style>
+        <link href="resources/stylesheets/styles.css" rel="stylesheet" type="text/css" />
+        <script src="../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../Resources/Scripts/purify.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.config.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/foundation.6.2.3_custom.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/plugins.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/MadCapAll.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="https://code.jquery.com/jquery-2.2.4.min.js">
+        </script>
+        <script>/*<![CDATA[*/
+			if (window.location.hostname == 'help.reliasoft.com') {
+			const head = document.getElementsByTagName('head')[0];
+			const script = document.createElement('script');
+			script.type = 'text/javascript';
+			script.src = 'https://policy.app.cookieinformation.com/uc.js';
+			head.appendChild(script);
+			}/*]]>*/
+		</script>
+        <script type="text/javascript">/* <![CDATA[ */
+			window.dataLayer = window.dataLayer || [];
+			function gtag(){dataLayer.push(arguments);}
+			gtag('js', new Date());
+
+			gtag('config', 'UA-73405023-4');
+		/* ]]> */</script>
+        <script type="text/javascript" data-category-consent="cookie_cat_statistic">/* <![CDATA[ */	
+			$(document).ready(function(){
+			/* ----- record search terms with no results ------ */      
+			if($(".total-results").length == 0) {
+			/* not search results page */
+			} else {
+			/* check for any DOM changes in results number */
+			$(".total-results").on('DOMSubtreeModified', function () {
+			var totalResults = $(this).text();
+			/* strip quotes from term string */
+			var searchTerm = $(".query").text().replace(/\"/g, "");
+			/* if results number equals zero, send analytics event */
+			if (totalResults == "0") {
+			gtag('event', 'No results', {
+			'event_category': 'search',
+			'event_label': searchTerm,
+			});
+			}
+			});
+			}
+			});
+		/* ]]> */</script>
+    </head>
+    <body>
+        <div class="foundation-wrap off-canvas-wrapper">
+            <div class="off-canvas-wrapper-inner" data-off-canvas-wrapper="">
+                <aside class="off-canvas position-left" role="navigation" id="offCanvas" data-off-canvas="" data-position="left" data-mc-ignore="true">
+                    <ul class="off-canvas-accordion vertical menu off-canvas-list" data-accordion-menu="" data-mc-back-link="Back" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="True" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True">
+                    </ul>
+                </aside>
+                <div class="off-canvas-content inner-wrap" data-off-canvas-content="">
+                    <div data-sticky-container="" class="title-bar-container">
+                        <nav class="title-bar tab-bar sticky" role="banner" data-sticky="" data-options="marginTop:0" style="width:100%" data-sticky-on="only screen and (max-width: 1279px)" data-mc-ignore="true"><a class="skip-to-content fluid-skip showOnFocus" href="#">Skip To Main Content</a>
+                            <div class="middle title-bar-section outer-row clearfix">
+                                <div class="menu-icon-container relative clearfix">
+                                    <div class="central-account-wrapper">
+                                        <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                            <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                                <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <button class="menu-icon" aria-label="Show Navigation Panel" data-toggle="offCanvas"><span></span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="title-bar-layout outer-row">
+                                <div class="logo-wrapper"><a class="logo" href="current_application_intro.htm" alt="Logo"></a>
+                                </div>
+                                <div class="navigation-wrapper nocontent">
+                                    <ul class="navigation clearfix" role="navigation" data-mc-css-tree-node-has-children="has-children" data-mc-css-sub-menu="sub-menu" data-mc-expand-event="mouseenter" data-mc-top-nav-menu="True" data-mc-max-depth="3" data-mc-include-icon="False" data-mc-include-indicator="False" data-mc-include-children="True" data-mc-include-siblings="True" data-mc-include-parent="True" data-mc-toc="True">
+                                        <li class="placeholder" style="visibility:hidden"><a>placeholder</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="central-account-wrapper">
+                                    <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                        <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                            <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="nav-search-wrapper">
+                                    <div class="nav-search row">
+                                        <form class="search" action="#">
+                                            <div class="search-bar search-bar-container needs-pie">
+                                                <input class="search-field needs-pie" type="search" aria-label="Search Field" placeholder="Search" />
+                                                <div class="search-filter-wrapper"><span class="invisible-label" id="search-filters-label">Filter: </span>
+                                                    <div class="search-filter" aria-haspopup="true" aria-controls="sf-content" aria-expanded="false" aria-label="Search Filter" title="All Files" role="button" tabindex="0">
+                                                    </div>
+                                                    <div class="search-filter-content" id="sf-content">
+                                                        <ul>
+                                                            <li>
+                                                                <button class="mc-dropdown-item" aria-labelledby="search-filters-label filterSelectorLabel-00001"><span id="filterSelectorLabel-00001">All Files</span>
+                                                                </button>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                                <div class="search-submit-wrapper" dir="ltr">
+                                                    <div class="search-submit" title="Search" role="button" tabindex="0"><span class="invisible-label">Submit Search</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </nav>
+                    </div>
+                    <div class="main-section">
+                        <div class="row outer-row sidenav-layout">
+                            <nav class="sidenav-wrapper">
+                                <div class="sidenav-container">
+                                    <ul class="off-canvas-accordion vertical menu sidenav" data-accordion-menu="" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu accordion-menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="False" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True" data-mc-side-nav-menu="True">
+                                    </ul>
+                                </div>
+                            </nav>
+                            <div class="body-container">
+                                <div data-mc-content-body="True">
+                                    <p class="page-title"> <span class="mc-variable Primary.Product variable">Weibull++</span> Version <span class="mc-variable Primary.Version4digit variable">2023</span> <span class="mc-variable Primary.Publication variable">Online Help</span></p>
+                                    <div class="nocontent">
+                                        <div class="MCBreadcrumbsBox_0 breadcrumbs" role="navigation" aria-label="Breadcrumbs" data-mc-breadcrumbs-divider=" / " data-mc-breadcrumbs-count="3" data-mc-toc="True"><span class="MCBreadcrumbsPrefix"> </span>
+                                        </div>
+                                    </div>
+                                    <div class="buttons popup-container clearfix topicToolbarProxy mc-component nocontent" style="mc-topic-toolbar-items: Home PreviousTopic NextTopic Back Forward Separator Print;">
+                                        <div class="button-group-container-left">
+                                            <button class="button needs-pie previous-topic-button" title="Navigate previous" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate previous">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <button class="button needs-pie next-topic-button" title="Navigate next" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate next">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <div class="button-separator">
+                                            </div>
+                                            <button class="button needs-pie print-button" title="Print">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Print">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div role="main" id="mc-main-content">
+                                        <div class="wrapper">
+                                            <div class="leftCol">
+                                                <h1><span class="mc-variable System.Title variable">Data Fields for XFRACAS Data Collections</span>
+                                                </h1>
+                                                <p>The following fields are available for use in dashboard layouts 
+		 for <a href="extracting_data_from_xfracas.htm">XFRACAS data collections</a> 
+		 and for data sets created via the ReliaSoft API. These are the 
+		 same columns available in the Build Data Set tab. The fields in 
+		 custom connections will depend on the data source itself.</p>
+                                                <ul style="list-style: disc;">
+                                                    <li><span style="font-weight: bold;">Address Location</span>: 
+			 the location of the owner of the system. This corresponds 
+			 to the <span style="font-weight: bold;">Location</span> field 
+			 in the XFRACAS contact.</li>
+                                                    <li><span style="font-weight: bold;">Category</span>: the 
+			 incident category. This corresponds to the <span style="font-weight: bold;">Category</span> 
+			 field in the XFRACAS incident and, in conjunction with the 
+			 failure type assigned during part repair/replacement, determines 
+			 whether the data row is chargeable (i.e., is considered a 
+			 failure for reliability calculations) or non-chargeable (i.e., 
+			 is considered a suspension). For more information, see the 
+			 "Incident Disposition Area" topic in the XFRACAS 
+			 documentation.</li>
+                                                    <li><span style="font-weight: bold;">Chargeable</span>: 
+			 the chargeable code value (where 0 = non-chargeable, 1 = chargeable): 
+			 equivalent to the Category Chargeable and Category Non-Chargeable 
+			 lists in the XFRACAS Admin List page. This is to be used to 
+			 calculate the failure state (StateFS). XFRACAS categories 
+			 can also be viewed within an XFRACAS incident.</li>
+                                                    <li><span style="font-weight: bold;">CompanyOwner</span>: 
+			 the owner of the system. This corresponds to the <span style="font-weight: bold;">Company</span> 
+			 field in the XFRACAS contact.</li>
+                                                    <li><span style="font-weight: bold;">DataID</span>: the 
+			 database ID of the row.</li>
+                                                    <li><span style="font-weight: bold;">DataSetID</span>: the 
+			 ID of the data set that the row belongs to. This is useful 
+			 if you are viewing multiple data sets at the same time.</li>
+                                                    <li><span style="font-weight: bold;">DateUDF1-3</span>: 
+			 user-defined fields for dates. You can choose up to 3 detail 
+			 fields in XFRACAS incidents to import to these columns.</li>
+                                                    <li><span style="font-weight: bold;">ExtractedBy</span>, 
+			 <span style="font-weight: bold;">ExtractedDate</span> and 
+			 <span style="font-weight: bold;">ExtractedName</span>: identify 
+			 the user who extracted the data from XFRACAS, the date of 
+			 extraction and the name of the RDW data collection.</li>
+                                                    <li><span style="font-weight: bold;">FailureMode</span>: 
+			 the failure mode associated with the incident. This is chosen 
+			 or created in the <span style="font-weight: bold;">Failure 
+			 Mode</span> field in the XFRACAS incident.</li>
+                                                    <li><span style="font-weight: bold;">IncidentAction</span>: 
+			 the action taken to address the incident (whether a part was 
+			 removed or installed). This is not related to XFRACAS actions. 
+			 In XFRACAS data sets, repaired and replaced parts will be 
+			 represented using two rows of data—one will be for removing 
+			 the part, and one for installing it.</li>
+                                                    <li><span style="font-weight: bold;">IncidentEntityDisplayID</span>: 
+			 the incident number assigned by XFRACAS, which includes the 
+			 prefix for the entity that it is associated with (e.g., E1-201).</li>
+                                                    <li><span style="font-weight: bold;">IncidentID</span>: 
+			 the database ID of the incident.</li>
+                                                    <li><span style="font-weight: bold;">IncidentOccurrenceDate</span>: 
+			 the date when the incident happened. This corresponds to the 
+			 <span style="font-weight: bold;">Occurrence Date</span> field 
+			 in the XFRACAS incident.</li>
+                                                    <li><span style="font-weight: bold;">IncidentRepairDate</span>: 
+			 the date that part repair or replacement was completed. This 
+			 corresponds to the <span style="font-weight: bold;">Completed 
+			 Date</span> field that applies to the XFRACAS incident resolution.</li>
+                                                    <li><span style="font-weight: bold;">IncidentResolution</span>: 
+			 notes regarding the resolution of the incident. This corresponds 
+			 to the <span style="font-weight: bold;">Incident Resolution</span> 
+			 field in the XFRACAS incident.</li>
+                                                    <li><span style="font-weight: bold;">IsLRU</span>: indicates 
+			 whether the item is a line replaceable unit (LRU). This does 
+			 not correspond to an XFRACAS field; it can be used when creating 
+			 data sets via the ReliaSoft API.</li>
+                                                    <li><span style="font-weight: bold;">LastInspectedTime</span>: 
+			 the last inspected time. For exporting XFRACAS data sets to 
+			 Weibull++, this is equal to the state time for the data row. 
+			 For exporting XFRACAS data sets for Reliability Growth (RGA), 
+			 it is the amount of time the system has accrued at the last 
+			 reported incident.</li>
+                                                    <li><span style="font-weight: bold;">NumberInState</span>: 
+			 equivalent to the Number in State column in a Weibull++ life 
+			 data folio for grouped data. In data sets from XFRACAS, this 
+			 value will always be 1.</li>
+                                                    <li><span style="font-weight: bold;">NumberUDF1</span>-3: 
+			 user-defined fields for numbers. You can choose up to 3 detail 
+			 fields in XFRACAS incidents to import to these columns.</li>
+                                                    <li><span style="font-weight: bold;">ParentPartID</span>, 
+			 <span style="font-weight: bold;">ParentPartName</span>, <span style="font-weight: bold;">ParentPartNumber</span>, <span style="font-weight: bold;">ParentPartVersion</span> and <span style="font-weight: bold;">ParentPartSerialNumber</span>: 
+			 identifiers for the "parent" of the part that the 
+			 incident pertains to. If the part doesn't have a parent (i.e., 
+			 it is a top level part), this information will be identical 
+			 to the information for the part itself.</li>
+                                                    <li><span style="font-weight: bold;">PartHID</span> and 
+			 <span style="font-weight: bold;">PartID</span>: the part’s 
+			 hierarchy identification number and database identification 
+			 number. In XFRACAS, these are assigned by the system and shown 
+			 in the HID and Part ID fields that are displayed for the generic 
+			 part on the Template page.</li>
+                                                    <li><span style="font-weight: bold;">PartName</span>, <span style="font-weight: bold;">PartNumber</span> and <span style="font-weight: bold;">PartVersion</span>: 
+			 identifiers for the part that the incident pertains to. In 
+			 XFRACAS, this information is specified for the generic part, 
+			 and serialized parts based on the generic part will use the 
+			 same information.</li>
+                                                    <li><span style="font-weight: bold;">PartOrder</span>: the 
+			 order in which the part was replaced. This corresponds to 
+			 the order in the repair/replace table in the XFRACAS incident.</li>
+                                                    <li><span style="font-weight: bold;">PartSerialHID</span>, 
+			 <span style="font-weight: bold;">PartSerialMfgCode</span> 
+			 and <span style="font-weight: bold;">PartSerialNumber</span>: 
+			 relevant only if the incident was assigned to a part in a 
+			 serialized system. They represent the part’s serial hierarchy 
+			 identification number, manufacturing code and serial number. 
+			 In XFRACAS, the PartSerialHID is assigned by the system and 
+			 shown in the Serial HID field that is displayed for the serialized 
+			 part on the Serialized page.</li>
+                                                    <li><span style="font-weight: bold;">ReportType</span>: 
+			 how the incident was reported. This corresponds to the type 
+			 chosen in the <span style="font-weight: bold;">Report Type</span> 
+			 field in the XFRACAS incident.</li>
+                                                    <li><span style="font-weight: bold;">RootCause</span>: the 
+			 root cause of the failure mode. This is chosen or created 
+			 in the <span style="font-weight: bold;">Root Cause</span> 
+			 field in the XFRACAS incident.</li>
+                                                    <li><span style="font-weight: bold;">StateFS</span>: This 
+			 allows the user to understand if a data row is considered 
+			 a failure (F) or a suspension (S) for the purposes of reliability 
+			 calculations. In XFRACAS data sets, this is based on the incident 
+			 category assigned in the XFRACAS incident, in conjunction 
+			 with the failure type assigned during part repair/replacement. 
+			 For more information, see the "Incident Disposition Area" 
+			 topic in the XFRACAS documentation.</li>
+                                                    <li><span style="font-weight: bold;">StateTime</span>: the 
+			 amount of time accrued on the part. This is based on the run 
+			 hours calculated by XFRACAS.</li>
+                                                    <li><span style="font-weight: bold;">StateTimeRestore</span>: 
+			 the amount of time required for the repair. This corresponds 
+			 to the <span style="font-weight: bold;">Repair Duration</span> 
+			 field in the XFRACAS incident.</li>
+                                                    <li><span style="font-weight: bold;">StringUDF1-3</span>: 
+			 user-defined fields for strings.&#160;You can choose up to 
+			 3 detail fields in XFRACAS incidents to import to these columns.</li>
+                                                    <li><span style="font-weight: bold;">TimeMetric</span>: 
+			 the time metric to use for the data. The options are based 
+			 on the metrics that have been enabled for the XFRACAS entity.</li>
+                                                    <li><span style="font-weight: bold;">TopLevelCommissionDate</span>: 
+			 the commission date of the top level part in the system. This 
+			 corresponds to the commission date of the associated CSI in 
+			 XFRACAS.</li>
+                                                    <li><span style="font-weight: bold;">TopLevelPartID</span>, 
+			 <span style="font-weight: bold;">TopLevelPartName</span>, 
+			 <span style="font-weight: bold;">TopLevelPartNumber</span> 
+			 and <span style="font-weight: bold;">TopLevelPartVersion</span>: 
+			 identifiers for the top level part in the system that the 
+			 incident pertains to.</li>
+                                                    <li><span style="font-weight: bold;">TopLevelSerialHID</span> 
+			 and <span style="font-weight: bold;">TopLevelSerialNumber</span>: 
+			 relevant only if the incident was assigned to a part in a 
+			 serialized system. They represent the serial hierarchy identification 
+			 number and serial number of the top level part in the serialized 
+			 system. This information is used by Weibull++ to distinguish 
+			 the system in which the failure occurred.</li>
+                                                </ul>
+                                                <!-- closing leftCol div -->
+                                            </div>
+                                            <div class="rightCol" data-mc-conditions="Primary.online_only">
+                                                <h4>Related Topics and Links</h4>
+                                                <ul class="related_topics_internal">
+                                                    <li style="text-align: left;"><a href="reliability_data_warehouse_rdw.htm">Reliability 
+			 Data Warehouse (RDW)</a>
+                                                    </li>
+                                                    <li style="text-align: left;"><a href="rdw_dashboards.htm">Dashboards</a>
+                                                    </li>
+                                                </ul>
+                                                <!-- closing rightCol div -->
+                                            </div>
+                                            <!-- closing wrapper div -->
+                                        </div>
+                                    </div>
+                                    <p class="footer-text"><a href="copyright.htm"><span style="text-decoration: none;">© </span><span class="mc-variable Primary.Year variable">2023</span><span style="text-decoration: none;"> </span><span class="mc-variable Primary.Company variable">Hottinger Bruel &amp; Kjaer Inc.</span><span style="text-decoration: none;"> All rights reserved.</span></a>
+                                    </p>
+                                    <script type="text/javascript">/*<![CDATA[*/$('a[target="_blank"]').attr("rel", "noopener");/*]]>*/</script>
+                                </div>
+                            </div>
+                        </div>
+                    </div><a data-close="true"></a>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>

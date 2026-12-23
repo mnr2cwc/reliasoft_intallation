@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" class="_Skins_HTML5___Side_Navigation" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../" data-mc-has-content-body="True" data-mc-toc-path="Tests and Planning Folios|Test Design Folios|Expected Failure Times Plot" data-mc-conditions="Primary.ALTA,Primary.Weibull" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic;Default" data-mc-preload-images="false" data-mc-in-preview-mode="false">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><title>Expected Failure Times Plot</title>
+        <script type="text/javascript" async="async" src="" data-consent-src="https://www.googletagmanager.com/gtag/js?id=UA-73405023-4" data-category-consent="cookie_cat_statistic">
+        </script>
+        <link href="../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/foundation.6.2.3.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <style>/*&lt;meta /&gt;*/
+
+.button.previous-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.next-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.separator-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.print-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.needs-pie
+{
+	behavior: url('../Resources/Scripts/PIE-no-motw.htc');
+}
+
+</style>
+        <link href="resources/stylesheets/styles.css" rel="stylesheet" type="text/css" />
+        <script src="../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../Resources/Scripts/purify.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.config.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/foundation.6.2.3_custom.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/plugins.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/MadCapAll.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="https://code.jquery.com/jquery-2.2.4.min.js">
+        </script>
+        <script>/*<![CDATA[*/
+			if (window.location.hostname == 'help.reliasoft.com') {
+			const head = document.getElementsByTagName('head')[0];
+			const script = document.createElement('script');
+			script.type = 'text/javascript';
+			script.src = 'https://policy.app.cookieinformation.com/uc.js';
+			head.appendChild(script);
+			}/*]]>*/
+		</script>
+        <script type="text/javascript">/* <![CDATA[ */
+			window.dataLayer = window.dataLayer || [];
+			function gtag(){dataLayer.push(arguments);}
+			gtag('js', new Date());
+
+			gtag('config', 'UA-73405023-4');
+		/* ]]> */</script>
+        <script type="text/javascript" data-category-consent="cookie_cat_statistic">/* <![CDATA[ */	
+			$(document).ready(function(){
+			/* ----- record search terms with no results ------ */      
+			if($(".total-results").length == 0) {
+			/* not search results page */
+			} else {
+			/* check for any DOM changes in results number */
+			$(".total-results").on('DOMSubtreeModified', function () {
+			var totalResults = $(this).text();
+			/* strip quotes from term string */
+			var searchTerm = $(".query").text().replace(/\"/g, "");
+			/* if results number equals zero, send analytics event */
+			if (totalResults == "0") {
+			gtag('event', 'No results', {
+			'event_category': 'search',
+			'event_label': searchTerm,
+			});
+			}
+			});
+			}
+			});
+		/* ]]> */</script>
+    </head>
+    <body>
+        <div class="foundation-wrap off-canvas-wrapper">
+            <div class="off-canvas-wrapper-inner" data-off-canvas-wrapper="">
+                <aside class="off-canvas position-left" role="navigation" id="offCanvas" data-off-canvas="" data-position="left" data-mc-ignore="true">
+                    <ul class="off-canvas-accordion vertical menu off-canvas-list" data-accordion-menu="" data-mc-back-link="Back" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="True" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True">
+                    </ul>
+                </aside>
+                <div class="off-canvas-content inner-wrap" data-off-canvas-content="">
+                    <div data-sticky-container="" class="title-bar-container">
+                        <nav class="title-bar tab-bar sticky" role="banner" data-sticky="" data-options="marginTop:0" style="width:100%" data-sticky-on="only screen and (max-width: 1279px)" data-mc-ignore="true"><a class="skip-to-content fluid-skip showOnFocus" href="#">Skip To Main Content</a>
+                            <div class="middle title-bar-section outer-row clearfix">
+                                <div class="menu-icon-container relative clearfix">
+                                    <div class="central-account-wrapper">
+                                        <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                            <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                                <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <button class="menu-icon" aria-label="Show Navigation Panel" data-toggle="offCanvas"><span></span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="title-bar-layout outer-row">
+                                <div class="logo-wrapper"><a class="logo" href="current_application_intro.htm" alt="Logo"></a>
+                                </div>
+                                <div class="navigation-wrapper nocontent">
+                                    <ul class="navigation clearfix" role="navigation" data-mc-css-tree-node-has-children="has-children" data-mc-css-sub-menu="sub-menu" data-mc-expand-event="mouseenter" data-mc-top-nav-menu="True" data-mc-max-depth="3" data-mc-include-icon="False" data-mc-include-indicator="False" data-mc-include-children="True" data-mc-include-siblings="True" data-mc-include-parent="True" data-mc-toc="True">
+                                        <li class="placeholder" style="visibility:hidden"><a>placeholder</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="central-account-wrapper">
+                                    <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                        <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                            <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="nav-search-wrapper">
+                                    <div class="nav-search row">
+                                        <form class="search" action="#">
+                                            <div class="search-bar search-bar-container needs-pie">
+                                                <input class="search-field needs-pie" type="search" aria-label="Search Field" placeholder="Search" />
+                                                <div class="search-filter-wrapper"><span class="invisible-label" id="search-filters-label">Filter: </span>
+                                                    <div class="search-filter" aria-haspopup="true" aria-controls="sf-content" aria-expanded="false" aria-label="Search Filter" title="All Files" role="button" tabindex="0">
+                                                    </div>
+                                                    <div class="search-filter-content" id="sf-content">
+                                                        <ul>
+                                                            <li>
+                                                                <button class="mc-dropdown-item" aria-labelledby="search-filters-label filterSelectorLabel-00001"><span id="filterSelectorLabel-00001">All Files</span>
+                                                                </button>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                                <div class="search-submit-wrapper" dir="ltr">
+                                                    <div class="search-submit" title="Search" role="button" tabindex="0"><span class="invisible-label">Submit Search</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </nav>
+                    </div>
+                    <div class="main-section">
+                        <div class="row outer-row sidenav-layout">
+                            <nav class="sidenav-wrapper">
+                                <div class="sidenav-container">
+                                    <ul class="off-canvas-accordion vertical menu sidenav" data-accordion-menu="" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu accordion-menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="False" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True" data-mc-side-nav-menu="True">
+                                    </ul>
+                                </div>
+                            </nav>
+                            <div class="body-container">
+                                <div data-mc-content-body="True">
+                                    <p class="page-title"> <span class="mc-variable Primary.Product variable">Weibull++</span> Version <span class="mc-variable Primary.Version4digit variable">2023</span> <span class="mc-variable Primary.Publication variable">Online Help</span></p>
+                                    <div class="nocontent">
+                                        <div class="MCBreadcrumbsBox_0 breadcrumbs" role="navigation" aria-label="Breadcrumbs" data-mc-breadcrumbs-divider=" / " data-mc-breadcrumbs-count="3" data-mc-toc="True"><span class="MCBreadcrumbsPrefix"> </span>
+                                        </div>
+                                    </div>
+                                    <div class="buttons popup-container clearfix topicToolbarProxy mc-component nocontent" style="mc-topic-toolbar-items: Home PreviousTopic NextTopic Back Forward Separator Print;">
+                                        <div class="button-group-container-left">
+                                            <button class="button needs-pie previous-topic-button" title="Navigate previous" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate previous">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <button class="button needs-pie next-topic-button" title="Navigate next" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate next">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <div class="button-separator">
+                                            </div>
+                                            <button class="button needs-pie print-button" title="Print">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Print">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div role="main" id="mc-main-content">
+                                        <div class="wrapper">
+                                            <div class="leftCol">
+                                                <h1><span class="mc-variable System.Title variable">Expected Failure Times Plot</span>
+                                                </h1>
+                                                <p>The Expected Failure Times plot provides a visual depiction of 
+		 what failure times you can expect to observe when you implement 
+		 a particular test plan. If you perform the test and enter the 
+		 actual failures as they’re observed, you can use the plot to monitor 
+		 whether the test is proceeding as planned, which could provide 
+		 an early warning that adjustments may be needed. The ReliaWiki 
+		 resource portal has more information on the Expected Failure Times 
+		 Plot at: <a href="http://www.reliawiki.org/index.php/Reliability_Test_Design" target="_blank">http://www.reliawiki.org/index.php/Reliability 
+		 Test Design</a>.</p>
+                                                <p class="Note"><span style="font-weight: bold;font-style: italic;">Tip:</span> 
+		 You can also use this plot to determine whether a specified reliability 
+		 demonstration test will exceed the allowable number of failures. 
+		 For example, if you have designed a zero-failure test and wish 
+		 to determine whether zero failures will occur during the test, 
+		 you could examine the lower confidence bound of the first predicted 
+		 failure for that test. This information will help you determine 
+		 whether a failure is likely to occur before the end of the test.</p>
+                                                <h2>Generating an Expected Failure Times Plot</h2>
+                                                <p>Follow the steps outlined below to generate an Expected Failure 
+		 Times plot.</p>
+                                                <ul style="list-style: disc;">
+                                                    <li>Enter the sample size, two-sided confidence level and 
+			 acceleration factor in the <span style="font-weight: bold;">Plot 
+			 Setup</span> area of the control panel.<br /><br />The acceleration factor is obtained by dividing the product’s 
+			 life at the use stress level by its life at the accelerated 
+			 stress level to be used in the test, if applicable. For example, 
+			 if the product has a life of 100 hours at the use stress level 
+			 and it is being tested at an accelerated stress level that 
+			 reduces its life to 50 hours, then the acceleration factor 
+			 is 2. If you are testing units under normal operating conditions, 
+			 then the acceleration factor is 1.</li>
+                                                </ul>
+                                                <ul style="list-style: disc;">
+                                                    <li>Define the expected life distribution for your product, 
+			 and then choose the time units to be used in the calculations. 
+			 To enter the parameters, click the arrow in the <span style="font-weight: bold;">Expected 
+			 Failure Model</span> area.</li>
+                                                </ul>
+                                                <ol style="list-style: disc;">
+                                                    <ul style="list-style: disc;">
+                                                        <li>
+				A window will appear where you can select a life 
+				 distribution and enter its parameters. If the estimated 
+				 values of the distribution parameters are not available, 
+				 you can use the 
+				<a href="quick_parameter_experimenter.htm">Quick 
+				 Parameter Estimator</a> (QPE) to solve for them.</li>
+                                                    </ul>
+                                                </ol>
+                                                <p style="text-align: center;color: #ff0000;">
+                                                    <img src="images/icon_qpe.png" alt="" title="" style="border: none;" border="0" />
+                                                </p>
+                                                <ol style="list-style: disc;">
+                                                    <ul style="list-style: disc;">
+                                                        <li>
+				In the same window, select the time units (e.g., 
+				 hours) that will be used in the test. Then click 
+				<span style="font-weight: bold;">OK</span> to close the window 
+				 and generate the plot.</li>
+                                                    </ul>
+                                                </ol>
+                                                <p class="Note-indent1"><span style="font-weight: bold;font-style: italic;">Note:</span> 
+		 You can also get the parameters and time units from a calculated 
+		 data sheet in the current project by clicking the <span style="font-weight: bold;">Get 
+		 Failure Model</span> icon on the control panel. After you select 
+		 the data sheet, click the <span style="font-weight: bold;">Redraw 
+		 Plot</span> icon to generate the plot.</p>
+                                                <ul style="list-style: disc;">
+                                                    <li>The plot will show the predicted failures times for 
+			 each test unit with a margin of error corresponding to the 
+			 confidence level you entered in the <span style="font-weight: bold;">Plot 
+			 Setup</span> area. The three vertical tick marks on each line 
+			 display the lower confidence bound, median value and upper 
+			 confidence bound for the expected failure time of a tested 
+			 unit.</li>
+                                                </ul>
+                                                <p style="text-align: center;">
+                                                    <img src="images/eft_plot.png" alt="" title="" style="border: none;" border="0" />
+                                                </p>
+                                                <ul style="list-style: disc;">
+                                                    <li>To display actual failure times as points that can be 
+			 compared against the estimated intervals, click the arrow 
+			 in the <span style="font-weight: bold;">Actual Failures</span> 
+			 box. A table will appear where you can enter the recorded 
+			 failure times, as shown next. The entered times will be automatically 
+			 sorted from least to greatest.</li>
+                                                </ul>
+                                                <p style="margin-left: 0px;text-align: center;">
+                                                    <img src="images/eft_actual_failures_table.png" alt="" title="" style="border: none;" border="0" />
+                                                </p>
+                                                <p class="Note-indent1"><span style="font-weight: bold;font-style: italic;">Tip:</span> 
+		 If you have a column of data copied to the Clipboard (e.g., from 
+		 a data sheet), you can click the Clipboard icon at the top of 
+		 the Time column to paste the data into the table.</p>
+                                                <p>You can view a calculated value by pointing to the relevant 
+		 vertical tick mark on the plot. Alternatively, click <span style="font-weight: bold;">Results 
+		 (...)</span> in the <span style="font-weight: bold;">Expected 
+		 Failure Time</span> area of the control panel to view all calculated 
+		 values at once.</p>
+                                                <h2>Additional Control Panel Options</h2>
+                                                <p>The control panel also includes the following options:</p>
+                                                <ul style="list-style: disc;">
+                                                    <li><span style="font-weight: bold;">Plot Options</span> 
+			 area:
+                   <ul style="list-style: disc;"><li><span style="font-weight: bold;">Keep Aspect Ratio</span> 
+				 maintains the ratio of the horizontal size of the plot 
+				 graphic to the vertical size when you resize the plot.</li><li><span style="font-weight: bold;">Automatically Refresh</span> 
+				 will automatically update the plot whenever any of the 
+				 inputs change. If this option is cleared, you will have 
+				 to click the <span style="font-weight: bold;">Redraw Plot</span> 
+				 icon to update the plot.</li></ul></li>
+                                                    <li><span style="font-weight: bold;">X-Axis Scaling</span> 
+			 area, select the <span style="font-weight: bold;">Linear</span> 
+			 check box to use a linear scale for time. Select the <span style="font-weight: bold;">Logarithmic</span> check box to 
+			 use a logarithmic scale.</li>
+                                                    <li><span style="font-weight: bold;">Scaling</span> area, 
+			 the <span style="font-weight: bold;">X</span> and <span style="font-weight: bold;">Y</span> 
+			 boxes show the minimum and maximum values for the x- and y-axes. 
+			 To change these values, clear the check box beside the value 
+			 range. If it is selected, the application will automatically 
+			 choose appropriate values for the range.</li>
+                                                    <li><span style="font-weight: bold;">Plot Setup</span> icon 
+			 opens the <a href="plot_setup.htm">Plot Setup window</a>, 
+			 which allows you to customize most aspects of the plot including 
+			 the titles, line styles and point styles.</li>
+                                                    <li><span style="font-weight: bold;">RS Draw</span> icon 
+			 launches <a href="reliasoft_draw.htm">ReliaSoft Draw</a>, 
+			 which allows you to annotate your plot and view your plot 
+			 in greater detail.</li>
+                                                    <li><span style="font-weight: bold;">Export Plot</span> 
+			 icon opens the Save As window, which allows you to save the 
+			 current plot graphic in *.jpg, *.gif, *.png or *.wmf format.</li>
+                                                </ul>
+                                                <!-- closing leftCol div -->
+                                            </div>
+                                            <div class="rightCol" data-mc-conditions="Primary.online_only">
+                                                <h4>Related Topics and Links</h4>
+                                                <ul class="related_topics_internal">
+                                                    <li style="text-align: left;"><a href="test_design_assistant.htm">Test 
+			 Design Assistant</a>
+                                                    </li>
+                                                    <li style="text-align: left;"><a href="expected_failure_time_plot_example.htm">Expected 
+			 Failure Times Plot Example</a>
+                                                    </li>
+                                                </ul>
+                                                <!-- closing rightCol div -->
+                                            </div>
+                                            <!-- closing wrapper div -->
+                                        </div>
+                                    </div>
+                                    <p class="footer-text"><a href="copyright.htm"><span style="text-decoration: none;">© </span><span class="mc-variable Primary.Year variable">2023</span><span style="text-decoration: none;"> </span><span class="mc-variable Primary.Company variable">Hottinger Bruel &amp; Kjaer Inc.</span><span style="text-decoration: none;"> All rights reserved.</span></a>
+                                    </p>
+                                    <script type="text/javascript">/*<![CDATA[*/$('a[target="_blank"]').attr("rel", "noopener");/*]]>*/</script>
+                                </div>
+                            </div>
+                        </div>
+                    </div><a data-close="true"></a>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>

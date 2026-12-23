@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" class="_Skins_HTML5___Side_Navigation" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../" data-mc-has-content-body="True" data-mc-toc-path="Life Data Analysis Folios|Weibull++ Life Data Folios|Special Analysis Methods" data-mc-conditions="Primary.Weibull" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic;Default" data-mc-preload-images="false" data-mc-in-preview-mode="false">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><title>Competing Failure Modes (CFM) Analysis</title>
+        <script type="text/javascript" async="async" src="" data-consent-src="https://www.googletagmanager.com/gtag/js?id=UA-73405023-4" data-category-consent="cookie_cat_statistic">
+        </script>
+        <link href="../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/foundation.6.2.3.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <style>/*&lt;meta /&gt;*/
+
+.button.previous-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.next-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.separator-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.print-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.needs-pie
+{
+	behavior: url('../Resources/Scripts/PIE-no-motw.htc');
+}
+
+</style>
+        <link href="resources/stylesheets/styles.css" rel="stylesheet" type="text/css" />
+        <script src="../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../Resources/Scripts/purify.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.config.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/foundation.6.2.3_custom.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/plugins.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/MadCapAll.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="https://code.jquery.com/jquery-2.2.4.min.js">
+        </script>
+        <script>/*<![CDATA[*/
+			if (window.location.hostname == 'help.reliasoft.com') {
+			const head = document.getElementsByTagName('head')[0];
+			const script = document.createElement('script');
+			script.type = 'text/javascript';
+			script.src = 'https://policy.app.cookieinformation.com/uc.js';
+			head.appendChild(script);
+			}/*]]>*/
+		</script>
+        <script type="text/javascript">/* <![CDATA[ */
+			window.dataLayer = window.dataLayer || [];
+			function gtag(){dataLayer.push(arguments);}
+			gtag('js', new Date());
+
+			gtag('config', 'UA-73405023-4');
+		/* ]]> */</script>
+        <script type="text/javascript" data-category-consent="cookie_cat_statistic">/* <![CDATA[ */	
+			$(document).ready(function(){
+			/* ----- record search terms with no results ------ */      
+			if($(".total-results").length == 0) {
+			/* not search results page */
+			} else {
+			/* check for any DOM changes in results number */
+			$(".total-results").on('DOMSubtreeModified', function () {
+			var totalResults = $(this).text();
+			/* strip quotes from term string */
+			var searchTerm = $(".query").text().replace(/\"/g, "");
+			/* if results number equals zero, send analytics event */
+			if (totalResults == "0") {
+			gtag('event', 'No results', {
+			'event_category': 'search',
+			'event_label': searchTerm,
+			});
+			}
+			});
+			}
+			});
+		/* ]]> */</script>
+    </head>
+    <body>
+        <div class="foundation-wrap off-canvas-wrapper">
+            <div class="off-canvas-wrapper-inner" data-off-canvas-wrapper="">
+                <aside class="off-canvas position-left" role="navigation" id="offCanvas" data-off-canvas="" data-position="left" data-mc-ignore="true">
+                    <ul class="off-canvas-accordion vertical menu off-canvas-list" data-accordion-menu="" data-mc-back-link="Back" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="True" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True">
+                    </ul>
+                </aside>
+                <div class="off-canvas-content inner-wrap" data-off-canvas-content="">
+                    <div data-sticky-container="" class="title-bar-container">
+                        <nav class="title-bar tab-bar sticky" role="banner" data-sticky="" data-options="marginTop:0" style="width:100%" data-sticky-on="only screen and (max-width: 1279px)" data-mc-ignore="true"><a class="skip-to-content fluid-skip showOnFocus" href="#">Skip To Main Content</a>
+                            <div class="middle title-bar-section outer-row clearfix">
+                                <div class="menu-icon-container relative clearfix">
+                                    <div class="central-account-wrapper">
+                                        <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                            <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                                <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <button class="menu-icon" aria-label="Show Navigation Panel" data-toggle="offCanvas"><span></span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="title-bar-layout outer-row">
+                                <div class="logo-wrapper"><a class="logo" href="current_application_intro.htm" alt="Logo"></a>
+                                </div>
+                                <div class="navigation-wrapper nocontent">
+                                    <ul class="navigation clearfix" role="navigation" data-mc-css-tree-node-has-children="has-children" data-mc-css-sub-menu="sub-menu" data-mc-expand-event="mouseenter" data-mc-top-nav-menu="True" data-mc-max-depth="3" data-mc-include-icon="False" data-mc-include-indicator="False" data-mc-include-children="True" data-mc-include-siblings="True" data-mc-include-parent="True" data-mc-toc="True">
+                                        <li class="placeholder" style="visibility:hidden"><a>placeholder</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="central-account-wrapper">
+                                    <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                        <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                            <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="nav-search-wrapper">
+                                    <div class="nav-search row">
+                                        <form class="search" action="#">
+                                            <div class="search-bar search-bar-container needs-pie">
+                                                <input class="search-field needs-pie" type="search" aria-label="Search Field" placeholder="Search" />
+                                                <div class="search-filter-wrapper"><span class="invisible-label" id="search-filters-label">Filter: </span>
+                                                    <div class="search-filter" aria-haspopup="true" aria-controls="sf-content" aria-expanded="false" aria-label="Search Filter" title="All Files" role="button" tabindex="0">
+                                                    </div>
+                                                    <div class="search-filter-content" id="sf-content">
+                                                        <ul>
+                                                            <li>
+                                                                <button class="mc-dropdown-item" aria-labelledby="search-filters-label filterSelectorLabel-00001"><span id="filterSelectorLabel-00001">All Files</span>
+                                                                </button>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                                <div class="search-submit-wrapper" dir="ltr">
+                                                    <div class="search-submit" title="Search" role="button" tabindex="0"><span class="invisible-label">Submit Search</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </nav>
+                    </div>
+                    <div class="main-section">
+                        <div class="row outer-row sidenav-layout">
+                            <nav class="sidenav-wrapper">
+                                <div class="sidenav-container">
+                                    <ul class="off-canvas-accordion vertical menu sidenav" data-accordion-menu="" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu accordion-menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="False" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True" data-mc-side-nav-menu="True">
+                                    </ul>
+                                </div>
+                            </nav>
+                            <div class="body-container">
+                                <div data-mc-content-body="True">
+                                    <p class="page-title"> <span class="mc-variable Primary.Product variable">Weibull++</span> Version <span class="mc-variable Primary.Version4digit variable">2023</span> <span class="mc-variable Primary.Publication variable">Online Help</span></p>
+                                    <div class="nocontent">
+                                        <div class="MCBreadcrumbsBox_0 breadcrumbs" role="navigation" aria-label="Breadcrumbs" data-mc-breadcrumbs-divider=" / " data-mc-breadcrumbs-count="3" data-mc-toc="True"><span class="MCBreadcrumbsPrefix"> </span>
+                                        </div>
+                                    </div>
+                                    <div class="buttons popup-container clearfix topicToolbarProxy mc-component nocontent" style="mc-topic-toolbar-items: Home PreviousTopic NextTopic Back Forward Separator Print;">
+                                        <div class="button-group-container-left">
+                                            <button class="button needs-pie previous-topic-button" title="Navigate previous" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate previous">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <button class="button needs-pie next-topic-button" title="Navigate next" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate next">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <div class="button-separator">
+                                            </div>
+                                            <button class="button needs-pie print-button" title="Print">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Print">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div role="main" id="mc-main-content">
+                                        <div class="wrapper">
+                                            <div class="leftCol">
+                                                <h1><span class="mc-variable System.Title variable">Competing Failure Modes (CFM) Analysis</span>
+                                                </h1>
+                                                <div id="microcontent1">
+                                                    <p>Often, a product could fail due to any of several possible causes 
+		 of failure. For a non-repairable component, each unit can only 
+		 fail once; hence, if the occurrence of any one failure mode results 
+		 in a failure of the component, then the failure modes are said 
+		 to "compete" to cause the failure. This can be viewed 
+		 as a series reliability model, where the overall reliability is 
+		 equal to the product of the reliability equations for all of the 
+		 failure modes, or:</p>
+                                                    <table cellspacing="0">
+                                                        <col style="width: 658px;" />
+                                                        <col style="width: 48px;" />
+                                                        <tr>
+                                                            <td>
+                                                                <p style="text-align: center;">
+                                                                    <img src="images/cfm_eqn1.png" alt="" title="" style="border: none;" width="393" height="60" border="0" />
+                                                                </p>
+                                                            </td>
+                                                            <td>
+                                                                <p class="topic-only">(1)</p>
+                                                            </td>
+                                                        </tr>
+                                                    </table>
+                                                    <p>where <span style="font-style: italic;">n</span> is the number 
+		 of failure modes considered. Note that competing failure modes 
+		 (CFM) analysis can be performed only when the product is non-repairable 
+		 and when it can be assumed that the failure modes are statistically 
+		 independent (i.e., the occurrence of one failure mode does not 
+		 affect the probability of occurrence for the other failure modes). 
+		 Furthermore, the Competing Failure Modes option that is built-in 
+		 to the Weibull++ life data folio supports the analysis of up to 
+		 four competing failure modes and applies the same distribution 
+		 to analyze all of the modes. If your analysis does not fit these 
+		 conditions, it may be more appropriate to use a <a href="#Complex_Competing_Failure_Modes_Analysis">reliability 
+		 block diagram (RBD) analysis</a> approach.</p>
+                                                    <p>The ReliaWiki resource portal provides more information about 
+		 competing failure modes analysis at: <a href="http://www.reliawiki.org/index.php/Competing_Failure_Modes_Analysis" target="blank">http://www.reliawiki.org/index.php/Competing_Failure_Modes_Analysis</a>.</p>
+                                                    <p class="Note"><span style="font-weight: bold;font-style: italic;">Tip:</span> 
+		 When it is not possible to categorize your data set into distinct 
+		 modes, <a href="mixed_weibull_analysis.htm">mixed Weibull analysis</a> 
+		 may be more appropriate.</p>
+                                                </div>
+                                                <h2>Example</h2>
+                                                <p>Consider a water pump that is considered failed when either 
+		 its gasket or its valve fails. To use CFM analysis in a Weibull++ 
+		 life data folio, you must categorize each failure time into distinct 
+		 <a href="subset_ids.htm">subset IDs</a>. The following data sheet 
+		 shows the categorized failure times.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/cfm_data_sheet.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <p class="Note"><span style="font-weight: bold;font-style: italic;">Note:</span> 
+		 The subset ID can be any text up to 30 characters, including spaces. 
+		 For example, "A _ _ X" is not the same as "A _ 
+		 X" where " _ " is used to designate a space.</p>
+                                                <p>On the Main page of the control panel, choose <span style="font-weight: bold;">Competing 
+		 Failure Modes</span> and then choose a distribution that is appropriate 
+		 to analyze the data for each failure mode (for this example, choose 
+		 <span style="font-weight: bold;">CFM-Weibull</span>). Next, select 
+		 <span style="font-weight: bold;">MLE</span> as the parameter estimation 
+		 method and click <span style="font-weight: bold;">Calculate</span>. 
+		 You will be presented with a list of all the subset IDs in your 
+		 data sheet, as in the figure shown next. If you have more than 
+		 one subset ID column in your data sheet, a drop-down list will 
+		 be available to allow you to choose which column to use in the 
+		 analysis.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/cfm_select_subsets_507x323.png" alt="" title="" style="border: none;width: 507;height: 323;" border="0" />
+                                                </p>
+                                                <p>You can define up to four modes to include in the CFM analysis, 
+		 and each mode can be associated with one or more subset IDs. (For 
+		 example, consider a product with components A, B and C, where 
+		 components B and C are identical, used in two places in the product 
+		 and subjected to identical stresses. In this case, components 
+		 B and C are expected to exhibit identical failure modes; therefore, 
+		 they can be analyzed together and grouped under a single mode 
+		 for CFM analysis.)</p>
+                                                <p>First, select the subset ID(s) in the <span style="font-weight: bold;">Available 
+		 Subsets</span> column. Then select a mode from the <span style="font-weight: bold;">Modes</span> 
+		 column and click the arrow buttons to assign the selected subset 
+		 ID(s) to the selected mode. You can also double-click or drag 
+		 a subset ID to assign it to a mode.</p>
+                                                <p>Assign "Gasket failure" to "Mode 1" and 
+		 "Valve failure" to "Mode 2," and then click 
+		 <span style="font-weight: bold;">OK</span>. Weibull++ will automatically 
+		 calculate the parameters for each mode separately.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/cfm_select_mode.png" alt="" title="" style="border: none;" border="0" />
+                                                </p>
+                                                <p>To visualize how each failure mode contributes to the water 
+		 pump’s overall probability of failure, click the <span style="font-weight: bold;">Plot</span> 
+		 icon on the control panel. The solution of the probability line 
+		 is based on Eqn. (1). All other plots and the calculations you 
+		 perform via the <a href="qcp_calculations_for_life_data_analysis.htm">Quick 
+		 Calculation Pad (QCP)</a> are also based on the same equation.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/cfm_plot_650x539.png" alt="" title="" style="border: Solid 1px #000000;border-width: 1px;border-style: solid;width: 650;height: 539;" border="1" />
+                                                </p>
+                                                <h2><a name="Complex_Competing_Failure_Modes_Analysis" id="Complex_Competing_Failure_Modes_Analysis"></a>Using 
+		 Reliability Block Diagrams (RBDs) for Failure Modes Analysis</h2>
+                                                <p>As mentioned above, the competing failure modes (CFM) analysis 
+		 options that are built into the Weibull++ life data folio (e.g., 
+		 CFM-Weibull, CFM-lognormal, etc.) assume a simple series reliability 
+		 model and use only one type of distribution to analyze all the 
+		 modes. When your analysis is more complicated, Weibull++ offers 
+		 a different method for failure modes analysis. The method described 
+		 next applies in any or all of the following circumstances:</p>
+                                                <ul style="list-style: disc;">
+                                                    <li>The analysis involves more than four failure modes.</li>
+                                                    <li>The failure modes are described by different life distributions.</li>
+                                                    <li>The relationship between the failure modes does not 
+			 follow a series configuration. For example, if more than one 
+			 failure mode must occur together in order for the component 
+			 to fail, a parallel configuration must be used for the analysis 
+			 and this is referred to as "complex failure modes analysis" 
+			 rather than "competing failure modes analysis."</li>
+                                                </ul>
+                                                <h3>Example</h3>
+                                                <p>Using the same water pump system in the previous example, we'll 
+		 create an RBD that illustrates the relationship between the failure 
+		 modes.</p>
+                                                <p>The first step is to analyze separately the data due to each 
+		 mode. When you analyze the data set of a particular mode, the 
+		 failure times for all other competing modes are considered to 
+		 be suspensions. This captures the fact that those units operated 
+		 for a period of time without experiencing the failure mode of 
+		 interest before they were removed from observation when they failed 
+		 due to another mode. You can easily perform this step via the 
+		 <a href="batch_auto_run.htm">Batch Auto Run</a> utility. To do 
+		 this, follow the steps below:</p>
+                                                <ol style="list-style: decimal;">
+                                                    <li value="1">In the data sheet that contains the failure times for 
+			 the gasket and valve, open the Batch Auto Run utility by choosing 
+			 <span style="font-weight: bold;">Life Data &gt; Options &gt; 
+			 Batch Auto Run</span> or by clicking the icon on the Main 
+			 page of the control panel.</li>
+                                                </ol>
+                                                <p style="text-align: center;">
+                                                    <img src="images/icon_batchautorun.png" alt="" title="" style="border: none;" width="24" height="24" border="0" />
+                                                </p>
+                                                <ol start="2" style="list-style: decimal;">
+                                                    <li value="2">In the Batch Auto Run window, click the <span style="font-weight: bold;">Select 
+			 All Available</span> button at the bottom of the window to 
+			 automatically include all the modes in the batch auto run 
+			 process.</li>
+                                                    <li value="3">Click the <span style="font-weight: bold;">Processing 
+			 Preferences</span> tab and select the option shown next.</li>
+                                                </ol>
+                                                <p style="text-align: center;">
+                                                    <img src="images/cfm_batch_auto_run.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <ol start="3" style="list-style: decimal;">
+                                                    <li value="3">Click <span style="font-weight: bold;">OK</span>. The 
+			 data set for each mode will be extracted to separate data 
+			 sheets in the folio. Select an appropriate distribution for 
+			 each failure mode and estimate the parameters for each separate 
+			 data sheet. (For this example, use the <span style="font-weight: bold;">2P-Weibull</span> 
+			 distribution and the <span style="font-weight: bold;">MLE</span> 
+			 parameter estimation method for both data sheets).</li>
+                                                    <li value="4">The next step is to describe the relationships between 
+			 the failure modes. Add an RBD to the project by right-clicking 
+			 the RBD folder in the current project explorer and choosing 
+			 <span style="font-weight: bold;">Add Diagram</span> 
+			 on the shortcut menu.</li>
+                                                </ol>
+                                                <p style="text-align: center;">
+                                                    <img src="images/icon_diagram.png" alt="" title="" style="border: none;" width="24" height="24" border="0" />
+                                                </p>
+                                                <p class="indent-level1">This creates a reliability block diagram 
+		 (RBD) folio, which gives you the ability to create blocks that 
+		 represent the failure modes. You can use arrows to connect the 
+		 blocks in an appropriate configuration to describe the relationship 
+		 between the failure modes and show how each mode can result in 
+		 a failure for the product. The following RBD shows that the water 
+		 pump will fail if either the gasket or valve fails.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/cfm_diagram.png" alt="" border="0" />
+                                                </p>
+                                                <p>Following are brief descriptions on how to build the diagram 
+		 shown here. For complete instructions, see <a href="building_diagrams_in_weibull_alta.htm">Building 
+		 Diagrams in Weibull++</a>.</p>
+                                                <ol style="list-style: decimal;">
+                                                    <li value="1">Add a junction block by choosing <span style="font-weight: bold;">Diagram 
+			 &gt; Blocks &gt; Add Junction</span>. The junction block serves 
+			 as a unique starting point for the diagram.</li>
+                                                    <li value="2">Add blocks by choosing <span style="font-weight: bold;">Diagram 
+			 &gt; Blocks &gt; Add Block</span>. You will be asked to select 
+			 the data sheet of the failure mode that the block will represent.</li>
+                                                    <li value="3">Add nodes by choosing <span style="font-weight: bold;">Diagram 
+			 &gt; Blocks &gt; Add Node</span>. The nodes act as switches 
+			 that the diagram paths move through.</li>
+                                                    <li value="4">Add arrows by choosing <span style="font-weight: bold;">Diagram 
+			 &gt; Settings &gt; Connect Blocks</span>.</li>
+                                                    <li value="5">To analyze the diagram, choose <span style="font-weight: bold;">Diagram 
+			 &gt; Analysis &gt; Analyze</span> or click the icon on the 
+			 control panel of the RBD folio.</li>
+                                                </ol>
+                                                <p style="text-align: center;">
+                                                    <img src="images/icon_calculate.png" alt="" title="" style="border: none;" width="24" height="24" border="0" />
+                                                </p>
+                                                <p>All reliability calculations performed via the QCP tool of the 
+		 RBD folio will be based on the resulting reliability equation 
+		 of the diagram.</p>
+                                                <p class="Note"><span style="font-weight: bold;font-style: italic;">Tip:</span> 
+		 ReliaSoft's advanced reliability block diagram software, <a href="https://www.reliasoft.com/products/reliability-analysis/blocksim" target="_blank">BlockSim</a>, can handle advanced configurations 
+		 and analyses such as dependent failure modes (i.e., the occurrence 
+		 of one failure mode affects the probability of occurrence of the 
+		 other modes).</p>
+                                                <!-- closing leftCol div -->
+                                            </div>
+                                            <div class="rightCol" data-mc-conditions="Primary.online_only">
+                                                <h4>Related Topics and Links</h4>
+                                                <ul class="related_topics_internal">
+                                                    <li style="text-align: left;"><a href="weibull_standard_folios.htm">Weibull++ 
+			 Life Data Folio</a>
+                                                    </li>
+                                                    <li style="text-align: left;"><a href="weibull_alta_diagrams.htm">Weibull++ 
+			 Diagrams</a>
+                                                    </li>
+                                                    <li style="text-align: left;"><a href="subset_ids.htm">Subset 
+			 IDs</a>
+                                                    </li>
+                                                </ul>
+                                                <ul class="related_topics_external">
+                                                    <li style="text-align: left;">
+                                                        <img src="images/icon_external_reference_book.png" alt="" style="border: none;" border="0" />&#160;<a href="http://www.reliawiki.org/index.php/Competing_Failure_Modes_Analysis" target="_blank">ReliaWiki: 
+			 Competing Failure Modes Analysis</a></li>
+                                                </ul>
+                                                <!-- closing rightCol div -->
+                                            </div>
+                                            <!-- closing wrapper div -->
+                                        </div>
+                                    </div>
+                                    <p class="footer-text"><a href="copyright.htm"><span style="text-decoration: none;">© </span><span class="mc-variable Primary.Year variable">2023</span><span style="text-decoration: none;"> </span><span class="mc-variable Primary.Company variable">Hottinger Bruel &amp; Kjaer Inc.</span><span style="text-decoration: none;"> All rights reserved.</span></a>
+                                    </p>
+                                    <script type="text/javascript">/*<![CDATA[*/$('a[target="_blank"]').attr("rel", "noopener");/*]]>*/</script>
+                                </div>
+                            </div>
+                        </div>
+                    </div><a data-close="true"></a>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>
