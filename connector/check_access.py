@@ -1,0 +1,100 @@
+"""Check Windows OLE DB access to the original XFMEA demo. No installs or downloads."""
+from contextlib import contextmanager
+import hashlib
+from pathlib import Path
+import struct
+import sys
+from tempfile import TemporaryDirectory
+
+SAMPLE = "RSDatabase1.rsr23"
+SHA256 = "82c017208017944f9d5f322f7fee35174f0938459fc4f29284b962e9bd24b071"
+ACE = ("Microsoft.ACE.OLEDB.16.0", "Microsoft.ACE.OLEDB.12.0")
+JET = "Microsoft.Jet.OLEDB.4.0"
+
+
+def registration(provider, bits):
+    import winreg
+
+    view = winreg.KEY_WOW64_64KEY if bits == 64 else winreg.KEY_WOW64_32KEY
+    def default(key):
+        with winreg.OpenKey(winreg.HKEY_CLASSES_ROOT, key, 0, winreg.KEY_READ | view) as k:
+            return winreg.QueryValueEx(k, "")[0]
+    try:
+        clsid = default(provider + r"\CLSID")
+        return "registered" if default(rf"CLSID\{clsid}\InprocServer32") else "incomplete"
+    except FileNotFoundError:
+        return "not found"
+    except OSError:
+        return "unknown"
+
+
+@contextmanager
+def disposable(obj):
+    try:
+        yield obj
+    finally:
+        obj.Dispose()
+
+
+def read_effect(ole, provider, path):
+    options = ole.OleDbConnectionStringBuilder()
+    options.Provider = provider
+    options.DataSource = str(path)
+    options["Mode"] = "Read"
+    options["OLE DB Services"] = -2  # Disable resource pooling for this temporary file.
+    with disposable(ole.OleDbConnection(options.ConnectionString)) as connection:
+        connection.Open()
+        with disposable(connection.CreateCommand()) as command:
+            command.CommandText = "SELECT [Dsc] FROM [fmEffect] WHERE [EffectID] = 1"
+            return command.ExecuteScalar() == "Effect 1"
+
+
+def main():
+    if sys.platform != "win32":
+        print("Run this check on the Windows laptop.")
+        return 2
+    bits = struct.calcsize("P") * 8
+    print(f"Python {bits}-bit")
+    for width in (64, 32):
+        for provider in ACE + ((JET,) if width == 32 else ()):
+            print(f"{width}-bit {provider} {registration(provider, width)}")
+
+    here = Path(__file__).resolve().parent
+    sample = next((folder / SAMPLE for folder in (here, here.parent)
+                   if (folder / SAMPLE).is_file()), None)
+    if sample is None:
+        print(f"Read test skipped. Put the original {SAMPLE} beside this script.")
+        return 2
+    data = sample.read_bytes()
+    if hashlib.sha256(data).hexdigest() != SHA256:
+        print("Read test skipped. The file does not match the original demo.")
+        return 2
+    try:
+        from pythonnet import load
+        load("netfx")
+        import clr
+        clr.AddReference("System.Data")
+        from System.Data import OleDb
+    except Exception as exc:
+        print("Could not load pythonnet and .NET Framework:", type(exc).__name__)
+        return 2
+
+    # Try the actual runtime even if the registry check was inconclusive.
+    with TemporaryDirectory() as folder:
+        for index, provider in enumerate(ACE + ((JET,) if bits == 32 else ())):
+            path = Path(folder) / f"sample{index}.mdb"
+            path.write_bytes(data)
+            try:
+                if read_effect(OleDb, provider, path):
+                    print(f"PASS {bits}-bit {provider} read the expected effect from a copy.")
+                    return 0
+                print(provider, "unexpected sample value")
+            except Exception as exc:
+                code = getattr(exc, "HResult", None)
+                print(provider, type(exc).__name__, "" if code is None else f"0x{code & 0xffffffff:08X}")
+    print(f"No successful sample read in {bits}-bit Python.")
+    return 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())
