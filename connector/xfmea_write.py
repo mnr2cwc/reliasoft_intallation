@@ -18,10 +18,13 @@ def _one(db, table, key, value):
     return matches[0]
 
 
+_HISTORY = ("fmChangeLog", "fmChangeLogChange", "fmChangeLogRevision",
+            "fmChangeLogRevisionReview", "rsProjectHistory", "rsProjectHistoryLog",
+            "rsValueHistory")
+
+
 def _check_project(db, project_id):
-    for name in ("fmChangeLog", "fmChangeLogChange", "fmChangeLogRevision",
-                 "fmChangeLogRevisionReview", "rsProjectHistory", "rsProjectHistoryLog",
-                 "rsValueHistory"):
+    for name in _HISTORY:
         if db.getTable(name).getRowCount():
             raise ValueError(f"Test copies with {name} records are unsupported")
     project = _one(db, "rsProject", "ProjectID", project_id)

@@ -1,16 +1,16 @@
 # XFMEA 2023 Python connector reference and investigation notes
 
-Start with the [Python guide](README.md) to install the connector in your MBSE environment. This reference also includes the earlier standalone experiments. Run the relative-path examples on this page from the `connector` directory. The two sample databases are one level up in the repo root.
+Start with the [Python guide](README.md) to install the connector in your MBSE environment. This reference also includes the earlier standalone experiments. Run the relative-path examples on this page from the `connector` directory. The sample databases are one level up in the repo root.
 
 ## Read, create and edit a Standard FMEA hierarchy
 
-Use [xfmea_project.py](xfmea_project.py) with the read or write environment described below. [example_fmea.py](example_fmea.py) demonstrates a complete create, close, reopen and edit cycle. It accepts a source path and a new output path. The original sample and the working test file are distinct.
+Use [xfmea_project.py](xfmea_project.py) with the Windows environment described in the Python guide. [example_fmea.py](example_fmea.py) demonstrates a complete create, close, reopen and edit cycle. It accepts a source path and a new output path. The original sample and the working test file are distinct.
 
 ```powershell
 .\.venv\Scripts\python.exe example_fmea.py ../RSDatabase1.rsr23 new-example.rsr23
 ```
 
-The tracked `../RSDatabase1-Python.rsr23` already contains the fictional fan example alongside System 1. The example uses test user ID 1, project 1 and illustrative ratings. It has been checked by database readers. The earlier separate experiments confirmed XFMEA could display one edited and one newly created effect. The full new hierarchy still needs a Windows UI check.
+The tracked `../RSDatabase1-Python.rsr23` already contains the fictional fan example alongside System 1. The offline example used test user ID 1, project 1 and illustrative ratings. Windows uses the connected user. It has been checked by database readers. The earlier separate experiments confirmed XFMEA could display one edited and one newly created effect. The full new hierarchy still needs a Windows UI check.
 
 ```python
 from xfmea_project import read_project, edit_project_copy
@@ -20,7 +20,7 @@ records = read_project(source, project_id=1)
 for item_id, item in records["item"].items():
     print(item_id, item["name"], item["part_number"])
 
-with edit_project_copy(source, "changes.rsr23", project_id=1, user_id=1) as project:
+with edit_project_copy(source, "changes.rsr23", project_id=1) as project:
     project.update("item", 2, expected={"part_number": "FAN-002"}, version="C")
     project.update("cause", 2, detection=3)
     print(project.get("cause", 2))
@@ -41,11 +41,11 @@ Use integer IDs returned by the actual project. The same number can refer to rec
 | effect | failure | severity, revised_severity, local_description, next_description |
 | cause | effect | occurrence, detection, revised_occurrence, revised_detection |
 
-Use `None` to clear an optional field. Ratings must appear in this project's fmScale rows for severity, occurrence or detection. The sample uses 1–10. There is no automatic risk recomputation. Use `expected` to reject stale updates. An exception escaping the context discards the staged output. Successful batches are reopened and checked against the requested field values before a new file is published.
+Use `None` to clear an optional field. Ratings must appear in this project's fmScale rows for severity, occurrence or detection. The sample uses 1–10. There is no automatic risk recomputation. Use `expected` to reject stale updates. An exception escaping the context discards the staged output. Windows batches are read back before and after commit on the same connection. The verification example also reopens the saved output.
 
 Scope is offline Jet 4 test copies matching the sample's Standard FMEA configuration, effects before causes, one unlinked FMEA per item. New records use sample defaults and UTC timestamps. The writer checks recorded locks, history and references, but does not implement application permissions, revision tracking, live concurrency, audit workflows or enterprise writes. Do not use it on production data. Field visibility in XFMEA depends on project settings.
 
-## Read a standard repository in 64-bit Python
+## Earlier offline reader for a standard repository in 64-bit Python
 
 The supplied `../RSDatabase1.rsr23` is a Jet 4 database. The standard reader parsed it on 64-bit Linux with Python 3.12. It needs no ReliaSoft process, .NET, ODBC driver, or Access installation. Windows execution has yet to be tested. Use a closed, authorized test copy. This reader loads the file into memory and does not enforce the XFMEA application's project permissions.
 
@@ -71,7 +71,7 @@ The reader copies selected fields from nine tables to a private, in-memory SQLit
 
 Project 1 contains System 1, Function 1, Failure 1, Effect 1 and Cause 1. Project, item, analysis, function, failure, effect and cause IDs all equal 1. The item links to the analysis through `fmHierarchyAnalysis`. Both function and failure use `FunctionID`. The cause links to the effect via `fmCause.EffectID`, while `fmEffect.CauseID` is null. Read the derived `cause_ids` list for explicit links in either direction. The sample has no grouped entries and no severity values. These results do not establish why the original API failed.
 
-## Edit an ungrouped effect in a disposable test copy
+## Earlier offline writer for a disposable test copy
 
 The first edit produced **Effect 1 - Python edit**. The tracked `../RSDatabase1-Python.rsr23` also contains later additions. For that first edit alone, MDB Tools exports of all 412 user tables (2,735 rows) differed only in `fmEffect.Dsc` and `fmEffect.ShortDsc` for effect 1. The short label originally matched the description, so the writer kept it synchronized. It preserves a distinct short label.
 
@@ -118,7 +118,7 @@ fmAnalysis  (ProjectID, AnalysisID)
 
 ## Windows RSDB experiment for the supplied demo
 
-The public members of `ReliaSoftAPI23.Repository` in 23.0.1.1383 do not expose the live connection or a SQL command factory. The separate `RSDB.DLL` 23.0.1.0 exposes a public `RSConnection` constructor taking a filename, and `CreateCommand` returns a .NET database command. This is an experimental use of an installed component. Vendor support and Windows behavior are unverified.
+The public members of `ReliaSoftAPI23.Repository` in 23.0.1.1383 do not expose the live connection or a SQL command factory. The separate `RSDB.DLL` 23.0.1.0 exposes a public `RSConnection` constructor taking a filename, and `CreateCommand` returns a .NET database command. This is an experimental use of an installed component. The supplied Windows log confirmed that the API opened project 1, then a separate RSDB session read, edited, read back and rolled back Effect 1. This does not establish vendor support or persistent write behavior.
 
 From the repo root, run the following with the usual 64-bit Windows Python and a licensed 32-bit ReliaSoft 2023 installation. This test needs no pip install or Java. For a custom installation, set `XFMEA_API_DIR` to the trusted installed folder containing `RSDB.DLL` and `RSOfficeDataStructures.DLL`.
 

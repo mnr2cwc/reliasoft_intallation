@@ -1,22 +1,58 @@
-# Use XFMEA 2023 files from Python
+# XFMEA 2023 from 64-bit Python on Windows
 
-Import `read_project` and `edit_project_copy` in your existing MBSE code. They work directly with **closed, offline Standard FMEA test copies**. No 32-bit Python, VB.NET, Access installation or ReliaSoft DLL is needed. Writes use Jackcess through a Java runtime loaded inside Python. The connector does not control an open XFMEA window.
+Open one project for a batch of reads, edits and inserts. The connector starts one 32-bit Windows PowerShell process and keeps one ReliaSoft `RSConnection` open until the Python `with` block ends. It uses the installed 2023 database component and your existing login. There is no need for a second Python installation, Java, VB.NET, an Access driver in 64-bit Python or additional Python packages.
 
-## Set up the other laptop once
+Use **closed, offline Standard FMEA test files** on a local drive that supports hard links, such as NTFS. This is an experimental integration with the installed database component. Keep production and shared repositories out of this workflow.
 
-1. Copy the repo or extract the connector ZIP to a local folder such as `C:\Work\XFMEA`. Keep `connector` and the two sample files side by side. Use a drive that supports hard links, such as NTFS.
-2. Select your MBSE project's **64-bit Python 3.12** interpreter in your IDE. In that environment's terminal, from the folder containing `connector`, install the local package and fetch the three verified Java libraries.
+## Verify the effect in XFMEA
+
+Open **RSDatabase1-Verification.rsr23** in the repo root. Under **Project 1 → System 1 → Function 1 → Failure 1**, check for **Effect 1 - MBSE connector verification** with **Cause 1** beneath it. The Linux offline writer created this copy. It tests how XFMEA displays the saved change.
+
+To verify the persistent Windows connector itself, close the sample in XFMEA and run this from the repo root with 64-bit Python 3.12.
 
 ```powershell
-python -m pip install .\connector
-python -m xfmea_jet
+python .\connector\verify_copy.py
 ```
 
-These commands need internet access for PyPI and Maven Central. Use the same Python environment for setup and your code. To check the interpreter, run `import sys; print(sys.executable)` in Python. If you prefer to set up Java libraries in your Python console, run `from xfmea_jet import classpath` and then `classpath(install=True)` in place of the second command. Repeat the installation after updating the package.
+This uses the installed ReliaSoft 2023 libraries to edit a fresh copy of `RSDatabase1.rsr23`. It commits, closes, then opens a second independent session to check the saved effect and cause. It prints the absolute path to **RSDatabase1-RSDB.rsr23**. Repeated runs add a unique suffix to avoid overwriting files. Open the printed file in XFMEA and check the same hierarchy. Stop if XFMEA requests repair or conversion.
+
+If ReliaSoft is installed outside its default Program Files location, set `$env:XFMEA_API_DIR` to the trusted installed directory containing `RSDB.DLL` and `RSOfficeDataStructures.DLL`. Windows must allow the 32-bit Windows PowerShell script to run under your normal workplace policy.
+
+## Keep one connection open in Python
+
+Run your script from inside `connector` or add that folder to your IDE's Python source path. Alternatively, install the package once with `python -m pip install .\connector` from the repo root. Its default installation has no runtime pip dependencies. Running the included scripts from the repo skips the package build entirely.
+
+```python
+from pathlib import Path
+from xfmea_project import open_project
+
+folder = Path(r"C:\Work\XFMEA")  # Change to your repo folder.
+source = folder / "RSDatabase1.rsr23"
+output = folder / "mbse-test.rsr23"  # Must be a new name.
+
+with open_project(source, project_id=1, output=output) as project:
+    print(project.get("effect", 1))
+    project.update("effect", 1, expected={"description": "Effect 1"},
+                   description="Loss of cooling", severity=7)
+    project.commit()
+    print(project.get("effect", 1)["description"])
+
+    project.update("cause", 1, occurrence=3)
+    project.rollback()  # Discard only the uncommitted cause change.
+    print(project.get("cause", 1)["occurrence"])
+
+print(output)
+```
+
+- Omit `output` for a read-only session. RSDB opens a temporary snapshot, keeping connection metadata off the original.
+- `get(kind, id)` and `records()` return copies of cached records including pending edits. `refresh()` rereads the project on the same connection and checks it against the cache.
+- `update()` and `add()` execute immediately in a transaction. `commit()` verifies the changes and saves them to the private working file. `rollback()` discards only the current transaction. Neither operation reconnects.
+- A normal exit commits any pending changes, closes the worker and publishes the file. A read-only session or a session with no committed changes produces no output. An exception leaving the block discards the whole working copy, including earlier commits. A failed connection is never retried automatically.
+- Use one caller per session. Batch related changes before committing. Reopening a project in a new `with` block starts a new connection.
 
 ## Try it in your IDE
 
-Open [example_fmea.py](example_fmea.py) and press **Run** with no arguments. It finds the original sample relative to the script, creates a new fan FMEA, reopens and edits it, then prints the five saved records and the output path. Each run writes a fresh `fan-*.rsr23` in `connector`. Both supplied samples stay unchanged.
+Open [example_fmea.py](example_fmea.py) and press **Run** with no arguments. It finds the original sample relative to the script, creates a new fan FMEA, reopens and edits it, then prints the five saved records and the output path. Each run writes a fresh `fan-*.rsr23` in `connector`. The supplied samples stay unchanged.
 
 In XFMEA 2023, open only the new file and check **Project 1 → Enclosure cooling fan → Circulate cooling air → Fan fails to rotate → Enclosure temperature rises → Lubricant loss**. Check severity 7, occurrence 3 and detection 4. Close and reopen the copy. If you see a repair or conversion prompt, stop and keep the original. The ratings are fictional.
 
@@ -46,7 +82,7 @@ Each record type has its own dictionary keyed by integer ID. The original sample
 
 ```python
 output = folder / "my-edit.rsr23"
-with edit_project_copy(source, output, project_id=1, user_id=1) as project:
+with edit_project_copy(source, output, project_id=1) as project:
     project.update("effect", 1, expected={"description": "Effect 1"},
                    description="Loss of airflow", severity=7)
     cause_id = project.add("cause", 1, description="Power loss",
@@ -63,7 +99,7 @@ The `with` block saves a new file after checking the changes. Choose a fresh out
 ### Add a full chain of records
 
 ```python
-with edit_project_copy(output, folder / "pump.rsr23", project_id=1, user_id=1) as project:
+with edit_project_copy(output, folder / "pump.rsr23", project_id=1) as project:
     item = project.add("item", name="Coolant pump", part_number="P-100")
     function = project.add("function", item, description="Circulate coolant",
                            requirement="REQ-100")
@@ -73,10 +109,14 @@ with edit_project_copy(output, folder / "pump.rsr23", project_id=1, user_id=1) a
                         occurrence=3, detection=4)
 ```
 
-`add` returns the new ID. Pass that value to the next call. The connector currently creates **top-level items only**. Project 1 and user 1 belong to these test files. The user ID records attribution and does not authenticate a session.
+`add` returns the new ID. Pass that value to the next call. The connector currently creates **top-level items only**. The Windows connector uses the authenticated user ID. If passed, the optional legacy `user_id` must match the connected user.
 
 ## Scope and verification
 
-The writer supports the sample's ungrouped, effects-before-causes Standard FMEA layout. Keep it off production and shared databases. It does not implement enterprise writes, permission enforcement, revision history or automatic risk recalculation. See the [field table and technical notes](XFMEA_NOTES.md) for constraints and optional diagnostics.
+The Windows worker checks project access, read and edit permissions, and the read-only flag. The editor supports ungrouped effects before causes, unlinked analyses and the sample's Standard FMEA profile. It rejects some locks and history records. Direct writes do not implement every XFMEA permission, lock, audit, history or risk recalculation rule. Enterprise repositories are outside this connector. See the [field table and technical notes](XFMEA_NOTES.md).
 
-The Python tests ran on 64-bit Linux with Python 3.12. The earlier effect edit and insert were visible in Windows XFMEA. The complete fan example still needs a Windows UI check. From the folder containing `connector`, run `python -m unittest discover -s connector -v` to check the laptop setup. With the original sample and all dependencies present, expect 23 tests and no skips.
+The earlier 32-bit Windows test confirmed a direct read, an in-transaction edit and rollback. The persistent process, committed output and new inserts still require Windows validation. Run `python -m unittest discover -s connector -v` from the repo root for local checks. Tests that require the optional offline libraries may skip.
+
+## Optional offline tools
+
+On Linux, `read_project` and `edit_project_copy` use the earlier offline reader and writer. They require the optional `offline` dependencies, Java libraries and an explicit `user_id` for edit attribution. The offline writer does not authenticate a ReliaSoft session. The persistent `open_project` interface requires Windows.

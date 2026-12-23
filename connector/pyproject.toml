@@ -4,16 +4,20 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "xfmea-connector"
-version = "0.1.0"
+version = "0.2.0"
 description = "Read and edit offline XFMEA 2023 Standard FMEA test copies"
 requires-python = ">=3.11"
-dynamic = ["dependencies"]
+dynamic = ["optional-dependencies"]
 
 [tool.setuptools]
+packages = ["xfmea_rsdb"]
 py-modules = [
     "xfmea_project", "xfmea_standard", "xfmea_reader", "xfmea_jet",
     "xfmea_write", "xfmea_add", "xfmea_effects",
 ]
 
-[tool.setuptools.dynamic]
-dependencies = {file = ["requirements-standard.txt", "requirements-jet.txt"]}
+[tool.setuptools.package-data]
+xfmea_rsdb = ["worker.ps1"]
+
+[tool.setuptools.dynamic.optional-dependencies]
+offline = {file = ["requirements-standard.txt", "requirements-jet.txt"]}

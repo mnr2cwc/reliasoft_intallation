@@ -1,6 +1,7 @@
 """Project-level reads and copy-only edits for offline Standard FMEA test files."""
 from contextlib import closing, contextmanager
 from copy import deepcopy
+import sys
 
 from xfmea_jet import open_jet
 from xfmea_standard import snapshot
@@ -46,12 +47,17 @@ def _project(conn, project_id):
         raise LookupError("Project missing or deleted")
     if project["FMEAStructureTypeID"] != 1:
         raise ValueError("This project reader requires effects before causes")
-    analyses = {r["AnalysisID"]: r["SourceHID"] for r in conn.execute(
-        "SELECT * FROM fmAnalysis WHERE ProjectID=? AND AnalysisType=2", (project_id,))}
+    return _assemble(project_id, conn.execute("SELECT * FROM fmAnalysis"),
+                     lambda table, key: conn.execute(f"SELECT * FROM {table} ORDER BY Indx, {key}"))
+
+
+def _assemble(project_id, analysis_rows, ordered_rows):
+    analyses = {r["AnalysisID"]: r["SourceHID"] for r in analysis_rows
+                if r["ProjectID"] == project_id and r["AnalysisType"] == 2}
     result = {}
     for kind, (table, key, parent, foreign) in _TABLES.items():
         records = result[kind] = {}
-        for r in conn.execute(f"SELECT * FROM {table} ORDER BY Indx, {key}"):
+        for r in ordered_rows(table, key):
             if kind == "item":
                 if r["ProjectID"] != project_id:
                     continue
@@ -75,8 +81,17 @@ def _project(conn, project_id):
     return result
 
 
+def open_project(path, project_id, *, output=None):
+    """Persistent Windows session. Supply a new output filename to enable edits."""
+    from xfmea_rsdb import session
+    return session(path, project_id, output=output)
+
+
 def read_project(path, project_id):
     """Return records indexed by type and ID, with explicit parent_id links."""
+    if sys.platform == "win32":
+        with open_project(path, project_id) as project:
+            return project.records()
     with snapshot(path) as conn:
         return _project(conn, project_id)
 
@@ -118,19 +133,31 @@ _DEFAULTS = {
 }
 
 
+class _JetStore:
+    """Adapt the optional offline writer to the shared editor."""
+    def __init__(self, db):
+        import jpype as j
+        self.db = db
+        db.setEvaluateExpressions(False)
+        self.timestamp = j.java.time.LocalDateTime.now(j.java.time.ZoneOffset.UTC).withNano(0)
+
+    def getTable(self, name):
+        return self.db.getTable(name)
+
+    def write(self, name, values, row=None):
+        _write(self.db, name, values, row)
+
+
 class Editor:
     """Use through edit_project_copy. IDs are scoped to a record type."""
 
     def __init__(self, db, project_id, user_id, records):
-        import jpype as j
         self.db = db
         self.project_id = project_id
         self.user_id = _positive(user_id)
         self._records = records
         self._counters = {}
-        self._time = j.java.time.LocalDateTime.now(j.java.time.ZoneOffset.UTC).withNano(0)
         self._failed = False
-        db.setEvaluateExpressions(False)
         project = _check_project(db, project_id)
         if project.get("FMEAStructureTypeID") != 1 or project.get("Profile") != "Standard FMEA":
             raise ValueError("Only the sample's Standard FMEA structure is supported")
@@ -194,14 +221,14 @@ class Editor:
         if last < 0 or last >= 2147483647 or any(r.get(key) > last for r in self.db.getTable(table)):
             raise ValueError(f"Invalid {table} ID counter")
         self._counters[table] = last + 1
-        _write(self.db, "rsNextID", {"ID": last + 1}, counter)
+        self.db.write("rsNextID", {"ID": last + 1}, counter)
         return last + 1
 
     def _create_analysis(self, hid, name):
         aid = self._allocate("fmAnalysis", "AnalysisID")
         base = dict(AnalysisID=aid, ProjectID=self.project_id, AnalysisType=2)
-        _write(self.db, "fmAnalysis", dict(base, SourceHID=hid, Nm=name, AutoLockedUserID=0))
-        _write(self.db, "fmHierarchyAnalysis", dict(base, HID=hid, Indx=1, IsLinked=False))
+        self.db.write("fmAnalysis", dict(base, SourceHID=hid, Nm=name, AutoLockedUserID=0))
+        self.db.write("fmHierarchyAnalysis", dict(base, HID=hid, Indx=1, IsLinked=False))
         self._analyses[hid] = aid
         return aid
 
@@ -222,8 +249,9 @@ class Editor:
             raise ValueError("Effect ID already referenced")
         entry = dict.fromkeys(_FIELDS[kind])
         entry.update(fields, id=new_id, parent_id=parent_id, position=index)
+        now = self.db.timestamp
         values.update(_DEFAULTS[kind], Indx=index, StatusFlag=0, CreatedByID=self.user_id,
-                      LastUpdatedByID=self.user_id, CreatedDate=self._time, LastUpdated=self._time)
+                      LastUpdatedByID=self.user_id, CreatedDate=now, LastUpdated=now)
         values[key] = new_id
         if kind == "item":
             values["ProjectID"] = self.project_id
@@ -235,7 +263,7 @@ class Editor:
                 values[foreign] = parent_id
             if kind == "cause":
                 entry["failure_id"] = values["FailureID"] = ancestor["parent_id"]
-        _write(self.db, table, values)
+        self.db.write(table, values)
         rows[new_id] = entry
         self._failed = False
         return new_id
@@ -248,12 +276,12 @@ class Editor:
         table, key, _, _ = _TABLES[kind]
         row = _one(self.db, table, key, record_id)
         self._begin()
-        values.update(LastUpdatedByID=self.user_id, LastUpdated=self._time)
-        _write(self.db, table, values, row)
+        values.update(LastUpdatedByID=self.user_id, LastUpdated=self.db.timestamp)
+        self.db.write(table, values, row)
         if kind == "item" and "name" in fields and record_id in self._analyses:
             analysis = _one(self.db, "fmAnalysis", "AnalysisID", self._analyses[record_id])
             if analysis.get("Nm") == old["name"]:
-                _write(self.db, "fmAnalysis", {"Nm": fields["name"]}, analysis)
+                self.db.write("fmAnalysis", {"Nm": fields["name"]}, analysis)
         self._records[kind][record_id].update(fields)
         self._failed = False
 
@@ -264,12 +292,22 @@ class Editor:
 
 
 @contextmanager
-def edit_project_copy(source, output, *, project_id, user_id):
+def edit_project_copy(source, output, *, project_id, user_id=None):
     """Publish a new file only when all requested changes pass independent read-back."""
+    if output is None:
+        raise ValueError("Supply a new output path")
+    if sys.platform == "win32":
+        with open_project(source, project_id, output=output) as project:
+            if user_id is not None and _positive(user_id) != project.user_id:
+                raise ValueError("user_id does not match the authenticated user")
+            yield project
+        return
+    if user_id is None:
+        raise ValueError("The offline writer requires user_id")
     with _stage_copy(source, output) as staged:
         before = read_project(staged, project_id)
         with closing(open_jet(staged, readonly=False)) as db:
-            editor = Editor(db, project_id, user_id, deepcopy(before))
+            editor = Editor(_JetStore(db), project_id, user_id, deepcopy(before))
             yield editor
             if editor._failed or before == editor._records:
                 raise ValueError("Incomplete or unchanged batch")
