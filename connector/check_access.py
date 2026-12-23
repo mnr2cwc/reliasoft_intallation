@@ -1,8 +1,11 @@
 """Check Windows OLE DB access to the original XFMEA demo. No installs or downloads."""
+import argparse
 from contextlib import contextmanager
 import hashlib
+import os
 from pathlib import Path
 import struct
+import subprocess
 import sys
 from tempfile import TemporaryDirectory
 
@@ -49,7 +52,39 @@ def read_effect(ole, provider, path):
             return command.ExecuteScalar() == "Effect 1"
 
 
+def test_windows_helper(data):
+    """Only pass temporary copies of the known demo to the 32-bit process."""
+    root = os.environ.get("SystemRoot")
+    if not root:
+        print("Cannot find the Windows installation.")
+        return 2
+    shell = Path(root) / "SysWOW64" / "WindowsPowerShell" / "v1.0" / "powershell.exe"
+    script = Path(__file__).resolve().with_name("check_access32.ps1")
+    if not shell.is_file() or not script.is_file():
+        print("Need 32-bit Windows PowerShell and connector/check_access32.ps1.")
+        return 2
+    with TemporaryDirectory() as folder:
+        for i in range(len(ACE) + 1):
+            (Path(folder) / f"sample{i}.mdb").write_bytes(data)
+        print("Testing 32-bit providers on temporary copies only.", flush=True)
+        try:
+            result = subprocess.run(
+                [str(shell), "-NoProfile", "-NonInteractive", "-File", str(script), folder],
+                timeout=90, check=False,
+            )
+        except (OSError, subprocess.TimeoutExpired) as exc:
+            print("Could not complete the PowerShell check.", type(exc).__name__)
+            return 2
+        if result.returncode:
+            print("32-bit check did not pass. PowerShell exit code", result.returncode)
+        return result.returncode
+
+
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--test-32", action="store_true",
+                        help="Use 32-bit Windows PowerShell to read, edit and reopen temporary demo copies.")
+    args = parser.parse_args()
     if sys.platform != "win32":
         print("Run this check on the Windows laptop.")
         return 2
@@ -69,6 +104,8 @@ def main():
     if hashlib.sha256(data).hexdigest() != SHA256:
         print("Read test skipped. The file does not match the original demo.")
         return 2
+    if args.test_32:
+        return test_windows_helper(data)
     try:
         from pythonnet import load
         load("netfx")
