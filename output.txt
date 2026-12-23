@@ -6,3 +6,5 @@ Python 64-bit
 32-bit Microsoft.Jet.OLEDB.4.0 registered
 Testing 32-bit providers on temporary copies only.
 RSDB 23.0.1.0
+FAIL during opening the demo using the default login (NullReferenceException 0x80004003)
+32-bit check did not pass. PowerShell exit code 1
