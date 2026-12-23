@@ -1,0 +1,41 @@
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+
+  <!-- Copy files -->
+    <Target Name="AfterBuild">
+        <!-- Notify developer -->
+        <Message Text="Copying ReliaSoft-provided files to output directory from: $(MSBuildThisFileDirectory)" Importance="high" />
+        
+        <!-- Get list of files to copy -->
+        <ItemGroup>
+            <neededFiles Include="$(MSBuildThisFileDirectory)licncr.dll;
+                                  $(MSBuildThisFileDirectory)licshr.dll;
+                                  $(MSBuildThisFileDirectory)licncr.dll.nsign;
+                                  $(MSBuildThisFileDirectory)licshr.dll.nsign;
+                                  $(MSBuildThisFileDirectory)RSLM8nCodeDotNetWrapper.dll;
+                                  $(MSBuildThisFileDirectory)utlibr.dll" />
+        </ItemGroup>
+
+        <!-- Copy the files -->
+        <Copy SourceFiles="@(neededFiles)" DestinationFolder="$(OutDir)" SkipUnchangedFiles="true" ContinueOnError="true" />	
+    </Target>
+    
+    <!-- Delete files -->
+    <Target Name="AfterClean">
+        <!-- Notify developer -->
+        <Message Text="Deleting ReliaSoft-provided files from output directory: $(OutDir)" Importance="high" />
+
+        <!-- Get list of files to delete -->
+        <ItemGroup>
+            <neededFiles Include="$(OutDir)licncr.dll;
+                                  $(OutDir)licshr.dll;
+                                  $(OutDir)licncr.dll.nsign;
+                                  $(OutDir)licshr.dll.nsign;
+                                  $(OutDir)RSLM8nCodeDotNetWrapper.dll;
+                                  $(OutDir)utlibr.dll" />
+        </ItemGroup>
+
+        <!-- Delete the files -->
+        <Delete Files="@(neededFiles)" TreatErrorsAsWarnings="true" />
+    </Target>
+    
+</Project>

@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" class="_Skins_HTML5___Side_Navigation" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../" data-mc-has-content-body="True" data-mc-toc-path="FMEA Analysis" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic;Default" data-mc-preload-images="false" data-mc-in-preview-mode="false">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><title>FMEA Plots</title>
+        <script type="text/javascript" async="async" src="" data-consent-src="https://www.googletagmanager.com/gtag/js?id=UA-73405023-4" data-category-consent="cookie_cat_statistic">
+        </script>
+        <link href="../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/foundation.6.2.3.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <style>/*&lt;meta /&gt;*/
+
+.button.previous-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.next-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.separator-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.print-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.needs-pie
+{
+	behavior: url('../Resources/Scripts/PIE-no-motw.htc');
+}
+
+</style>
+        <link href="resources/stylesheets/styles.css" rel="stylesheet" type="text/css" />
+        <script src="../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../Resources/Scripts/purify.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.config.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/foundation.6.2.3_custom.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/plugins.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/MadCapAll.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="https://code.jquery.com/jquery-2.2.4.min.js">
+        </script>
+        <script>/*<![CDATA[*/
+			if (window.location.hostname == 'help.reliasoft.com') {
+			const head = document.getElementsByTagName('head')[0];
+			const script = document.createElement('script');
+			script.type = 'text/javascript';
+			script.src = 'https://policy.app.cookieinformation.com/uc.js';
+			head.appendChild(script);
+			}/*]]>*/
+		</script>
+        <script type="text/javascript">/* <![CDATA[ */
+			window.dataLayer = window.dataLayer || [];
+			function gtag(){dataLayer.push(arguments);}
+			gtag('js', new Date());
+
+			gtag('config', 'UA-73405023-4');
+		/* ]]> */</script>
+        <script type="text/javascript" data-category-consent="cookie_cat_statistic">/* <![CDATA[ */	
+			$(document).ready(function(){
+			/* ----- record search terms with no results ------ */      
+			if($(".total-results").length == 0) {
+			/* not search results page */
+			} else {
+			/* check for any DOM changes in results number */
+			$(".total-results").on('DOMSubtreeModified', function () {
+			var totalResults = $(this).text();
+			/* strip quotes from term string */
+			var searchTerm = $(".query").text().replace(/\"/g, "");
+			/* if results number equals zero, send analytics event */
+			if (totalResults == "0") {
+			gtag('event', 'No results', {
+			'event_category': 'search',
+			'event_label': searchTerm,
+			});
+			}
+			});
+			}
+			});
+		/* ]]> */</script>
+    </head>
+    <body>
+        <div class="foundation-wrap off-canvas-wrapper">
+            <div class="off-canvas-wrapper-inner" data-off-canvas-wrapper="">
+                <aside class="off-canvas position-left" role="navigation" id="offCanvas" data-off-canvas="" data-position="left" data-mc-ignore="true">
+                    <ul class="off-canvas-accordion vertical menu off-canvas-list" data-accordion-menu="" data-mc-back-link="Back" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="True" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True">
+                    </ul>
+                </aside>
+                <div class="off-canvas-content inner-wrap" data-off-canvas-content="">
+                    <div data-sticky-container="" class="title-bar-container">
+                        <nav class="title-bar tab-bar sticky" role="banner" data-sticky="" data-options="marginTop:0" style="width:100%" data-sticky-on="only screen and (max-width: 1279px)" data-mc-ignore="true"><a class="skip-to-content fluid-skip showOnFocus" href="#">Skip To Main Content</a>
+                            <div class="middle title-bar-section outer-row clearfix">
+                                <div class="menu-icon-container relative clearfix">
+                                    <div class="central-account-wrapper">
+                                        <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                            <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                                <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <button class="menu-icon" aria-label="Show Navigation Panel" data-toggle="offCanvas"><span></span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="title-bar-layout outer-row">
+                                <div class="logo-wrapper"><a class="logo" href="current_application_intro.htm" alt="Logo"></a>
+                                </div>
+                                <div class="navigation-wrapper nocontent">
+                                    <ul class="navigation clearfix" role="navigation" data-mc-css-tree-node-has-children="has-children" data-mc-css-sub-menu="sub-menu" data-mc-expand-event="mouseenter" data-mc-top-nav-menu="True" data-mc-max-depth="3" data-mc-include-icon="False" data-mc-include-indicator="False" data-mc-include-children="True" data-mc-include-siblings="True" data-mc-include-parent="True" data-mc-toc="True">
+                                        <li class="placeholder" style="visibility:hidden"><a>placeholder</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="central-account-wrapper">
+                                    <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                        <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                            <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="nav-search-wrapper">
+                                    <div class="nav-search row">
+                                        <form class="search" action="#">
+                                            <div class="search-bar search-bar-container needs-pie">
+                                                <input class="search-field needs-pie" type="search" aria-label="Search Field" placeholder="Search" />
+                                                <div class="search-filter-wrapper"><span class="invisible-label" id="search-filters-label">Filter: </span>
+                                                    <div class="search-filter" aria-haspopup="true" aria-controls="sf-content" aria-expanded="false" aria-label="Search Filter" title="All Files" role="button" tabindex="0">
+                                                    </div>
+                                                    <div class="search-filter-content" id="sf-content">
+                                                        <ul>
+                                                            <li>
+                                                                <button class="mc-dropdown-item" aria-labelledby="search-filters-label filterSelectorLabel-00001"><span id="filterSelectorLabel-00001">All Files</span>
+                                                                </button>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                                <div class="search-submit-wrapper" dir="ltr">
+                                                    <div class="search-submit" title="Search" role="button" tabindex="0"><span class="invisible-label">Submit Search</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </nav>
+                    </div>
+                    <div class="main-section">
+                        <div class="row outer-row sidenav-layout">
+                            <nav class="sidenav-wrapper">
+                                <div class="sidenav-container">
+                                    <ul class="off-canvas-accordion vertical menu sidenav" data-accordion-menu="" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu accordion-menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="False" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True" data-mc-side-nav-menu="True">
+                                    </ul>
+                                </div>
+                            </nav>
+                            <div class="body-container">
+                                <div data-mc-content-body="True">
+                                    <p class="page-title"> <span class="mc-variable Primary.Product variable">XFMEA/RCM++</span> Version <span class="mc-variable Primary.Version4digit variable">2023</span> <span class="mc-variable Primary.Publication variable">Online Help</span></p>
+                                    <div class="nocontent">
+                                        <div class="MCBreadcrumbsBox_0 breadcrumbs" role="navigation" aria-label="Breadcrumbs" data-mc-breadcrumbs-divider=" / " data-mc-breadcrumbs-count="3" data-mc-toc="True"><span class="MCBreadcrumbsPrefix"> </span>
+                                        </div>
+                                    </div>
+                                    <div class="buttons popup-container clearfix topicToolbarProxy mc-component nocontent" style="mc-topic-toolbar-items: Home PreviousTopic NextTopic Back Forward Separator Print;">
+                                        <div class="button-group-container-left">
+                                            <button class="button needs-pie previous-topic-button" title="Navigate previous" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate previous">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <button class="button needs-pie next-topic-button" title="Navigate next" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate next">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <div class="button-separator">
+                                            </div>
+                                            <button class="button needs-pie print-button" title="Print">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Print">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div role="main" id="mc-main-content">
+                                        <div class="wrapper">
+                                            <div class="leftCol">
+                                                <h1><span class="mc-variable System.Title variable">FMEA Plots</span>
+                                                </h1>
+                                                <p>You can create an ad hoc plot for an FMEA or RCM analysis by 
+		 choosing <span style="font-weight: bold;">Home &gt; Reporting 
+		 &gt; Plots</span>.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/icon_plot.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <p>In the window that appears, select the item(s) you want to include 
+		 in the plot. The selected item(s) must include at least one FMEA, 
+		 functional failure analysis or risk discovery analysis; otherwise 
+		 the plot will not display any data. Click <span style="font-weight: bold;">OK</span> 
+		 to launch the Plot Viewer, which will display the plot and provide 
+		 options for editing the plot.</p>
+                                                <p>Note that for all pareto charts, you can specify the range of 
+		 the FMEA records to show on the plot by using the <span style="font-weight: bold;">Display 
+		 Range</span> area on the Plot Viewer's control panel. The scaling 
+		 of the dependent axis will be based on the minimum and maximum 
+		 data values of the records in the specified range. If you wish 
+		 to manually assign values for the scaling, clear the <span style="font-weight: bold;">Automatic 
+		 Scaling</span> check box on the control panel and then enter the 
+		 desired values in the <span style="font-weight: bold;">From</span> 
+		 and <span style="font-weight: bold;">To</span> fields, as shown 
+		 next.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/pareto_plot_settings.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <p>To save an image of the plot, click the <span style="font-weight: bold;">Export 
+		 Plot Graphic</span> icon on the Plot Viewer's control panel. Plot 
+		 images can be saved in *.jpg, *.gif, *.png or *.wmf format.</p>
+                                                <h2>Types of Plots</h2>
+                                                <p>The following list describes all available plots that can be 
+		 created for an FMEA analysis. For general information on working 
+		 with plots, see <a href="plot_utilities.htm">Plot Utilities</a>.</p>
+                                                <ul style="list-style: disc;">
+                                                    <li><span style="font-weight: bold;">RPN (Pareto)</span> 
+			 shows the Risk Priority Numbers (RPNs) of the causes ranked 
+			 from highest to lowest. Click the <span style="font-weight: bold;">RPN 
+			 Type</span> drop-down list on the control panel to choose 
+			 which values to display. You can view the initial RPNs only, 
+			 the revised RPNs only, or both values in combination. If you 
+			 view both values, you can select to sort by either initial 
+			 or revised values.</li>
+                                                    <li><span style="font-weight: bold;">RPN % Reduction Pareto</span> 
+			 shows the reduction in the RPNs of the causes, from the initial 
+			 values to the revised values, ranked from the greatest percentage 
+			 reduction to the lowest percentage reduction.</li>
+                                                    <li><span style="font-weight: bold;">Occurrence/Severity 
+			 Matrix</span> displays the severity ratings on the horizontal 
+			 axis and occurrence ratings on the vertical axis and then 
+			 plots each cause at the intersection of its severity and occurrence 
+			 ratings. You can specify whether you want to view the initial 
+			 or the revised ratings, and you can use the <span style="font-weight: bold;">Priority 
+			 Area Coordinates</span> area of the control panel to specify 
+			 the end points for the high and low priority lines.</li>
+                                                </ul>
+                                                <p class="Note-indent1"><span style="font-weight: bold;font-style: italic;">Note:</span> 
+		 Pointing to a point on the generated occurrence/severity matrix 
+		 will display information about the cause, including its severity 
+		 and occurrence ratings. Note that if your analysis contains a 
+		 very large number of cause descriptions, pointing to a symbol 
+		 in the matrix may not display all of the causes represented by 
+		 that point. However, all causes are still displayed in the Plot 
+		 Summary.</p>
+                                                <ul style="list-style: disc;">
+                                                    <li><span style="font-weight: bold;">SxO Pareto</span>, 
+			 <span style="font-weight: bold;">Effect Severity Pareto</span>, 
+			 <span style="font-weight: bold;">Cause Occurrence Pareto</span> 
+			 and <span style="font-weight: bold;">Cause Detection Pareto</span> 
+			 show the applicable values ranked from highest to lowest. 
+			 Click the drop-down list on the control panel to chose which 
+			 values to display. You can view the initial values only, the 
+			 revised values only, or both values in combination. If you 
+			 view both values, you can select to sort by either initial 
+			 or revised values.</li>
+                                                    <li><span style="font-weight: bold;">Effect Severity Pie</span>, 
+			 <span style="font-weight: bold;">Cause Occurrence Pie</span> 
+			 and <span style="font-weight: bold;">Cause Detection Pie</span> 
+			 show the percentage of the effects or causes in the selected 
+			 analysis that are represented by the rating value displayed 
+			 in the plot legend. You can view the initial values or the 
+			 revised values by clicking the drop-down list on the control 
+			 panel.</li>
+                                                    <li><span style="font-weight: bold;">Classification Pie</span> 
+			 shows the percentage of the causes in the selected analysis 
+			 that are represented by each special design manufacturing 
+			 characteristic displayed in the plot legend.</li>
+                                                    <li><span style="font-weight: bold;">Action Status Pie</span> 
+			 shows the percentage of the actions in the selected analysis 
+			 that are represented by each status type displayed in the 
+			 plot legend. To exclude actions with a specific description, 
+			 such as "None," you can select the <span style="font-weight: bold;">Exclude 
+			 Records with Description</span> check box, then enter the 
+			 specific values in the field.</li>
+                                                    <li><span style="font-weight: bold;">Control Type Pie</span> 
+			 shows the percentage of the controls in the selected analysis 
+			 that are represented by each control type&#160;displayed in 
+			 the plot legend.</li>
+                                                    <li><span style="font-weight: bold;">RD Questions Pie</span> 
+			 shows the percentage of the selected items that have a "Yes" 
+			 answer to each risk discovery question&#160;displayed in the 
+			 plot legend.</li>
+                                                    <li><span style="font-weight: bold;">RD Ratings Pareto</span> 
+			 shows the risk discovery rating values of the items ranked 
+			 from highest to lowest.</li>
+                                                    <li><span style="font-weight: bold;">Effect FEC Pie</span> 
+			 is available only in RCM++ and shows the percentage 
+			 of the effects in the selected analysis that are represented 
+			 by each failure effect categorization type&#160;displayed 
+			 in the plot legend.</li>
+                                                </ul>
+                                                <h2>Copy Information from the Plot</h2>
+                                                <p>You can copy the plot data to the Clipboard so that you can 
+		 paste it into another application by clicking the <span style="font-weight: bold;">Copy 
+		 Plot Data</span> icon in the plot's control panel.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/icon_copy_plot_data.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <p>You can copy the plot summary information to the Clipboard so 
+		 that you can paste it into another application by clicking the 
+		 <span style="font-weight: bold;">Copy Plot Summary</span> icon 
+		 in the plot's control panel.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/icon_copy_plot_summary.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <!-- closing leftCol div -->
+                                            </div>
+                                            <div class="rightCol" data-mc-conditions="Primary.online_only">
+                                                <h4>Related Topics and Links</h4>
+                                                <ul>
+                                                    <li style="text-align: left;"><a href="plot_utilities.htm">ReliaSoft 
+			 Plot Utilities</a>
+                                                    </li>
+                                                </ul>
+                                                <!-- closing rightCol div -->
+                                            </div>
+                                            <!-- closing wrapper div -->
+                                        </div>
+                                    </div>
+                                    <p class="footer-text"><a href="copyright.htm"><span style="text-decoration: none;">© </span><span class="mc-variable Primary.Year variable">2023</span><span style="text-decoration: none;"> </span><span class="mc-variable Primary.Company variable">Hottinger Bruel &amp; Kjaer Inc.</span><span style="text-decoration: none;"> All rights reserved.</span></a>
+                                    </p>
+                                    <script type="text/javascript">/*<![CDATA[*/$('a[target="_blank"]').attr("rel", "noopener");/*]]>*/</script>
+                                </div>
+                            </div>
+                        </div>
+                    </div><a data-close="true"></a>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>

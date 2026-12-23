@@ -1,0 +1,824 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" class="_Skins_HTML5___Side_Navigation" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../" data-mc-has-content-body="True" data-mc-toc-path="FMEA Analysis" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic;Default" data-mc-preload-images="false" data-mc-in-preview-mode="false">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><title>FMEA Background</title>
+        <script type="text/javascript" async="async" src="" data-consent-src="https://www.googletagmanager.com/gtag/js?id=UA-73405023-4" data-category-consent="cookie_cat_statistic">
+        </script>
+        <link href="../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/foundation.6.2.3.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <style>/*&lt;meta /&gt;*/
+
+.button.previous-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.next-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.separator-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.print-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.needs-pie
+{
+	behavior: url('../Resources/Scripts/PIE-no-motw.htc');
+}
+
+</style>
+        <link href="resources/stylesheets/styles.css" rel="stylesheet" type="text/css" />
+        <script src="../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../Resources/Scripts/purify.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.config.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/foundation.6.2.3_custom.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/plugins.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/MadCapAll.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="https://code.jquery.com/jquery-2.2.4.min.js">
+        </script>
+        <script>/*<![CDATA[*/
+			if (window.location.hostname == 'help.reliasoft.com') {
+			const head = document.getElementsByTagName('head')[0];
+			const script = document.createElement('script');
+			script.type = 'text/javascript';
+			script.src = 'https://policy.app.cookieinformation.com/uc.js';
+			head.appendChild(script);
+			}/*]]>*/
+		</script>
+        <script type="text/javascript">/* <![CDATA[ */
+			window.dataLayer = window.dataLayer || [];
+			function gtag(){dataLayer.push(arguments);}
+			gtag('js', new Date());
+
+			gtag('config', 'UA-73405023-4');
+		/* ]]> */</script>
+        <script type="text/javascript" data-category-consent="cookie_cat_statistic">/* <![CDATA[ */	
+			$(document).ready(function(){
+			/* ----- record search terms with no results ------ */      
+			if($(".total-results").length == 0) {
+			/* not search results page */
+			} else {
+			/* check for any DOM changes in results number */
+			$(".total-results").on('DOMSubtreeModified', function () {
+			var totalResults = $(this).text();
+			/* strip quotes from term string */
+			var searchTerm = $(".query").text().replace(/\"/g, "");
+			/* if results number equals zero, send analytics event */
+			if (totalResults == "0") {
+			gtag('event', 'No results', {
+			'event_category': 'search',
+			'event_label': searchTerm,
+			});
+			}
+			});
+			}
+			});
+		/* ]]> */</script>
+    </head>
+    <body>
+        <div class="foundation-wrap off-canvas-wrapper">
+            <div class="off-canvas-wrapper-inner" data-off-canvas-wrapper="">
+                <aside class="off-canvas position-left" role="navigation" id="offCanvas" data-off-canvas="" data-position="left" data-mc-ignore="true">
+                    <ul class="off-canvas-accordion vertical menu off-canvas-list" data-accordion-menu="" data-mc-back-link="Back" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="True" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True">
+                    </ul>
+                </aside>
+                <div class="off-canvas-content inner-wrap" data-off-canvas-content="">
+                    <div data-sticky-container="" class="title-bar-container">
+                        <nav class="title-bar tab-bar sticky" role="banner" data-sticky="" data-options="marginTop:0" style="width:100%" data-sticky-on="only screen and (max-width: 1279px)" data-mc-ignore="true"><a class="skip-to-content fluid-skip showOnFocus" href="#">Skip To Main Content</a>
+                            <div class="middle title-bar-section outer-row clearfix">
+                                <div class="menu-icon-container relative clearfix">
+                                    <div class="central-account-wrapper">
+                                        <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                            <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                                <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <button class="menu-icon" aria-label="Show Navigation Panel" data-toggle="offCanvas"><span></span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="title-bar-layout outer-row">
+                                <div class="logo-wrapper"><a class="logo" href="current_application_intro.htm" alt="Logo"></a>
+                                </div>
+                                <div class="navigation-wrapper nocontent">
+                                    <ul class="navigation clearfix" role="navigation" data-mc-css-tree-node-has-children="has-children" data-mc-css-sub-menu="sub-menu" data-mc-expand-event="mouseenter" data-mc-top-nav-menu="True" data-mc-max-depth="3" data-mc-include-icon="False" data-mc-include-indicator="False" data-mc-include-children="True" data-mc-include-siblings="True" data-mc-include-parent="True" data-mc-toc="True">
+                                        <li class="placeholder" style="visibility:hidden"><a>placeholder</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="central-account-wrapper">
+                                    <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                        <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                            <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="nav-search-wrapper">
+                                    <div class="nav-search row">
+                                        <form class="search" action="#">
+                                            <div class="search-bar search-bar-container needs-pie">
+                                                <input class="search-field needs-pie" type="search" aria-label="Search Field" placeholder="Search" />
+                                                <div class="search-filter-wrapper"><span class="invisible-label" id="search-filters-label">Filter: </span>
+                                                    <div class="search-filter" aria-haspopup="true" aria-controls="sf-content" aria-expanded="false" aria-label="Search Filter" title="All Files" role="button" tabindex="0">
+                                                    </div>
+                                                    <div class="search-filter-content" id="sf-content">
+                                                        <ul>
+                                                            <li>
+                                                                <button class="mc-dropdown-item" aria-labelledby="search-filters-label filterSelectorLabel-00001"><span id="filterSelectorLabel-00001">All Files</span>
+                                                                </button>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                                <div class="search-submit-wrapper" dir="ltr">
+                                                    <div class="search-submit" title="Search" role="button" tabindex="0"><span class="invisible-label">Submit Search</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </nav>
+                    </div>
+                    <div class="main-section">
+                        <div class="row outer-row sidenav-layout">
+                            <nav class="sidenav-wrapper">
+                                <div class="sidenav-container">
+                                    <ul class="off-canvas-accordion vertical menu sidenav" data-accordion-menu="" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu accordion-menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="False" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True" data-mc-side-nav-menu="True">
+                                    </ul>
+                                </div>
+                            </nav>
+                            <div class="body-container">
+                                <div data-mc-content-body="True">
+                                    <p class="page-title"> <span class="mc-variable Primary.Product variable">XFMEA/RCM++</span> Version <span class="mc-variable Primary.Version4digit variable">2023</span> <span class="mc-variable Primary.Publication variable">Online Help</span></p>
+                                    <div class="nocontent">
+                                        <div class="MCBreadcrumbsBox_0 breadcrumbs" role="navigation" aria-label="Breadcrumbs" data-mc-breadcrumbs-divider=" / " data-mc-breadcrumbs-count="3" data-mc-toc="True"><span class="MCBreadcrumbsPrefix"> </span>
+                                        </div>
+                                    </div>
+                                    <div class="buttons popup-container clearfix topicToolbarProxy mc-component nocontent" style="mc-topic-toolbar-items: Home PreviousTopic NextTopic Back Forward Separator Print;">
+                                        <div class="button-group-container-left">
+                                            <button class="button needs-pie previous-topic-button" title="Navigate previous" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate previous">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <button class="button needs-pie next-topic-button" title="Navigate next" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate next">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <div class="button-separator">
+                                            </div>
+                                            <button class="button needs-pie print-button" title="Print">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Print">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div role="main" id="mc-main-content">
+                                        <div class="wrapper">
+                                            <div class="leftCol">
+                                                <h1><span class="mc-variable System.Title variable">FMEA Background</span>
+                                                </h1>
+                                                <p>Failure Mode and Effects Analysis (FMEA) is a methodology designed 
+		 to:</p>
+                                                <ul style="list-style: disc;">
+                                                    <li>Identify and fully understand potential failure modes 
+			 for a product or process.</li>
+                                                    <li>Assess the risk associated with those failure modes 
+			 and prioritize issues for corrective action.</li>
+                                                    <li>Identify and carry out corrective actions to address 
+			 the most serious concerns.</li>
+                                                </ul>
+                                                <p>This topic provides a brief, general overview of common principles 
+		 and applications for Failure Mode and Effects Analysis (FMEA) 
+		 and related analyses, such as Criticality Analysis (FMECA), design 
+		 verification plans (DVP&amp;Rs), process flow diagrams (PFDs), 
+		 process control plans (PCPs) and design reviews based on failure 
+		 mode (DRBFM).</p>
+                                                <h2><a name="FMEA_Applications_and_Benefits"></a>FMEA Applications 
+		 and Benefits</h2>
+                                                <p>Usually, the primary objective of an FMEA is to identify and 
+		 mitigate risks in a product or process in order to <span style="font-style: italic;">improve 
+		 the design</span>. In addition, since the FMEA provides a central 
+		 location for reliability-related information for the product or 
+		 process, it can be used as a learning tool for new engineers, 
+		 a resource when considering modifications to the design or developing 
+		 a similar design, a resource for service personnel to identify 
+		 possible corrective actions when problems occur in the field, 
+		 and so on.</p>
+                                                <p>FMEA is often performed in conjunction with Design for Reliability 
+		 (DFR), Design for Six Sigma (DFSS), ISO quality programs and other 
+		 initiatives. It also may be performed to satisfy a customer or 
+		 regulatory requirement.</p>
+                                                <p>When performed effectively, an FMEA can contribute to improved 
+		 designs for products and processes, resulting in higher reliability, 
+		 better quality, increased safety, enhanced customer satisfaction 
+		 and reduced costs.</p>
+                                                <h2><a name="When_to_Perform_an_FMEA"></a>When to Perform an FMEA</h2>
+                                                <p>Many references cite three situations in which an FMEA commonly 
+		 may be performed:</p>
+                                                <ul style="list-style: disc;">
+                                                    <li>Creating a new design or process</li>
+                                                    <li>Modifying an existing design 
+			 or process</li>
+                                                    <li>Using an existing design or process in a new environment</li>
+                                                </ul>
+                                                <p>The FMEA should be performed during the "window of opportunity" 
+		 when it can most effectively impact the product or process design. 
+		 In general, it should be an "up-front" activity, rather 
+		 than "after-the-fact." Citing the "factor of 10 
+		 rule," most practitioners agree that it is more cost effective 
+		 to correct reliability issues early in the process.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/background_factor_of_10.png" alt="" title="" style="border: none;" border="0" />
+                                                </p>
+                                                <h2><a name="Basic_Analysis_Procedure_for_FMEA"></a>Basic Analysis 
+		 Procedure for FMEA</h2>
+                                                <p>This section introduces the basic analysis procedure for FMEAs. 
+		 Of course, the specific implementation approach will vary among 
+		 different organizations, practitioners and applications.</p>
+                                                <h3><a name="Determining_the_Scope" id="Determining_the_Scope"></a>Determining 
+		 the Scope</h3>
+                                                <p>Before you can begin the FMEA, you must decide what you are 
+		 going to analyze. Determining the scope of the analysis is an 
+		 extremely important step because it helps to identify which FMEA(s) 
+		 will be performed and then, for each particular FMEA, the boundaries 
+		 for what issues will be considered and the approach that the analysts 
+		 will take during the analysis. The determination of the scope 
+		 may be based on a variety of factors, including (but probably 
+		 not limited to) timing, complexity and characteristics of the 
+		 design, risk/importance, available budget, customer requirements, 
+		 etc. The tools available for determining the scope will vary depending 
+		 on whether you are performing a Design FMEA or a process FMEA.</p>
+                                                <p>If you are performing a <span style="font-weight: bold;">Design 
+		 FMEA</span>, you may wish to start by defining the system configuration. 
+		 Early in the design process, you may wish to perform a high-level 
+		 FMEA on the entire system. As the design matures, it will be possible 
+		 to perform more detailed FMEAs on individual assemblies or components. 
+		 A change point analysis or preliminary risk assessment may help 
+		 to focus the analysis effort on the aspects of the design that 
+		 have the greatest risk and/or have the greatest potential benefit 
+		 from design improvements. Factors may include:</p>
+                                                <ul style="list-style: disc;">
+                                                    <li>New technology or new application of existing technology</li>
+                                                    <li>Potential for safety or regulatory issues</li>
+                                                    <li>History of significant field problems</li>
+                                                    <li>Mission-critical applications</li>
+                                                    <li>Supplier capability</li>
+                                                    <li>Etc.</li>
+                                                </ul>
+                                                <p class="Note"><span style="font-weight: bold;font-style: italic;">Tip:</span> 
+		 There are many different ways that the preliminary risk assessment 
+		 can be performed. The <a href="risk_discovery.htm">Risk Discovery 
+		 Analysis</a> feature supports two possible methods: one based 
+		 on a series of yes/no questions and another based on rating scales.</p>
+                                                <p>For each individual FMEA that you will perform, it may also 
+		 be useful to define what components and interactions will be included 
+		 in the analysis. A boundary diagram (or block diagram) shows the 
+		 physical and logical relationships between the components in the 
+		 system or assembly. It can identify relationships and dependencies 
+		 between components as well as critical inputs and outputs.</p>
+                                                <p class="Note"><span style="font-weight: bold;font-style: italic;">Tip:</span> 
+		 You can use the <a href="attachments.htm">Attachments</a> feature 
+		 to provide easy access to boundary/block diagrams that have been 
+		 created with other software tools (such as Visio or PowerPoint). 
+		 Alternatively, you can use the <a href="fmea_block_diagrams_boundary_diagrams.htm">FMEA 
+		 Block Diagram</a> feature to create the diagram and link it to 
+		 the rest of the analysis.</p>
+                                                <p>If you are performing a <span style="font-weight: bold;">Process 
+		 FMEA</span>, you may start by identifying the steps in the process 
+		 and the operations that must be performed at each step. In most 
+		 cases, the scope of the PFMEA will be the entire process. However, 
+		 in some situations, the organization may choose to exclude low-risk 
+		 portions of the process.</p>
+                                                <p>The process flow diagram (PFD) provides a logical, visual depiction 
+		 of the process that is being analyzed. The diagram typically uses 
+		 specific symbols to describe different types of activities (e.g., 
+		 operation, decision, inspection, storage, etc.). It also may include 
+		 an identification of the product or process characteristics that 
+		 need to be monitored at each step (e.g., temperature of the oven, 
+		 thickness of the wax, diameter of the hole, etc.) and the possible 
+		 sources of variation (e.g., incorrect setup, contamination, machine 
+		 maintenance, etc.). Such diagrams can be useful to determine the 
+		 steps in the process that will be analyzed in the PFMEA and to 
+		 determine the functions and critical characteristics that will 
+		 be considered in the analysis.</p>
+                                                <p class="Note"><span style="font-weight: bold;font-style: italic;">Tip:</span> 
+		 You can use the <a href="attachments.htm">Attachments</a> feature 
+		 to provide easy access to process flow diagrams that have been 
+		 created with other software tools (such as Excel, Visio or PowerPoint). 
+		 Alternatively, you can use the <a href="process_flow_diagrams.htm">process 
+		 flow diagram</a> feature to create the diagram and link it to 
+		 the rest of the analysis.</p>
+                                                <h3><a name="Assemble_the_Team" id="Assemble_the_Team"></a>Assemble 
+		 the Team</h3>
+                                                <p>One of the first steps in performing an FMEA is to assemble 
+		 a cross-functional team of knowledgeable individuals to perform 
+		 the analysis. The team should be large enough to make sure that 
+		 relevant viewpoints and knowledge are represented but not too 
+		 large. If the team is too large, it will be difficult to have 
+		 productive discussions during meetings and it will be a waste 
+		 of an extremely valuable resource – the time and patience of your 
+		 organization’s subject matter experts. Team members should be 
+		 familiar with the FMEA analysis process, as it is practiced by 
+		 the organization. In addition, a skilled facilitator can help 
+		 to make sure that team meeting time is used effectively and the 
+		 analysis is performed correctly.</p>
+                                                <p>The composition of the team at any particular meeting may vary 
+		 depending on the focus of the discussion. This may include representatives 
+		 from Design, Analysis/Testing, Materials, Suppliers/OEM, Manufacturing/Assembly, 
+		 Quality/Reliability, System Integration, Field Service, Maintenance, 
+		 etc.</p>
+                                                <p class="Note"><span style="font-weight: bold;font-style: italic;">Tip:</span> 
+		 You can use the <a href="analysis_plans.htm">analysis plan</a> 
+		 feature to document the members of the analysis team for each 
+		 FMEA.</p>
+                                                <h3><a name="Establish_the_Ground_Rules_and_Assumptions" id="Establish_the_Ground_Rules_and_Assumptions"></a>Establish 
+		 the Ground Rules and Assumptions</h3>
+                                                <p>Before beginning the analysis, the team should discuss (and 
+		 probably document) the underlying assumptions of the analysis 
+		 and specific ground rules for how the analysis will be performed. 
+		 Some of these guidelines may be determined already by the organization’s 
+		 standard practices for FMEA and some may be specific to the particular 
+		 analysis project. Some of the questions that might be considered 
+		 include (but are not limited to) the following:</p>
+                                                <ul style="list-style: disc;">
+                                                    <li>What will be considered a failure?</li>
+                                                    <li>What are the assumed environmental and operating conditions?</li>
+                                                    <li>Will the analysis consider failures that result from 
+			 abuse?</li>
+                                                    <li>What is the budget and timescale for the project and 
+			 what are the project deliverables?</li>
+                                                    <li>What other activities within the organization will the 
+			 team need to interact with and have the necessary communications 
+			 been established?</li>
+                                                    <li>When and where will the team meet?</li>
+                                                    <li>Will there be a facilitator?</li>
+                                                    <li>How will decisions be made within the team and how will 
+			 conflicts be resolved?</li>
+                                                    <li>What will be the format of the analysis worksheet and 
+			 what rating scales will be used?</li>
+                                                    <li>How will the organization track the completion of recommended 
+			 actions?</li>
+                                                    <li>And so on...</li>
+                                                </ul>
+                                                <p>This list is provided as an example. Other issues may be applicable 
+		 for your particular situation.</p>
+                                                <p class="Note"><span style="font-weight: bold;font-style: italic;">Tip:</span> 
+		 You can use the <a href="analysis_plans.htm">analysis plan</a> 
+		 feature to document the ground rules and assumptions for each 
+		 FMEA.</p>
+                                                <h3><a name="Gather_and_Review_Information__Pre-Work_" id="Gather_and_Review_Information__Pre-Work_"></a>Gather 
+		 and Review Information (Pre-Work)</h3>
+                                                <p>Taking the time to gather and review available information before 
+		 the analysis meetings begin can help to make the most efficient 
+		 use of team meeting time and achieve an analysis that is thorough 
+		 and accurate. The appropriate resources will vary depending on 
+		 the type of FMEA that you are performing and the specific product 
+		 or process that you are analyzing. This may include:</p>
+                                                <ul style="list-style: disc;">
+                                                    <li>Bill of materials and/or process flow diagrams</li>
+                                                    <li>Customer requirements, business requirements, functional 
+			 specs, technical specs</li>
+                                                    <li>Design schematics, drawings</li>
+                                                    <li>Feasibility studies or trade-off analyses</li>
+                                                    <li>Information from similar designs, including field data, 
+			 FMEAs, etc.</li>
+                                                    <li>Documentation or contracts from suppliers</li>
+                                                    <li>Applicable government or safety regulations</li>
+                                                </ul>
+                                                <p>This is an incomplete list that is provided as an example. Other 
+		 resources may be applicable for your particular situation.</p>
+                                                <p class="Note"><span style="font-weight: bold;font-style: italic;">Tip:</span> 
+		 You can use the <a href="attachments.htm">Attachments feature</a> 
+		 to provide easy access to supporting documentation that may be 
+		 relevant to a particular analysis.</p>
+                                                <h3><a name="Identify_the_Functions__Failure_Modes__Effects__Causes_and_Controls1" id="Identify_the_Functions__Failure_Modes__Effects__Causes_and_Controls1"></a>Identify 
+		 the Functions, Failure Modes, Effects, Causes and Controls</h3>
+                                                <p>For each item or step that will be analyzed, the analysis team 
+		 will use engineering and business judgment to identify the functions, 
+		 failure modes, effects, causes and controls that will be considered 
+		 in the analysis.</p>
+                                                <ul style="list-style: disc;">
+                                                    <li><span style="font-weight: bold;">Function</span>: An 
+			 intended function or purpose, as described by a required standard 
+			 of performance.</li>
+                                                    <li><span style="font-weight: bold;">Failure Mode</span>: 
+			 The inability to perform a function within the specified limits.</li>
+                                                    <li><span style="font-weight: bold;">Effect</span>: The 
+			 anticipated consequences if the failure mode occurs.</li>
+                                                    <li><span style="font-weight: bold;">Cause</span>: The specific 
+			 reason for the failure. This may be found by asking "why" 
+			 until the basic mechanism that brings about the failure is 
+			 determined. In many cases, there are several levels of detail 
+			 that could be used to describe the cause of failure. In general, 
+			 it is best to choose the level at which the organization is 
+			 able to control the condition and/or take corrective action.</li>
+                                                </ul>
+                                                <ul style="list-style: disc;">
+                                                    <li><span style="font-weight: bold;">Current Control</span>: 
+			 A method or action that is planned or currently in place to 
+			 reduce or eliminate the risk. In many cases, the current controls 
+			 are classified as "Prevention" or "Detection," 
+			 where:
+                   <ul style="list-style: disc;"><li><span style="font-weight: bold;">Prevention Controls</span> 
+				 are intended to reduce the likelihood that the problem 
+				 will occur.</li><li><span style="font-weight: bold;">Detection Controls</span> 
+				 are intended to increase the likelihood that the problem 
+				 will be detected before it reaches the end user.</li></ul></li>
+                                                </ul>
+                                                <p class="Note" style="margin-left: 0px;"><span style="font-weight: bold;font-style: italic;">Tip:</span> 
+		 In many situations, an existing document may contain information 
+		 that would be useful to import directly into your FMEA analysis 
+		 (such as a requirements document, a process flow diagram worksheet, 
+		 an FMEA from a similar product/process or a predefined "phrase 
+		 set"). The software provides numerous features to help you 
+		 find and import this information. These features are described 
+		 in <a href="import_export_and_data_conversion.htm">Importing, 
+		 Exporting and Data Conversion</a>.</p>
+                                                <h3><a name="Evaluate_Risk_for_Potential_Problems" id="Evaluate_Risk_for_Potential_Problems"></a>Evaluate 
+		 Risk for Potential Failures</h3>
+                                                <p>A typical FMEA incorporates some method to identify and evaluate 
+		 the risk associated with the potential problems identified through 
+		 the analysis. Risk Priority Numbers (RPNs) and criticality analysis 
+		 are the most commonly used methods for this.</p>
+                                                <p>To use the <span style="font-weight: bold;">Risk Priority Number 
+		 (RPN)</span> method, the analysis team must:</p>
+                                                <ul style="list-style: disc;">
+                                                    <li>Rate the severity of each effect of failure.</li>
+                                                    <li>Rate the likelihood of occurrence for each cause of 
+			 failure.</li>
+                                                    <li>Rate the likelihood of detection for each cause of failure.</li>
+                                                    <li>Calculate the RPN by obtaining the product of the three 
+			 ratings:</li>
+                                                </ul>
+                                                <p style="text-align: center;">RPN = Severity x Occurrence x Detection</p>
+                                                <p>To use <span style="font-weight: bold;">Qualitative Criticality 
+		 Analysis</span>, the analysis team must a) rate the severity of 
+		 the potential effects of failure and b) rate the likelihood of 
+		 occurrence of each potential failure mode. It is then possible 
+		 to compare failure modes, via a Criticality Matrix, which identifies 
+		 severity on the horizontal axis and occurrence on the vertical 
+		 axis.</p>
+                                                <p>To use <span style="font-weight: bold;">Quantitative Criticality 
+		 Analysis</span>, the analysis team considers the reliability/unreliability 
+		 for each item at a given operating time and identifies the portion 
+		 of the item's unreliability that can be attributed to each potential 
+		 failure mode. For each failure mode, they also rate the probability 
+		 that it will result in system failure. The team uses these factors 
+		 to calculate the criticality for each potential failure and for 
+		 each item.</p>
+                                                <p class="Note"><span style="font-weight: bold;font-style: italic;">Tip:</span> 
+		 The software provides an extensive array of features to support 
+		 risk assessment based on RPN and related metrics. (See <a href="risk_priority_numbers_rpns.htm">Risk 
+		 Priority Numbers (RPNs)</a>.)<br /><br />		Quantitative and qualitative criticality analysis patterned after 
+		 the concepts in MIL-STD-1629A are also supported. (See <a href="criticality_analysis.htm">Criticality 
+		 Analysis</a>.)</p>
+                                                <h3><a name="Identify_and_Assign_Corrective_Action_s_" id="Identify_and_Assign_Corrective_Action_s_"></a>Identify 
+		 and Assign Corrective Action(s)</h3>
+                                                <p>The next step is to identify, assign and track the completion 
+		 of recommended actions that will help to reduce the risk associated 
+		 with potential failures. In some situations, it may be possible 
+		 to take an action that will reduce the severity of the effect 
+		 when the failure occurs but in most cases, the recommended actions 
+		 will be designed to either reduce the likelihood that the failure 
+		 will occur or to increase the likelihood that it will be detected 
+		 and controlled before the problem reaches the end user. When selecting 
+		 the actions to recommend, the team may consider:</p>
+                                                <ul style="list-style: disc;">
+                                                    <li>Existing controls.</li>
+                                                    <li>The relative importance (prioritization) of the issue.</li>
+                                                    <li>The cost and potential effectiveness of the corrective 
+			 action.</li>
+                                                </ul>
+                                                <p class="Note"><span style="font-weight: bold;font-style: italic;">Tip:</span> 
+		 One of the most costly mistakes among FMEA practitioners is the 
+		 failure to follow up and track the completion of recommended actions. 
+		 The software provides multiple features that will help to ensure 
+		 that your organization implements the actions suggested by the 
+		 analysis in order to achieve the benefits that come from improving 
+		 the design and reducing the risk. (See <a href="action_resources.htm">Actions</a>.)</p>
+                                                <h3><a name="Perform_Corrective_Actions_and_Re-evaluate_Risk" id="Perform_Corrective_Actions_and_Re-evaluate_Risk"></a>Perform 
+		 Corrective Actions and Re-evaluate Risk</h3>
+                                                <p>In many cases, it may be appropriate to revise the risk assessment 
+		 after the recommended actions have been completed (or based on 
+		 the results that the analysis team expects to achieve when they 
+		 are completed). This will provide an indication of the effectiveness 
+		 of corrective actions and the benefits achieved by performing 
+		 the FMEA. To use revised RPNs for this purpose, the analysis team 
+		 will:</p>
+                                                <ul style="list-style: disc;">
+                                                    <li>Assign revised severity, occurrence and detection ratings.</li>
+                                                    <li>Calculate a revised RPN.</li>
+                                                    <li>Compare the initial and revised RPNs.</li>
+                                                </ul>
+                                                <p>The % reduction in RPN can be calculated with the following 
+		 equation:</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/prn_reduction_equation.png" alt="" title="" style="border: none;" border="0" />
+                                                </p>
+                                                <h3><a name="Distribute__Review_and_Update_Analysis_Results" id="Distribute__Review_and_Update_Analysis_Results"></a>Distribute, 
+		 Review and Update Analysis Results</h3>
+                                                <p>FMEAs are typically reported in a tabular (worksheet) format. 
+		 The style varies depending on the standard/guidelines and the 
+		 terminology used during the analysis. In addition to the worksheet, 
+		 other tabular reports can be useful to support decision-making 
+		 and communicate the results of the analysis, such as Assigned 
+		 Actions, Causes Ranked By RPN, etc. Pareto (bar), pie and matrix 
+		 charts also can help to visualize analysis results.</p>
+                                                <p>An FMEA is most effective when it is a "living" document. 
+		 When completed, the analysis should be distributed as appropriate 
+		 throughout the organization so that it can be used as a resource 
+		 for other activities. Your organization invested too much effort 
+		 and knowledge to bury the document in the file cabinet!</p>
+                                                <p class="Note"><span style="font-weight: bold;font-style: italic;">Tip:</span> 
+		 You can use the <a href="reports_window.htm" style="font-weight: normal;">Reports 
+		 window</a> and the <a href="query_utility.htm" style="font-weight: normal;">Query 
+		 Utility</a> to create the reports to distribute the results of 
+		 your FMEAs. In addition, the <a href="fmea_plots.htm">Plot Viewer</a> 
+		 provides a variety of charts to present the information graphically.</p>
+                                                <p>In general, the FMEA should be reviewed and updated:</p>
+                                                <ul style="list-style: disc;">
+                                                    <li>When there is a change to the design.</li>
+                                                    <li>When other factors change (such as the operating conditions 
+			 or the intended application).</li>
+                                                    <li>When new information from the field is available.</li>
+                                                </ul>
+                                                <p class="Note"><span style="font-weight: bold;font-style: italic;">Tip:</span> 
+		 There are several ways to manage revisions to an existing analysis, 
+		 including a formal <a href="change_logs.htm">Change Log</a> that 
+		 can automatically record all revisions to an existing analysis 
+		 and facilitate a process for electronic approval tracking.</p>
+                                                <p>After the completion of an FMEA project, it can also be a good 
+		 idea to have an expert in the FMEA methodology evaluate (audit) 
+		 the FMEA. In addition, you may wish to solicit feedback from the 
+		 team members who participated in the analysis in order to identify 
+		 issues that should be addressed in future analysis projects. A 
+		 suitable checklist could be obtained from the FMEA literature 
+		 or your organization may choose to develop its own audit requirements.</p>
+                                                <p class="Note"><span style="font-weight: bold;font-style: italic;">Tip:</span> 
+		 You can use the <a href="analysis_plans.htm" style="font-weight: bold;">analysis 
+		 plan</a> feature to document the results of the quality survey 
+		 for each FMEA.</p>
+                                                <h2><a name="Integration_with_Other_Analyses"></a>Integration with 
+		 Other Analyses (Including APQP)</h2>
+                                                <p>Within the automotive industry and some other industries, practitioners 
+		 have integrated FMEA with other quality planning efforts, as shown 
+		 in the following diagram and described next.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/background_apqp_integrations.png" alt="" title="" style="border: none;" border="0" />
+                                                </p>
+                                                <h3>DFMEA and DVP&amp;R</h3>
+                                                <p>The design verification plan and report (DVP&amp;R) is a worksheet 
+		 that is used to track the progress of design verification tests. 
+		 The lessons learned from the DFMEA can be a valuable input to 
+		 the DVP&amp;R (and vice-versa). For example: if the Design FMEA 
+		 indicates that Part X will fail if the incorrect wax thickness 
+		 is applied for protection, then it may be appropriate to add a 
+		 test to the design verification plan for determining the optimum 
+		 wax thickness to be applied.</p>
+                                                <p class="Note"><span style="font-weight: bold;font-style: italic;">Tip:</span> 
+		 The <a href="design_verification_plans_dvprs.htm" style="font-weight: bold;">DVP&amp;R 
+		 Analysis</a> feature provides a configurable worksheet for design 
+		 verification planning and reporting, including the ability to 
+		 synchronize the DVP&amp;R with information transferred from an 
+		 existing FMEA.</p>
+                                                <h3>DFMEA to PFMEA</h3>
+                                                <p>The lessons learned from a Design FMEA also can be a valuable 
+		 input to the process FMEA. Analysts may wish to transfer relevant 
+		 information between analyses, where:</p>
+                                                <ul style="list-style: disc;">
+                                                    <li>Causes in the DFMEA can become failures in the PFMEA.</li>
+                                                    <li>Failures in the DFMEA can become effects in the PFMEA.</li>
+                                                </ul>
+                                                <p>For example, if the Design FMEA indicates that Part X will leak 
+		 if the hole diameter is too wide then the Design FMEA will consider 
+		 whether the specified hole diameter is appropriate while the process 
+		 FMEA will consider aspects of the manufacturing process that may 
+		 cause the hole diameter to vary from the specification.</p>
+                                                <ul style="list-style: disc;">
+                                                    <li>DFMEA: Failure = Leak; Cause = Hole too wide.</li>
+                                                    <li>PFMEA: Failure = Hole too wide; Effect = Leak.
+                   <ul style="list-style: disc;"><li>
+				Causes = ?</li><li>
+				Controls = ?</li><li>
+				Actions = ?</li></ul></li>
+                                                </ul>
+                                                <p class="Note"><span style="font-weight: bold;font-style: italic;">Tip:</span> 
+		 The <a href="transfer_projects.htm" style="font-weight: normal;">Transfer 
+		 Projects</a> feature allows you to transfer selected data from 
+		 an existing Design FMEA to a new process FMEA.</p>
+                                                <h3>Process Flow Diagram, Process FMEA and Process Control Plan</h3>
+                                                <p>As described <a href="#Distribute__Review_and_Update_Analysis_Results">above</a>, 
+		 the process flow diagram (PFD) provides a logical, visual depiction 
+		 of the process that is being analyzed and such diagrams can be 
+		 useful to determine the steps in the process and the critical 
+		 characteristics that will be analyzed in the PFMEA.</p>
+                                                <p>In addition, the process control plan (PCP) describes the actions 
+		 that are required at each phase of the process to ensure that 
+		 all process outputs will be in a state of control. The process 
+		 flow diagram and the lessons learned from a process FMEA can be 
+		 a valuable input to the process control plan. The linkages between 
+		 these documents might be applied as follows:</p>
+                                                <ul style="list-style: disc;">
+                                                    <li><span style="font-weight: bold;">Operation # and Description</span> 
+			 flow from the Process Flow Diagram to the PFMEA to the control 
+			 plan.</li>
+                                                    <li><span style="font-weight: bold;">Significant Product 
+			 Characteristics (and Classifications)</span> contribute to 
+			 the definition of failure modes and/or causes in the PFMEA. 
+			 They also flow to the control plan.</li>
+                                                    <li><span style="font-weight: bold;">Current Controls</span> 
+			 flow from the PFMEA to the control plan.</li>
+                                                </ul>
+                                                <p class="Note"><span style="font-weight: bold;font-style: italic;">Tip:</span> 
+		 The <a href="pfd_worksheet.htm">PFD Worksheet</a> feature provides 
+		 integration with both the Process FMEA and the <a href="control_plans.htm" style="font-weight: normal;">Process 
+		 Control Plan</a> worksheet.</p>
+                                                <h3>Design Review Based on Failure Mode (DRBFM)</h3>
+                                                <p>DRBFM is a methodology used to evaluate proposed changes to 
+		 an existing design, using a worksheet that is usually similar 
+		 to, but not identical to, an FMEA.</p>
+                                                <p>Although some organizations may choose to perform DRBFM instead 
+		 of FMEA, most practitioners start with a baseline FMEA and then 
+		 use the DRBFM worksheet for evaluating the risks that might be 
+		 introduced by changes to the original design.</p>
+                                                <p class="Note"><span style="font-weight: bold;font-style: italic;">Tip:</span> 
+		 The <a href="design_reviews_based_on_failure_mode__drbfms_.htm" style="font-weight: normal;">DRBFM Analysis</a> feature 
+		 provides a configurable worksheet for design review based on failure 
+		 mode, including the option to select functions that will be transferred 
+		 from an existing FMEA and the ability to update the FMEA with 
+		 new information from the DRBFM.</p>
+                                                <h2>References</h2>
+                                                <ul style="list-style: disc;">
+                                                    <li>Automotive Industry Action Group (AIAG), <span style="font-style: italic;">Potential 
+			 Failure Mode and Effects Analysis</span>. (February 1993, 
+			 February 1995, July 2001 and June 2008).</li>
+                                                    <li>Automotive Industry Action Group (AIAG), <span style="font-style: italic;">Advanced 
+			 Product Quality Planning and Control Plan (APQP)</span>. (June 
+			 1994 and July 2008).</li>
+                                                    <li>Carlson, Carl, <span style="font-style: italic;">Effective 
+			 FMEAs: Achieving Safe, Reliable, and Economical Products and 
+			 Processes using Failure Mode and Effects Analysis</span>. 
+			 John Wily &amp; Sons, Hoboken, New Jersey, 2012.</li>
+                                                    <li>Crowe, Dana and Alec Feinberg, <span style="font-style: italic;">Design 
+			 for Reliability.</span> Ch. 12 "Failure Modes and Effects 
+			 Analysis." CRC Press, Boca Raton, Florida, 2001.</li>
+                                                    <li>Dhillon, B.S., <span style="font-style: italic;">Design 
+			 Reliability: Fundamentals and Applications</span>, Ch. 6 "Failure 
+			 Modes and Effects Analysis." CRC Press, Boca Raton, Florida, 
+			 1999.</li>
+                                                    <li>Kececioglu, Dimitri, <span style="font-style: italic;">Reliability 
+			 Engineering Handbook Volume 2</span>. Prentice-Hall Inc., 
+			 Englewood Cliffs, New Jersey, 1991, pp. 473-506.</li>
+                                                    <li>McCollin, Chris, "Working Around Failure." 
+			 <span style="font-style: italic;">Manufacturing Engineer</span>, 
+			 February 1999. Pages 37-40.</li>
+                                                    <li>McDermott, Robin E., Raymond J. Mikulak and Michael 
+			 R. Beauregard, <span style="font-style: italic;">The Basics 
+			 of FMEA</span>. Productivity Inc., United States, 1996.</li>
+                                                    <li>Palady, Paul, <span style="font-style: italic;">Failure 
+			 Modes &amp; Effects Analysis: Author’s Edition. Practical 
+			 Applications…Quality &amp; Reliability.</span> United States, 
+			 1998.</li>
+                                                    <li>Shimizu, Hirokazu and Imagawa, Toshiyuki, "Reliability 
+			 Problem Prevention Method for Automotive Components: Development 
+			 of the GD3 Activity and DRBFM," <span style="font-style: italic;">JSAE 
+			 20037158 SAE 2003-01-2877</span>, 2003.</li>
+                                                    <li>Society of Automotive Engineers (SAE), Aerospace Recommended 
+			 Practice ARP5580, "Recommended Failure Modes and Effects 
+			 Analysis (FMEA) Practices for Non-Automobile Applications," 
+			 June 2000.</li>
+                                                    <li>Society of Automotive Engineers (SAE), Surface Vehicle 
+			 Recommended Practice J1739, <span style="font-style: italic;">Potential 
+			 Failure Mode and Effects Analysis in Design (Design FMEA), 
+			 Potential Failure Mode and Effects Analysis in Manufacturing 
+			 and Assembly Processes (Process FMEA)</span>. July 1994, August 
+			 2002 and August 2008.</li>
+                                                    <li>Stamatis, D.H., <span style="font-style: italic;">Failure 
+			 Mode and Effect Analysis: FMEA from Theory to Execution</span>. 
+			 American Society for Quality (ASQ), Milwaukee, Wisconsin, 
+			 1995.</li>
+                                                    <li>U.S. Department of Defense, MIL-STD-1629A, <span style="font-style: italic;">Procedures 
+			 for Performing a Failure Mode Effects and Criticality Analysis</span>. 
+			 November 1974, June 1977, November 1980. (Cancelled in November, 
+			 1984).</li>
+                                                </ul>
+                                                <!-- closing leftCol div -->
+                                            </div>
+                                            <div class="rightCol" data-mc-conditions="Primary.online_only">
+                                                <h4>Related Topics and Links</h4>
+                                                <ul>
+                                                    <li style="text-align: left;"><a href="fmeas.htm">FMEA Analysis</a>
+                                                    </li>
+                                                    <li style="text-align: left;"><a href="risk_priority_numbers_rpns.htm">Risk 
+			 Priority Numbers</a>
+                                                    </li>
+                                                    <li style="text-align: left;"><a href="criticality_analysis.htm">Criticality 
+			 Analysis</a>
+                                                    </li>
+                                                    <li style="text-align: left;">
+                                                        <img src="images/icon_external_article.png" alt="" style="border: none;" border="0" /> &#160;<a href="http://www.weibull.com/hotwire/fmea_corner.htm" target="_blank">FMEA 
+			 Corner</a></li>
+                                                    <!--<p class="Style2" style="text-align: left;"><img src="Images/icon external article.png" 
+                                                                                                                 alt="" style="border: none;" 
+                                                                                                                 border="0" /> 
+                 &#160;<a href="http://www.reliasoft.com/newsletter/3q2002/fmea.htm" 
+                                         target="_blank">FMEA/FMECA</a></p>-->
+                                                    <li style="text-align: left;">
+                                                        <img src="images/icon_external_article.png" alt="" style="border: none;" border="0" /> &#160;<a href="https://www.reliasoft.com/resources/resource-center/failure-modes-effects-and-criticality-analysis" target="_blank">Basic Concepts of FMEA and FMECA</a></li>
+                                                </ul>
+                                                <h4>In This Topic</h4>
+                                                <ul>
+                                                    <li style="text-align: left;"><a href="#FMEA_Applications_and_Benefits">FMEA 
+			 Applications and Benefits</a>
+                                                    </li>
+                                                    <li style="text-align: left;"><a href="#When_to_Perform_an_FMEA">When 
+			 to Perform an FMEA</a>
+                                                    </li>
+                                                    <li style="text-align: left;"><a href="#Determining_the_Scope">Determining 
+			 the Scope</a>
+                                                    </li>
+                                                    <li style="text-align: left;"><a href="#Assemble_the_Team">Assemble 
+			 the Team</a>
+                                                    </li>
+                                                    <li style="text-align: left;"><a href="#Establish_the_Ground_Rules_and_Assumptions">Establish 
+			 the Ground Rules and Assumptions</a>
+                                                    </li>
+                                                    <li style="text-align: left;"><a href="#Gather_and_Review_Information__Pre-Work_">Gather 
+			 and Review Information (Pre-Work)</a>
+                                                    </li>
+                                                    <li style="text-align: left;"><a href="#Identify_the_Functions__Failure_Modes__Effects__Causes_and_Controls1">Identify 
+			 Functions, Failure Modes, Effects, Causes, Controls</a>
+                                                    </li>
+                                                    <li style="text-align: left;"><a href="#Evaluate_Risk_for_Potential_Problems">Evaluate 
+			 Risk for Potential Failures</a>
+                                                    </li>
+                                                    <li style="text-align: left;"><a href="#Identify_and_Assign_Corrective_Action_s_">Identify 
+			 and Assign Corrective Action(s)</a>
+                                                    </li>
+                                                    <li style="text-align: left;"><a href="#Perform_Corrective_Actions_and_Re-evaluate_Risk">Perform 
+			 Corrective Actions and Re-evalute Risk</a>
+                                                    </li>
+                                                    <li style="text-align: left;"><a href="#Distribute__Review_and_Update_Analysis_Results">Distribute, 
+			 Review and Update Analysis Results</a>
+                                                    </li>
+                                                    <li style="text-align: left;"><a href="#Integration_with_Other_Analyses">Integration 
+			 with Other Analyses</a>
+                                                    </li>
+                                                </ul>
+                                                <!-- closing rightCol div -->
+                                            </div>
+                                            <!-- closing wrapper div -->
+                                        </div>
+                                    </div>
+                                    <p class="footer-text"><a href="copyright.htm"><span style="text-decoration: none;">© </span><span class="mc-variable Primary.Year variable">2023</span><span style="text-decoration: none;"> </span><span class="mc-variable Primary.Company variable">Hottinger Bruel &amp; Kjaer Inc.</span><span style="text-decoration: none;"> All rights reserved.</span></a>
+                                    </p>
+                                    <script type="text/javascript">/*<![CDATA[*/$('a[target="_blank"]').attr("rel", "noopener");/*]]>*/</script>
+                                </div>
+                            </div>
+                        </div>
+                    </div><a data-close="true"></a>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>

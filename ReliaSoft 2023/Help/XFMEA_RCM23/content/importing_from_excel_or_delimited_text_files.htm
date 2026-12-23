@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" class="_Skins_HTML5___Side_Navigation" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../" data-mc-has-content-body="True" data-mc-toc-path="ReliaSoft Common Tools|Import, Export and Data Conversion" data-mc-conditions="Primary.rs_common" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic;Default" data-mc-preload-images="false" data-mc-in-preview-mode="false">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><title>Importing from Excel or Delimited Text Files into a Folio</title>
+        <script type="text/javascript" async="async" src="" data-consent-src="https://www.googletagmanager.com/gtag/js?id=UA-73405023-4" data-category-consent="cookie_cat_statistic">
+        </script>
+        <link href="../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/foundation.6.2.3.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <style>/*&lt;meta /&gt;*/
+
+.button.previous-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.next-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.separator-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.print-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.needs-pie
+{
+	behavior: url('../Resources/Scripts/PIE-no-motw.htc');
+}
+
+</style>
+        <link href="resources/stylesheets/styles.css" rel="stylesheet" type="text/css" />
+        <script src="../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../Resources/Scripts/purify.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.config.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/foundation.6.2.3_custom.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/plugins.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/MadCapAll.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="https://code.jquery.com/jquery-2.2.4.min.js">
+        </script>
+        <script>/*<![CDATA[*/
+			if (window.location.hostname == 'help.reliasoft.com') {
+			const head = document.getElementsByTagName('head')[0];
+			const script = document.createElement('script');
+			script.type = 'text/javascript';
+			script.src = 'https://policy.app.cookieinformation.com/uc.js';
+			head.appendChild(script);
+			}/*]]>*/
+		</script>
+        <script type="text/javascript">/* <![CDATA[ */
+			window.dataLayer = window.dataLayer || [];
+			function gtag(){dataLayer.push(arguments);}
+			gtag('js', new Date());
+
+			gtag('config', 'UA-73405023-4');
+		/* ]]> */</script>
+        <script type="text/javascript" data-category-consent="cookie_cat_statistic">/* <![CDATA[ */	
+			$(document).ready(function(){
+			/* ----- record search terms with no results ------ */      
+			if($(".total-results").length == 0) {
+			/* not search results page */
+			} else {
+			/* check for any DOM changes in results number */
+			$(".total-results").on('DOMSubtreeModified', function () {
+			var totalResults = $(this).text();
+			/* strip quotes from term string */
+			var searchTerm = $(".query").text().replace(/\"/g, "");
+			/* if results number equals zero, send analytics event */
+			if (totalResults == "0") {
+			gtag('event', 'No results', {
+			'event_category': 'search',
+			'event_label': searchTerm,
+			});
+			}
+			});
+			}
+			});
+		/* ]]> */</script>
+    </head>
+    <body>
+        <div class="foundation-wrap off-canvas-wrapper">
+            <div class="off-canvas-wrapper-inner" data-off-canvas-wrapper="">
+                <aside class="off-canvas position-left" role="navigation" id="offCanvas" data-off-canvas="" data-position="left" data-mc-ignore="true">
+                    <ul class="off-canvas-accordion vertical menu off-canvas-list" data-accordion-menu="" data-mc-back-link="Back" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="True" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True">
+                    </ul>
+                </aside>
+                <div class="off-canvas-content inner-wrap" data-off-canvas-content="">
+                    <div data-sticky-container="" class="title-bar-container">
+                        <nav class="title-bar tab-bar sticky" role="banner" data-sticky="" data-options="marginTop:0" style="width:100%" data-sticky-on="only screen and (max-width: 1279px)" data-mc-ignore="true"><a class="skip-to-content fluid-skip showOnFocus" href="#">Skip To Main Content</a>
+                            <div class="middle title-bar-section outer-row clearfix">
+                                <div class="menu-icon-container relative clearfix">
+                                    <div class="central-account-wrapper">
+                                        <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                            <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                                <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <button class="menu-icon" aria-label="Show Navigation Panel" data-toggle="offCanvas"><span></span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="title-bar-layout outer-row">
+                                <div class="logo-wrapper"><a class="logo" href="current_application_intro.htm" alt="Logo"></a>
+                                </div>
+                                <div class="navigation-wrapper nocontent">
+                                    <ul class="navigation clearfix" role="navigation" data-mc-css-tree-node-has-children="has-children" data-mc-css-sub-menu="sub-menu" data-mc-expand-event="mouseenter" data-mc-top-nav-menu="True" data-mc-max-depth="3" data-mc-include-icon="False" data-mc-include-indicator="False" data-mc-include-children="True" data-mc-include-siblings="True" data-mc-include-parent="True" data-mc-toc="True">
+                                        <li class="placeholder" style="visibility:hidden"><a>placeholder</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="central-account-wrapper">
+                                    <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                        <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                            <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="nav-search-wrapper">
+                                    <div class="nav-search row">
+                                        <form class="search" action="#">
+                                            <div class="search-bar search-bar-container needs-pie">
+                                                <input class="search-field needs-pie" type="search" aria-label="Search Field" placeholder="Search" />
+                                                <div class="search-filter-wrapper"><span class="invisible-label" id="search-filters-label">Filter: </span>
+                                                    <div class="search-filter" aria-haspopup="true" aria-controls="sf-content" aria-expanded="false" aria-label="Search Filter" title="All Files" role="button" tabindex="0">
+                                                    </div>
+                                                    <div class="search-filter-content" id="sf-content">
+                                                        <ul>
+                                                            <li>
+                                                                <button class="mc-dropdown-item" aria-labelledby="search-filters-label filterSelectorLabel-00001"><span id="filterSelectorLabel-00001">All Files</span>
+                                                                </button>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                                <div class="search-submit-wrapper" dir="ltr">
+                                                    <div class="search-submit" title="Search" role="button" tabindex="0"><span class="invisible-label">Submit Search</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </nav>
+                    </div>
+                    <div class="main-section">
+                        <div class="row outer-row sidenav-layout">
+                            <nav class="sidenav-wrapper">
+                                <div class="sidenav-container">
+                                    <ul class="off-canvas-accordion vertical menu sidenav" data-accordion-menu="" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu accordion-menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="False" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True" data-mc-side-nav-menu="True">
+                                    </ul>
+                                </div>
+                            </nav>
+                            <div class="body-container">
+                                <div data-mc-content-body="True">
+                                    <p class="page-title"> <span class="mc-variable Primary.Product variable">XFMEA/RCM++</span> Version <span class="mc-variable Primary.Version4digit variable">2023</span> <span class="mc-variable Primary.Publication variable">Online Help</span></p>
+                                    <div class="nocontent">
+                                        <div class="MCBreadcrumbsBox_0 breadcrumbs" role="navigation" aria-label="Breadcrumbs" data-mc-breadcrumbs-divider=" / " data-mc-breadcrumbs-count="3" data-mc-toc="True"><span class="MCBreadcrumbsPrefix"> </span>
+                                        </div>
+                                    </div>
+                                    <div class="buttons popup-container clearfix topicToolbarProxy mc-component nocontent" style="mc-topic-toolbar-items: Home PreviousTopic NextTopic Back Forward Separator Print;">
+                                        <div class="button-group-container-left">
+                                            <button class="button needs-pie previous-topic-button" title="Navigate previous" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate previous">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <button class="button needs-pie next-topic-button" title="Navigate next" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate next">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <div class="button-separator">
+                                            </div>
+                                            <button class="button needs-pie print-button" title="Print">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Print">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div role="main" id="mc-main-content">
+                                        <div class="wrapper">
+                                            <div class="leftCol" style="text-align: left;">
+                                                <h1><span class="mc-variable System.Title variable">Importing from Excel or Delimited Text Files into a Folio</span>
+                                                </h1>
+                                                <p>In Weibull++, it is easy to import data from any of the following 
+		 file types into a folio.</p>
+                                                <ul style="list-style: disc;">
+                                                    <li>Excel files (*.xls, *.xlsx)</li>
+                                                    <li>Tab, comma, space and semicolon delimited files (*.txt, 
+			 *.csv, *.prn, *.smc)</li>
+                                                </ul>
+                                                <p class="Note"><span style="font-weight: bold;font-style: italic;">Tip:</span> 
+		 Other ReliaSoft applications use different tools for importing/exporting 
+		 via Excel (i.e., for importing Bill of Materials data in Lambda 
+		 Predict and failure mode data in <span class="mc-variable Primary.XFMEAProducts variable">XFMEA/RCM++</span> and MPC). For 
+		 more information about those features, please consult the documentation 
+		 for each particular application.</p>
+                                                <p>First, open the project that you want to import into and choose 
+		 <span style="font-weight: bold;">Project &gt; Management &gt; 
+		 Import/Export</span>.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/icon_import_item.png" alt="" style="border: none;" border="0" /> &#160;or <img src="images/icon_export_item.png" alt="" style="border: none;" border="0" /></p>
+                                                <p>In the wizard, choose <span style="font-weight: bold;">Other 
+		 file</span> and click <span style="font-weight: bold;">OK</span>.</p>
+                                                <p>Browse for the file you wish to import from and click <span style="font-weight: bold;">Open</span>. Note that:</p>
+                                                <ul style="list-style: disc;">
+                                                    <li>In DOE design folios, the data will be copied into a 
+			 new free form folio, where you can then designate columns 
+			 for factors and responses and analyze the data. If you are 
+			 importing from an Excel file that has multiple worksheets, 
+			 the sheet that was active the last time the file was opened 
+			 will be used.</li>
+                                                    <li>In Weibull++, you will need to specify which data will 
+			 be imported and how it will be mapped to the columns in the 
+			 particular type of data folio. The rest of this topic describes 
+			 how to map the data for import into a Weibull++ data folio. 
+			 <MadCap:conditionalText data-mc-conditions="Primary.online_only">This includes:</MadCap:conditionalText><ul style="list-style: disc;" data-mc-conditions="Primary.online_only"><li><a href="#Selecting_Which_Data_Sheets_Will_Be_Imported">Selecting 
+				 which data sheets will be imported</a></li><li><a href="#Using_the_Control_Panel_to_Map_the_Columns_That_Will_Be_Imported">Using 
+				 the control panel to map the columns that will be imported</a></li><li><a href="#Setting_the_Import_Template_Directory_">Setting 
+				 the import template directory</a></li><li><a href="#Creating_a_New_Import_Template">Creating a new 
+				 import template</a></li><li><a href="#Applying_a_Saved_Import_Template">Applying a saved 
+				 import template</a></li><li><a href="#Importing_the_Data">Importing 
+				 the data</a></li></ul></li>
+                                                </ul>
+                                                <h2><a name="Selecting_Which_Data_Sheets_Will_Be_Imported" id="Selecting_Which_Data_Sheets_Will_Be_Imported"></a>Selecting 
+		 Which Data Sheets Will Be Imported</h2>
+                                                <p>The left side of the utility displays the data from the Excel 
+		 or delimited text file that is currently selected. If you wish 
+		 to open a different source file, click <span style="font-weight: bold;">Open</span>.</p>
+                                                <p style="text-align: center;">&#160;<img src="images/icon_open.png" alt="" style="border: none;" border="0" /></p>
+                                                <p>If you are importing from an Excel file that has multiple worksheets, 
+		 use the tabs at the bottom of the window to view and set the import 
+		 preferences for each sheet.</p>
+                                                <p>Use the options at the top of the control panel for each sheet 
+		 to specify whether the data will be imported.</p>
+                                                <ul style="list-style: disc;">
+                                                    <li><span style="font-weight: bold;">Do not import sheet</span>: 
+			 The control panel will not contain any other options and the 
+			 data will not be imported.</li>
+                                                    <li><span style="font-weight: bold;">Import sheet</span>: 
+			 The control panel displays the options you need to either 
+			 manually map the columns or use a template to automatically 
+			 apply the same mapping that was used for another file.</li>
+                                                </ul>
+                                                <h2><a name="Using_the_Control_Panel_to_Map_the_Columns_That_Will_Be_Imported" id="Using_the_Control_Panel_to_Map_the_Columns_That_Will_Be_Imported"></a>Using 
+		 the Control Panel to Map the Columns That Will Be Imported</h2>
+                                                <p>If you are not using a template, or if you need to modify the 
+		 settings after an import template has been applied, do the following:</p>
+                                                <ol style="list-style: decimal;">
+                                                    <li value="1">Use the <span style="font-weight: bold;">Data Type</span> 
+			 drop-down list to specify which type of folio to import into. 
+			 This can be different for each sheet, and it determines which 
+			 options will be available in the rest of the control panel.</li>
+                                                    <li value="2">Click inside each column that you wish to import and 
+			 then click the corresponding button in the control panel to 
+			 map it to a column in the data folio. This updates the column 
+			 heading and maps the data to a column in the data folio.
+                   <ul style="list-style: disc;"><li>
+				If the heading displays a letter, the data in that 
+				 column will not be imported.</li><li>
+				If the heading displays a name, the data will be 
+				 imported to the column associated with that name.</li><li>
+				To remove the column mapping, click inside the column 
+				 and click the corresponding button again.</li></ul></li>
+                                                </ol>
+                                                <p class="indent-level1">As an example, the following picture shows data that will 
+			 be imported into a Weibull++ life data folio. Column A will 
+			 not be imported. The rest of the data has been assigned to 
+			 columns that are used in the folios.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/import_from_excel.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <ol start="3">
+                                                    <li style="text-align: left;" value="3">If you are importing to an life-stress data folio, use 
+			 the <span style="font-weight: bold;">Number of Stresses</span> 
+			 field to specify how many stress columns will be created in 
+			 the new folio (maximum = 8). Note that:
+                    <ul style="list-style: disc;"><li style="text-align: left;">
+				If you enter a value that is less than the number 
+				 of columns that were mapped with the 
+				<span style="font-weight: bold;">Stress</span> 
+				 button, the "extra" stress column data will 
+				 not be imported.</li><li style="text-align: left;">
+				If the number is greater, the additional stress 
+				 columns will be created in the new folio and you can enter 
+				 the data later.</li></ul></li>
+                                                    <li style="text-align: left;" value="4">If the source file contains column headings or other 
+			 introductory material that should not be imported, use the 
+			 <span style="font-weight: bold;">Start from Row</span> field 
+			 to specify where the actual data begins. For example, in the 
+			 picture above, the first row contains heading labels so the 
+			 data import should begin from Row 2.</li>
+                                                </ol>
+                                                <h2 style="text-align: left;"><a name="Setting_the_Import_Template_Directory_" id="Setting_the_Import_Template_Directory_"></a>Setting 
+		 the Import Template Directory</h2>
+                                                <p style="text-align: left;">If you will be importing data from multiple files that have 
+		 the same structure, you can use saved template files (*.waim or 
+		 *.rgaim in Weibull++) to automatically map the columns for all 
+		 other similar files that you need to import from.</p>
+                                                <p style="text-align: left;">By default, template files will be stored at C:\Users\&lt;username&gt;\AppData\Roaming\ReliaSoft\&lt;application&gt;\Import 
+		 Templates. This directory determines which templates will be displayed 
+		 in the <span style="font-weight: bold;">Import Template</span> 
+		 drop-down list in the control panel. It also sets the default 
+		 path for saving any new templates you create.</p>
+                                                <p style="text-align: left;">If you want to access templates from a different location, click 
+		 the <span style="font-weight: bold;">Import Template Directory</span> 
+		 button at the top of the window and select a different folder.</p>
+                                                <h2 style="text-align: left;"><a name="Creating_a_New_Import_Template" id="Creating_a_New_Import_Template"></a>Creating 
+		 a New Import Template</h2>
+                                                <ol style="list-style: decimal;">
+                                                    <li style="text-align: left;" value="1">Open a data file and use the control panel buttons to 
+			 map the columns.</li>
+                                                    <li style="text-align: left;" value="2">Click the <span style="font-weight: bold;">Save</span> 
+			 icon in the <span style="font-weight: bold;">Import Template</span> 
+			 area on the control panel.</li>
+                                                    <p style="text-align: center;">
+                                                        <img src="images/save_import_template.png" alt="" style="border: none;" border="0" />
+                                                    </p>
+                                                    <li style="text-align: left;" value="3">Specify a name and click <span style="font-weight: bold;">Save</span>.</li>
+                                                </ol>
+                                                <h2 style="text-align: left;"><a name="Applying_a_Saved_Import_Template" id="Applying_a_Saved_Import_Template"></a>Applying 
+		 a Saved Import Template</h2>
+                                                <ol style="list-style: decimal;">
+                                                    <li style="text-align: left;" value="1">Open the data file and select <span style="font-weight: bold;">Import 
+			 sheet</span> to display the rest of the control panel options.</li>
+                                                    <li style="text-align: left;" value="2">Make sure the <span style="font-weight: bold;">Import 
+			 Template Directory</span> is set to the folder that contains 
+			 the applicable template file(s).</li>
+                                                    <li style="text-align: left;" value="3">Use the drop-down list in the <span style="font-weight: bold;">Import 
+			 Template</span> area to select the template you want to apply.</li>
+                                                </ol>
+                                                <p style="text-align: center;">
+                                                    <img src="images/import_template_samples.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <ol start="4">
+                                                    <li style="text-align: left;" value="4">The utility will automatically assign the column mappings 
+			 defined in the template. If desired, you can use the control 
+			 panel to make further adjustments before import.</li>
+                                                    <li style="text-align: left;" value="5">When you are satisfied with the mapping, click <span style="font-weight: bold;">Import</span> to create the new 
+			 folio.</li>
+                                                </ol>
+                                                <p style="text-align: center;">
+                                                    <img src="images/icon_import_item.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <p class="Note" style="text-align: left;"><span style="font-weight: bold;font-style: italic;">Tip:</span> 
+		 If you make adjustments after applying the template, you have 
+		 the option to click <span style="font-weight: bold;">Save</span> 
+		 in the <span style="font-weight: bold;">Import Template</span> 
+		 area to either replace the existing template, or create a new 
+		 template with a different name.</p>
+                                                <h2 style="text-align: left;"><a name="Importing_the_Data" id="Importing_the_Data"></a>Importing 
+		 the Data</h2>
+                                                <p style="text-align: left;">When you are ready to import the data, click the <span style="font-weight: bold;">Import</span> 
+		 button.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/icon_import_item.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <p style="text-align: left;">By default, the application will import the data into a new 
+		 folio. The status bar will display "Import into New Folio," 
+		 as shown in the following example.</p>
+                                                <p style="text-align: left;">
+                                                    <img src="images/import_to_new_folio.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <p style="text-align: left;">If you prefer to import into an existing folio instead, click 
+		 the <span style="font-weight: bold;">Import to Existing Folio</span> 
+		 button and choose one of the available folios. When you return 
+		 to the import window, the status bar will now display the name 
+		 of the selected folio, as shown in the next example.</p>
+                                                <p style="text-align: left;">
+                                                    <img src="images/import_to_existing_folio.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <!-- closing leftCol div -->
+                                            </div>
+                                            <div class="rightCol" data-mc-conditions="Primary.online_only">
+                                                <h4>Related Topics and Links</h4>
+                                                <ul>
+                                                    <li style="text-align: left;"><a href="import_export_and_data_conversion.htm">Import, 
+			 Export and Data Conversion</a>
+                                                    </li>
+                                                </ul>
+                                                <!-- closing rightCol div -->
+                                            </div>
+                                            <!-- closing wrapper div -->
+                                        </div>
+                                    </div>
+                                    <p class="footer-text"><a href="copyright.htm"><span style="text-decoration: none;">© </span><span class="mc-variable Primary.Year variable">2023</span><span style="text-decoration: none;"> </span><span class="mc-variable Primary.Company variable">Hottinger Bruel &amp; Kjaer Inc.</span><span style="text-decoration: none;"> All rights reserved.</span></a>
+                                    </p>
+                                    <script type="text/javascript">/*<![CDATA[*/$('a[target="_blank"]').attr("rel", "noopener");/*]]>*/</script>
+                                </div>
+                            </div>
+                        </div>
+                    </div><a data-close="true"></a>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>

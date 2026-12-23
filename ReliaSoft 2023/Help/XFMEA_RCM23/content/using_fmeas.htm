@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" class="_Skins_HTML5___Side_Navigation" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../" data-mc-has-content-body="True" data-mc-toc-path="Getting Started|Quick Tour" data-mc-conditions="Primary.quick_tour" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic;Default" data-mc-preload-images="false" data-mc-in-preview-mode="false">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><title>Using FMEAs</title>
+        <script type="text/javascript" async="async" src="" data-consent-src="https://www.googletagmanager.com/gtag/js?id=UA-73405023-4" data-category-consent="cookie_cat_statistic">
+        </script>
+        <link href="../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/foundation.6.2.3.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <style>/*&lt;meta /&gt;*/
+
+.button.previous-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.next-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.separator-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.print-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.needs-pie
+{
+	behavior: url('../Resources/Scripts/PIE-no-motw.htc');
+}
+
+</style>
+        <link href="resources/stylesheets/styles.css" rel="stylesheet" type="text/css" />
+        <script src="../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../Resources/Scripts/purify.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.config.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/foundation.6.2.3_custom.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/plugins.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/MadCapAll.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="https://code.jquery.com/jquery-2.2.4.min.js">
+        </script>
+        <script>/*<![CDATA[*/
+			if (window.location.hostname == 'help.reliasoft.com') {
+			const head = document.getElementsByTagName('head')[0];
+			const script = document.createElement('script');
+			script.type = 'text/javascript';
+			script.src = 'https://policy.app.cookieinformation.com/uc.js';
+			head.appendChild(script);
+			}/*]]>*/
+		</script>
+        <script type="text/javascript">/* <![CDATA[ */
+			window.dataLayer = window.dataLayer || [];
+			function gtag(){dataLayer.push(arguments);}
+			gtag('js', new Date());
+
+			gtag('config', 'UA-73405023-4');
+		/* ]]> */</script>
+        <script type="text/javascript" data-category-consent="cookie_cat_statistic">/* <![CDATA[ */	
+			$(document).ready(function(){
+			/* ----- record search terms with no results ------ */      
+			if($(".total-results").length == 0) {
+			/* not search results page */
+			} else {
+			/* check for any DOM changes in results number */
+			$(".total-results").on('DOMSubtreeModified', function () {
+			var totalResults = $(this).text();
+			/* strip quotes from term string */
+			var searchTerm = $(".query").text().replace(/\"/g, "");
+			/* if results number equals zero, send analytics event */
+			if (totalResults == "0") {
+			gtag('event', 'No results', {
+			'event_category': 'search',
+			'event_label': searchTerm,
+			});
+			}
+			});
+			}
+			});
+		/* ]]> */</script>
+    </head>
+    <body>
+        <div class="foundation-wrap off-canvas-wrapper">
+            <div class="off-canvas-wrapper-inner" data-off-canvas-wrapper="">
+                <aside class="off-canvas position-left" role="navigation" id="offCanvas" data-off-canvas="" data-position="left" data-mc-ignore="true">
+                    <ul class="off-canvas-accordion vertical menu off-canvas-list" data-accordion-menu="" data-mc-back-link="Back" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="True" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True">
+                    </ul>
+                </aside>
+                <div class="off-canvas-content inner-wrap" data-off-canvas-content="">
+                    <div data-sticky-container="" class="title-bar-container">
+                        <nav class="title-bar tab-bar sticky" role="banner" data-sticky="" data-options="marginTop:0" style="width:100%" data-sticky-on="only screen and (max-width: 1279px)" data-mc-ignore="true"><a class="skip-to-content fluid-skip showOnFocus" href="#">Skip To Main Content</a>
+                            <div class="middle title-bar-section outer-row clearfix">
+                                <div class="menu-icon-container relative clearfix">
+                                    <div class="central-account-wrapper">
+                                        <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                            <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                                <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <button class="menu-icon" aria-label="Show Navigation Panel" data-toggle="offCanvas"><span></span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="title-bar-layout outer-row">
+                                <div class="logo-wrapper"><a class="logo" href="current_application_intro.htm" alt="Logo"></a>
+                                </div>
+                                <div class="navigation-wrapper nocontent">
+                                    <ul class="navigation clearfix" role="navigation" data-mc-css-tree-node-has-children="has-children" data-mc-css-sub-menu="sub-menu" data-mc-expand-event="mouseenter" data-mc-top-nav-menu="True" data-mc-max-depth="3" data-mc-include-icon="False" data-mc-include-indicator="False" data-mc-include-children="True" data-mc-include-siblings="True" data-mc-include-parent="True" data-mc-toc="True">
+                                        <li class="placeholder" style="visibility:hidden"><a>placeholder</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="central-account-wrapper">
+                                    <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                        <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                            <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="nav-search-wrapper">
+                                    <div class="nav-search row">
+                                        <form class="search" action="#">
+                                            <div class="search-bar search-bar-container needs-pie">
+                                                <input class="search-field needs-pie" type="search" aria-label="Search Field" placeholder="Search" />
+                                                <div class="search-filter-wrapper"><span class="invisible-label" id="search-filters-label">Filter: </span>
+                                                    <div class="search-filter" aria-haspopup="true" aria-controls="sf-content" aria-expanded="false" aria-label="Search Filter" title="All Files" role="button" tabindex="0">
+                                                    </div>
+                                                    <div class="search-filter-content" id="sf-content">
+                                                        <ul>
+                                                            <li>
+                                                                <button class="mc-dropdown-item" aria-labelledby="search-filters-label filterSelectorLabel-00001"><span id="filterSelectorLabel-00001">All Files</span>
+                                                                </button>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                                <div class="search-submit-wrapper" dir="ltr">
+                                                    <div class="search-submit" title="Search" role="button" tabindex="0"><span class="invisible-label">Submit Search</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </nav>
+                    </div>
+                    <div class="main-section">
+                        <div class="row outer-row sidenav-layout">
+                            <nav class="sidenav-wrapper">
+                                <div class="sidenav-container">
+                                    <ul class="off-canvas-accordion vertical menu sidenav" data-accordion-menu="" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu accordion-menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="False" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True" data-mc-side-nav-menu="True">
+                                    </ul>
+                                </div>
+                            </nav>
+                            <div class="body-container">
+                                <div data-mc-content-body="True">
+                                    <p class="page-title"> <span class="mc-variable Primary.Product variable">XFMEA/RCM++</span> Version <span class="mc-variable Primary.Version4digit variable">2023</span> <span class="mc-variable Primary.Publication variable">Online Help</span></p>
+                                    <div class="nocontent">
+                                        <div class="MCBreadcrumbsBox_0 breadcrumbs" role="navigation" aria-label="Breadcrumbs" data-mc-breadcrumbs-divider=" / " data-mc-breadcrumbs-count="3" data-mc-toc="True"><span class="MCBreadcrumbsPrefix"> </span>
+                                        </div>
+                                    </div>
+                                    <div class="buttons popup-container clearfix topicToolbarProxy mc-component nocontent" style="mc-topic-toolbar-items: Home PreviousTopic NextTopic Back Forward Separator Print;">
+                                        <div class="button-group-container-left">
+                                            <button class="button needs-pie previous-topic-button" title="Navigate previous" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate previous">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <button class="button needs-pie next-topic-button" title="Navigate next" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate next">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <div class="button-separator">
+                                            </div>
+                                            <button class="button needs-pie print-button" title="Print">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Print">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div role="main" id="mc-main-content">
+                                        <div class="wrapper">
+                                            <div class="leftCol">
+                                                <h1>
+                                                    <img src="images/quicktour.png" alt="" style="border: none;" align="left" border="0" data-mc-conditions="Primary.Exclude_fr_standalone_tour,Primary.online_only" /><span class="mc-variable System.Title variable">Using FMEAs</span>
+                                                </h1>
+                                                <p><i style="font-style: normal;">Failure Modes and Effects Analysis</i> 
+		 (FMEA) and <i style="font-style: normal;">Failure Modes, Effects 
+		 and Criticality Analysis</i> (FMECA) are methodologies designed 
+		 to identify potential failure modes for a product or process, 
+		 to assess the risk associated with those failure modes, to rank 
+		 the issues in terms of importance and to identify and carry out 
+		 corrective actions to address the most serious concerns.</p>
+                                                <p>The basic steps for using an FMEA are:</p>
+                                                <ol style="list-style: decimal;">
+                                                    <li value="1"><a targets="t1" href="#" class="MCToggler MCTogglerHead MCTogglerHotSpot MCToggler_Open toggler MCTogglerHotSpot_ MCHotSpotImage" data-mc-targets="t1"><img class="MCToggler_Image_Icon" src="../Skins/Default/Stylesheets/Images/transparent.gif" height="13" width="16" alt="Closed" data-mc-alt2="Open" />Create 
+			 the project and set project properties</a>
+                                                    </li>
+                                                    <div style="display: none;" data-mc-target-name="t1">
+                                                        <p>Choose <span style="font-weight: bold;">Project &gt; 
+				 Management &gt; Create Project</span>.</p>
+                                                        <p style="text-align: center;">
+                                                            <img src="images/icon_create_project.png" alt="" style="border: none;" border="0" />
+                                                        </p>
+                                                        <p>In the Project Properties window, specify the <span style="font-weight: bold;">FMEA Structure</span> and the 
+				 <span style="font-weight: bold;">Profile</span> that will 
+				 be used to set the configurable settings.<MadCap:conditionalText data-mc-conditions="Primary.Exclude_fr_standalone_tour"> 
+				 (See <a href="choosing_the_right_fmea_structural_view_type_for_your_analysis.htm">Choosing 
+				 the FMEA Structure</a>
+				 and <a href="edit_profile_window.htm">Profiles</a>.)</MadCap:conditionalText></p>
+                                                        <p style="text-align: center;">
+                                                            <img src="images/qt_fmea_project_properties.png" alt="" style="border: none;" border="0" />
+                                                        </p>
+                                                    </div>
+                                                    <li value="2"><a targets="t2" href="#" class="MCToggler MCTogglerHead MCTogglerHotSpot MCToggler_Open toggler MCTogglerHotSpot_ MCHotSpotImage" data-mc-targets="t2"><img class="MCToggler_Image_Icon" src="../Skins/Default/Stylesheets/Images/transparent.gif" height="13" width="16" alt="Closed" data-mc-alt2="Open" />Add 
+			 items in the system hierarchy</a>
+                                                    </li>
+                                                    <div style="display: none;" data-mc-target-name="t2">
+                                                        <p>The first item is added to the system hierarchy when 
+				 you create the project. Use the Properties tab in the 
+				 Analysis panel to rename it and set other properties.</p>
+                                                        <p style="text-align: center;"><a class="MCPopupThumbnailLink MCPopupThumbnailHover" href="images/qt_fmea_rename_item.png" data-mc-popup-alt=""><img class="MCPopupThumbnail img" data-mc-width="760" data-mc-height="291" src="images/qt_fmea_rename_item_thumb_900_0.png" style="border: none;mc-thumbnail: hover;mc-thumbnail-max-width: 900px;mc-thumbnail-max-height: auto;" alt="" tabindex="" /></a>
+                                                        </p>
+                                                        <p>To add items, right-click inside the system hierarchy 
+				 and choose <span style="font-weight: bold;">Add System</span>, 
+				 <span style="font-weight: bold;">Add Next Level Item</span>, 
+				 etc.&#160;<MadCap:conditionalText data-mc-conditions="Primary.Exclude_fr_standalone_tour">(See 
+				 <a href="building_the_system_hierarchy.htm">Building the System 
+				 Hierarchy</a>.)</MadCap:conditionalText></p>
+                                                        <p style="text-align: center;">
+                                                            <img src="images/qt_fmea_add_next_level.png" alt="" style="border: none;" border="0" />
+                                                        </p>
+                                                    </div>
+                                                    <li value="3"><a targets="t3" href="#" class="MCToggler MCTogglerHead MCTogglerHotSpot MCToggler_Open toggler MCTogglerHotSpot_ MCHotSpotImage" data-mc-targets="t3"><img class="MCToggler_Image_Icon" src="../Skins/Default/Stylesheets/Images/transparent.gif" height="13" width="16" alt="Closed" data-mc-alt2="Open" />Add 
+			 a new FMEA</a>
+                                                    </li>
+                                                    <div style="display: none;" data-mc-target-name="t3">
+                                                        <p>To add an FMEA for an item, right-click the item in 
+				 the system hierarchy and choose <span style="font-weight: bold;">Analyses 
+				 &gt; Add FMEA</span>.</p>
+                                                        <p style="text-align: center;">
+                                                            <img src="images/qt_fmea_add_fmea.png" alt="" style="border: none;" border="0" />
+                                                        </p>
+                                                    </div>
+                                                    <li value="4"><a targets="t4" href="#" class="MCToggler MCTogglerHead MCTogglerHotSpot MCToggler_Open toggler MCTogglerHotSpot_ MCHotSpotImage" data-mc-targets="t4"><img class="MCToggler_Image_Icon" src="../Skins/Default/Stylesheets/Images/transparent.gif" height="13" width="16" alt="Closed" data-mc-alt2="Open" />Add 
+			 records in the FMEA hierarchy</a>
+                                                    </li>
+                                                    <div style="display: none;" data-mc-target-name="t4">
+                                                        <p>The <a href="fmea_hierarchy_view.htm" data-mc-exclude-action="unbind" data-mc-conditions="Primary.Exclude_fr_standalone_tour">Hierarchy 
+				 tab</a> for an FMEA displays the analysis records in a 
+				 hierarchical tree, which tends to be good for viewing 
+				 a lot of information in a small amount of space. In this 
+				 view, you will use properties windows to add or edit FMEA 
+				 records.When you add a new FMEA, the Function window will automatically 
+				 open. Enter the details and click either <span style="font-weight: bold;">Add 
+				 Function</span> (to add the next function description), 
+				 <span style="font-weight: bold;">Add Failure</span> (to 
+				 add the first failure mode for this function) or <span style="font-weight: bold;">OK</span> (to close the window).</p>
+                                                        <p style="text-align: center;">
+                                                            <img src="images/qt_fmea_add_function.png" alt="" style="border: none;" border="0" />
+                                                        </p>
+                                                    </div>
+                                                    <li value="5"><a targets="t5" href="#" class="MCToggler MCTogglerHead MCTogglerHotSpot MCToggler_Open toggler MCTogglerHotSpot_ MCHotSpotImage" data-mc-targets="t5"><img class="MCToggler_Image_Icon" src="../Skins/Default/Stylesheets/Images/transparent.gif" height="13" width="16" alt="Closed" data-mc-alt2="Open" />Use 
+			 Select Existing Text utilities</a>
+                                                    </li>
+                                                    <div style="display: none;" data-mc-target-name="t5">
+                                                        <p>The Select Existing Text window 
+				 provides a list of existing descriptions that might apply 
+				 to the current text field or analysis.&#160;<MadCap:conditionalText data-mc-conditions="Primary.Exclude_fr_standalone_tour">(See 
+				 <a href="select_existing_window.htm">Select Existing Text 
+				 Window</a>.) </MadCap:conditionalText>If you want to use this utility to replace or append 
+				 text in an input field, click the icon next to the field.</p>
+                                                        <p style="text-align: center;">
+                                                            <img src="images/icon_select_existing.png" alt="" style="border: none;" border="0" />
+                                                        </p>
+                                                        <p style="text-align: center;"> <img src="images/qt_fmea_select_existing_text.png" alt="" style="border: none;" border="0" /></p>
+                                                        <p>The Select Existing Text window 
+				 can also be used to add multiple records at once. For 
+				 example, right-click a function record and choose <span style="font-weight: bold;">Add Multiple Failures &gt; 
+				 Select Existing Text</span>.</p>
+                                                    </div>
+                                                    <li value="6"><a targets="t6" href="#" class="MCToggler MCTogglerHead MCTogglerHotSpot MCToggler_Open toggler MCTogglerHotSpot_ MCHotSpotImage" data-mc-targets="t6"><img class="MCToggler_Image_Icon" src="../Skins/Default/Stylesheets/Images/transparent.gif" height="13" width="16" alt="Closed" data-mc-alt2="Open" />View 
+			 RPNs and related metrics</a>
+                                                    </li>
+                                                    <div style="display: none;" data-mc-target-name="t6">
+                                                        <p>You can choose to calculate and display a variety of 
+				 metrics based on the Severity, Occurrence and Detection 
+				 ratings that have been assigned for effects and causes 
+				 in the FMEA: RPN, SxO, SOD, SD or QCPN.<MadCap:conditionalText data-mc-conditions="Primary.Exclude_fr_standalone_tour"> 
+				 (See <a href="risk_priority_numbers_rpns.htm">RPNs and Related 
+				 Metrics</a>.)</MadCap:conditionalText> To configure the metrics that are enabled for the current 
+				 project, choose <span style="font-weight: bold;">FMEA 
+				 &gt; Tools &gt; Configurable Settings</span>.</p>
+                                                        <p style="text-align: center;">
+                                                            <img src="images/icon_configurable_settings.png" alt="" style="border: none;" border="0" />
+                                                        </p>
+                                                        <p>On the RPNs page, use the Enabled column to specify 
+				 which metrics will be available in the current project. Use the <span style="font-weight: bold;">Highlight Priority 
+				 Based On</span> area to configure the logic that will 
+				 be employed when a user turns on the priority highlights 
+				 feature.<MadCap:conditionalText data-mc-conditions="Primary.Exclude_fr_standalone_tour"> 
+				 (See <a href="fmea__rpns.htm">FMEA &gt; RPNs</a>.)</MadCap:conditionalText></p>
+                                                        <p style="text-align: center;"><a class="MCPopupThumbnailLink MCPopupThumbnailHover" href="images/qt_fmea_enable_ratings.png" data-mc-popup-alt=""><img class="MCPopupThumbnail img" data-mc-width="802" data-mc-height="577" src="images/qt_fmea_enable_ratings_thumb_900_0.png" style="border: none;mc-thumbnail: hover;mc-thumbnail-max-width: 900px;mc-thumbnail-max-height: auto;" alt="" tabindex="" /></a>
+                                                        </p>
+                                                        <p>To choose which metrics will be displayed in the FMEA 
+				 hierarchy for your computer, right-click a column heading 
+				 in the FMEA and choose <span style="font-weight: bold;">Customize 
+				 Columns</span>.</p>
+                                                        <p style="text-align: center;">
+                                                            <img src="images/qt_fmea_customize_columns_1.png" alt="" style="border: none;" border="0" />
+                                                        </p>
+                                                        <p>To turn on priority highlighting, choose <span style="font-weight: bold;">FMEA 
+				 &gt; Tools &gt; Highlight Priority</span>.</p>
+                                                        <p style="text-align: center;">
+                                                            <img src="images/icon_highlight.png" alt="" style="border: none;" border="0" />
+                                                        </p>
+                                                    </div>
+                                                    <li value="7">Use the filtered and worksheet views<ol start="1" style="list-style: lower-alpha;"><li value="1"><a targets="t7" href="#" class="MCToggler MCTogglerHead MCTogglerHotSpot MCToggler_Open toggler MCTogglerHotSpot_ MCHotSpotImage" data-mc-targets="t7"><img class="MCToggler_Image_Icon" src="../Skins/Default/Stylesheets/Images/transparent.gif" height="13" width="16" alt="Closed" data-mc-alt2="Open" />Filtered 
+				 view</a></li><div style="display: none;" data-mc-target-name="t7"><p>Click the Filtered tab at the bottom of the FMEA 
+					 to open the filtered view. This view presents a sortable 
+					 list of all records of a particular type, such as 
+					 causes sorted by RPN or actions sorted by due date.<MadCap:conditionalText data-mc-conditions="Primary.Exclude_fr_standalone_tour"> 
+					 (See <a href="fmea_filtered_view.htm">FMEA Filtered View</a>.) </MadCap:conditionalText>Use the <span style="font-weight: bold;">Filter 
+					 By</span> drop-down list to select which records are 
+					 displayed. Then click inside the column heading you 
+					 wish to sort by.</p><p style="text-align: center;"><img src="images/qt_fmea_filter_actions.png" alt="" style="border: none;" border="0" /></p></div><li value="2"><a targets="t8" href="#" class="MCToggler MCTogglerHead MCTogglerHotSpot MCToggler_Open toggler MCTogglerHotSpot_ MCHotSpotImage" data-mc-targets="t8"><img class="MCToggler_Image_Icon" src="../Skins/Default/Stylesheets/Images/transparent.gif" height="13" width="16" alt="Closed" data-mc-alt2="Open" />FMEA 
+				 worksheet</a></li><div style="display: none;" data-mc-target-name="t8"><p>Click the Worksheet tab at the bottom of the FMEA 
+					 to open the worksheet view. This view allows you to 
+					 type directly into the worksheet cells and tab through 
+					 the analysis as you would in a spreadsheet application.<MadCap:conditionalText data-mc-conditions="Primary.Exclude_fr_standalone_tour"> 
+					 (See <a href="fmea_worksheet_view.htm">FMEA Worksheet</a>.)</MadCap:conditionalText></p><p style="text-align: center;"><img src="images/qt_fmea_worksheet_view.png" alt="" style="border: none;" border="0" /></p><p>To use the entire workspace for the worksheet view, 
+					 choose <span style="font-weight: bold;">View &gt; 
+					 Workspace Layout &gt; Hide System Panel</span>.</p><p style="text-align: center;"><img src="images/icon_hide_system_panel.png" alt="" style="border: none;" border="0" /></p><p>To return to a split workspace, choose <span style="font-weight: bold;">View 
+					 &gt; Workspace Layout &gt; Split Panels</span>.</p><p style="text-align: center;"><img src="images/icon_split_vertical.png" alt="" style="border: none;" border="0" /></p></div></ol></li>
+                                                    <li value="8"><a targets="t9" href="#" class="MCToggler MCTogglerHead MCTogglerHotSpot MCToggler_Open toggler MCTogglerHotSpot_ MCHotSpotImage" data-mc-targets="t9"><img class="MCToggler_Image_Icon" src="../Skins/Default/Stylesheets/Images/transparent.gif" height="13" width="16" alt="Closed" data-mc-alt2="Open" />Create 
+			 plots</a>
+                                                    </li>
+                                                    <div style="display: none;" data-mc-target-name="t9">
+                                                        <p>Choose <span style="font-weight: bold;">Home &gt; Reporting 
+				 &gt; Plots</span>.<MadCap:conditionalText data-mc-conditions="Primary.Exclude_fr_standalone_tour"> 
+				 (See <a href="fmea_plots.htm">FMEA Plots</a>.)</MadCap:conditionalText></p>
+                                                        <p style="text-align: center;">
+                                                            <img src="images/icon_plot.png" alt="" style="border: none;" border="0" />
+                                                        </p>
+                                                        <p>Select the item(s) that you want to include in the plot. 
+				 Then use the control panel to select the plot type and 
+				 other settings.</p>
+                                                        <p style="text-align: center;"><a class="MCPopupThumbnailLink MCPopupThumbnailHover" href="images/qt_fmea_rpn_pareto.png" data-mc-popup-alt=""><img class="MCPopupThumbnail img" data-mc-width="748" data-mc-height="546" src="images/qt_fmea_rpn_pareto_thumb_900_0.png" style="border: none;mc-thumbnail: hover;mc-thumbnail-max-width: 900px;mc-thumbnail-max-height: auto;" alt="" tabindex="" /></a>
+                                                        </p>
+                                                    </div>
+                                                    <li value="9"><a targets="t10" href="#" class="MCToggler MCTogglerHead MCTogglerHotSpot MCToggler_Open toggler MCTogglerHotSpot_ MCHotSpotImage" data-mc-targets="t10"><img class="MCToggler_Image_Icon" src="../Skins/Default/Stylesheets/Images/transparent.gif" height="13" width="16" alt="Closed" data-mc-alt2="Open" />Run 
+			 a query</a>
+                                                    </li>
+                                                    <div style="display: none;" data-mc-target-name="t10">
+                                                        <p>Choose <span style="font-weight: bold;">Home &gt; Reporting 
+				 &gt; Queries</span>.<MadCap:conditionalText data-mc-conditions="Primary.Exclude_fr_standalone_tour"> 
+				 (See <a href="query_utility.htm">Query Utility</a>.)</MadCap:conditionalText></p>
+                                                        <p style="text-align: center;">
+                                                            <img src="images/icon_query.png" alt="" style="border: none;" border="0" />
+                                                        </p>
+                                                        <p>First use the left panel to specify the data source 
+				 (selected projects throughout the database or selected 
+				 items within the current project). Then use the right 
+				 panel to specify the query criteria and output preferences.</p>
+                                                        <p style="text-align: center;"><a class="MCPopupThumbnailLink MCPopupThumbnailHover" href="images/qt_fmea_query_criteria.png" data-mc-popup-alt=""><img class="MCPopupThumbnail img" data-mc-width="863" data-mc-height="608" src="images/qt_fmea_query_criteria_thumb_900_0.png" style="border: none;mc-thumbnail: hover;mc-thumbnail-max-width: 900px;mc-thumbnail-max-height: auto;" alt="" tabindex="" /></a>
+                                                        </p>
+                                                        <p>Click <span style="font-weight: bold;">Run Query</span> 
+				 to view the records that match the criteria.</p>
+                                                    </div>
+                                                    <li value="10"><a targets="t11" href="#" class="MCToggler MCTogglerHead MCTogglerHotSpot MCToggler_Open toggler MCTogglerHotSpot_ MCHotSpotImage" data-mc-targets="t11"><img class="MCToggler_Image_Icon" src="../Skins/Default/Stylesheets/Images/transparent.gif" height="13" width="16" alt="Closed" data-mc-alt2="Open" />View 
+			 a dashboard</a>
+                                                    </li>
+                                                    <div style="display: none;" data-mc-target-name="t11">
+                                                        <p>Choose <span style="font-weight: bold;">Home &gt; Reporting 
+				 &gt; Dashboard &gt; Dashboard Viewer</span>.<MadCap:conditionalText data-mc-conditions="Primary.Exclude_fr_standalone_tour"> 
+				 (See <a href="fmea_dashboards.htm">FMEA Dashboards</a>.)</MadCap:conditionalText></p>
+                                                        <p style="text-align: center;">
+                                                            <img src="images/icon_dashboard.png" alt="" style="border: none;" border="0" />
+                                                        </p>
+                                                        <p>In the <span style="font-weight: bold;">Layout</span> 
+				 drop-down list, select one of the layouts that have been 
+				 predefined for FMEA data and then use the dashboard to 
+				 view the desired information. For example, in the RPN 
+				 Dashboard you can click an item in the <span style="font-weight: bold;">Item 
+				 Drill Down</span> panel to select which item’s data will 
+				 be displayed in the other 2 panels.</p>
+                                                        <p><a class="MCPopupThumbnailLink MCPopupThumbnailHover" href="images/qt_fmea_dashboard.png" data-mc-popup-alt=""><img class="MCPopupThumbnail img" data-mc-width="1047" data-mc-height="681" src="images/qt_fmea_dashboard_thumb_900_0.png" style="border: none;mc-thumbnail: hover;mc-thumbnail-max-width: 900px;mc-thumbnail-max-height: auto;" alt="" tabindex="" /></a>
+                                                        </p>
+                                                    </div>
+                                                    <li value="11"><a targets="t12" href="#" class="MCToggler MCTogglerHead MCTogglerHotSpot MCToggler_Open toggler MCTogglerHotSpot_ MCHotSpotImage" data-mc-targets="t12"><img class="MCToggler_Image_Icon" src="../Skins/Default/Stylesheets/Images/transparent.gif" height="13" width="16" alt="Closed" data-mc-alt2="Open" />Generate 
+			 a report</a>
+                                                    </li>
+                                                    <div style="display: none;" data-mc-target-name="t12">
+                                                        <p>Choose <span style="font-weight: bold;">Home &gt; Reporting 
+				 &gt; Reports</span>.<MadCap:conditionalText data-mc-conditions="Primary.Exclude_fr_standalone_tour"> 
+				 (See <a href="reports_window.htm">Reports Window</a>)</MadCap:conditionalText></p>
+                                                        <p style="text-align: center;">
+                                                            <img src="images/icon_report.png" alt="" style="border: none;" border="0" />
+                                                        </p>
+                                                        <p>Select the items that you want to create a report for, 
+				 the report forms you want to include in the generated 
+				 report and the desired output type (Excel or Word).</p>
+                                                        <p style="text-align: center;"><a class="MCPopupThumbnailLink MCPopupThumbnailHover" href="images/qt_fmea_reports.png" data-mc-popup-alt=""><img class="MCPopupThumbnail img" data-mc-width="746" data-mc-height="605" src="images/qt_fmea_reports_thumb_900_0.png" style="border: none;mc-thumbnail: hover;mc-thumbnail-max-width: 900px;mc-thumbnail-max-height: auto;" alt="" tabindex="" /></a>
+                                                        </p>
+                                                        <p>Click <span style="font-weight: bold;">Generate Report</span> 
+				 to create the report.</p>
+                                                    </div>
+                                                </ol>
+                                                <MadCap:conditionalText data-mc-conditions="Primary.online_only">
+                                                    <div class="bottom-nav">
+                                                        <p class="bottom-nav-left"><a href="quick_tour_project_properties.htm">« 
+			 previous topic</a>
+                                                        </p>
+                                                        <p class="bottom-nav-right"><a href="using_rcms.htm">next topic 
+			 »</a>
+                                                        </p>
+                                                    </div>
+                                                </MadCap:conditionalText>
+                                                <!-- closing leftCol div -->
+                                            </div>
+                                            <div class="rightCol" data-mc-conditions="Primary.online_only">
+                                                <h4>Quick Tour</h4>
+                                                <ul class="quick-tour">
+                                                    <li data-mc-conditions="Primary.online_only"><a href="quick_tour_of_xfmea_and_rcm.htm">Tour Intro</a>
+                                                    </li>
+                                                    <li data-mc-conditions="Primary.online_only"><a href="current_application_using_databases_and_projects.htm">Databases 
+			 &amp; Projects</a>
+                                                    </li>
+                                                    <li data-mc-conditions="Primary.online_only"><a href="quick_tour_project_properties.htm">Project 
+			 Properties</a>
+                                                    </li>
+                                                    <li style="font-weight: bold;" data-mc-conditions="Primary.online_only">FMEAs</li>
+                                                    <li data-mc-conditions="Primary.online_only"><a href="using_rcms.htm">RCMs</a>
+                                                    </li>
+                                                    <li data-mc-conditions="Primary.online_only"><a href="more_analyses_and_tools.htm">More Analyses &amp; Tools</a>
+                                                    </li>
+                                                </ul>
+                                                <!-- closing rightCol div -->
+                                            </div>
+                                            <!-- closing wrapper div -->
+                                        </div>
+                                    </div>
+                                    <p class="footer-text"><a href="copyright.htm"><span style="text-decoration: none;">© </span><span class="mc-variable Primary.Year variable">2023</span><span style="text-decoration: none;"> </span><span class="mc-variable Primary.Company variable">Hottinger Bruel &amp; Kjaer Inc.</span><span style="text-decoration: none;"> All rights reserved.</span></a>
+                                    </p>
+                                    <script type="text/javascript">/*<![CDATA[*/$('a[target="_blank"]').attr("rel", "noopener");/*]]>*/</script>
+                                </div>
+                            </div>
+                        </div>
+                    </div><a data-close="true"></a>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>

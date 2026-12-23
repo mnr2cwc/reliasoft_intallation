@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" class="_Skins_HTML5___Side_Navigation" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../" data-mc-has-content-body="True" data-mc-toc-path="System Hierarchy|Importing Analysis Data" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic;Default" data-mc-preload-images="false" data-mc-in-preview-mode="false">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><title>Import or Sync from XFRACAS</title>
+        <script type="text/javascript" async="async" src="" data-consent-src="https://www.googletagmanager.com/gtag/js?id=UA-73405023-4" data-category-consent="cookie_cat_statistic">
+        </script>
+        <link href="../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/foundation.6.2.3.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <style>/*&lt;meta /&gt;*/
+
+.button.previous-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.next-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.separator-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.print-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.needs-pie
+{
+	behavior: url('../Resources/Scripts/PIE-no-motw.htc');
+}
+
+</style>
+        <link href="resources/stylesheets/styles.css" rel="stylesheet" type="text/css" />
+        <script src="../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../Resources/Scripts/purify.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.config.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/foundation.6.2.3_custom.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/plugins.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/MadCapAll.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="https://code.jquery.com/jquery-2.2.4.min.js">
+        </script>
+        <script>/*<![CDATA[*/
+			if (window.location.hostname == 'help.reliasoft.com') {
+			const head = document.getElementsByTagName('head')[0];
+			const script = document.createElement('script');
+			script.type = 'text/javascript';
+			script.src = 'https://policy.app.cookieinformation.com/uc.js';
+			head.appendChild(script);
+			}/*]]>*/
+		</script>
+        <script type="text/javascript">/* <![CDATA[ */
+			window.dataLayer = window.dataLayer || [];
+			function gtag(){dataLayer.push(arguments);}
+			gtag('js', new Date());
+
+			gtag('config', 'UA-73405023-4');
+		/* ]]> */</script>
+        <script type="text/javascript" data-category-consent="cookie_cat_statistic">/* <![CDATA[ */	
+			$(document).ready(function(){
+			/* ----- record search terms with no results ------ */      
+			if($(".total-results").length == 0) {
+			/* not search results page */
+			} else {
+			/* check for any DOM changes in results number */
+			$(".total-results").on('DOMSubtreeModified', function () {
+			var totalResults = $(this).text();
+			/* strip quotes from term string */
+			var searchTerm = $(".query").text().replace(/\"/g, "");
+			/* if results number equals zero, send analytics event */
+			if (totalResults == "0") {
+			gtag('event', 'No results', {
+			'event_category': 'search',
+			'event_label': searchTerm,
+			});
+			}
+			});
+			}
+			});
+		/* ]]> */</script>
+    </head>
+    <body>
+        <div class="foundation-wrap off-canvas-wrapper">
+            <div class="off-canvas-wrapper-inner" data-off-canvas-wrapper="">
+                <aside class="off-canvas position-left" role="navigation" id="offCanvas" data-off-canvas="" data-position="left" data-mc-ignore="true">
+                    <ul class="off-canvas-accordion vertical menu off-canvas-list" data-accordion-menu="" data-mc-back-link="Back" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="True" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True">
+                    </ul>
+                </aside>
+                <div class="off-canvas-content inner-wrap" data-off-canvas-content="">
+                    <div data-sticky-container="" class="title-bar-container">
+                        <nav class="title-bar tab-bar sticky" role="banner" data-sticky="" data-options="marginTop:0" style="width:100%" data-sticky-on="only screen and (max-width: 1279px)" data-mc-ignore="true"><a class="skip-to-content fluid-skip showOnFocus" href="#">Skip To Main Content</a>
+                            <div class="middle title-bar-section outer-row clearfix">
+                                <div class="menu-icon-container relative clearfix">
+                                    <div class="central-account-wrapper">
+                                        <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                            <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                                <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <button class="menu-icon" aria-label="Show Navigation Panel" data-toggle="offCanvas"><span></span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="title-bar-layout outer-row">
+                                <div class="logo-wrapper"><a class="logo" href="current_application_intro.htm" alt="Logo"></a>
+                                </div>
+                                <div class="navigation-wrapper nocontent">
+                                    <ul class="navigation clearfix" role="navigation" data-mc-css-tree-node-has-children="has-children" data-mc-css-sub-menu="sub-menu" data-mc-expand-event="mouseenter" data-mc-top-nav-menu="True" data-mc-max-depth="3" data-mc-include-icon="False" data-mc-include-indicator="False" data-mc-include-children="True" data-mc-include-siblings="True" data-mc-include-parent="True" data-mc-toc="True">
+                                        <li class="placeholder" style="visibility:hidden"><a>placeholder</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="central-account-wrapper">
+                                    <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                        <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                            <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="nav-search-wrapper">
+                                    <div class="nav-search row">
+                                        <form class="search" action="#">
+                                            <div class="search-bar search-bar-container needs-pie">
+                                                <input class="search-field needs-pie" type="search" aria-label="Search Field" placeholder="Search" />
+                                                <div class="search-filter-wrapper"><span class="invisible-label" id="search-filters-label">Filter: </span>
+                                                    <div class="search-filter" aria-haspopup="true" aria-controls="sf-content" aria-expanded="false" aria-label="Search Filter" title="All Files" role="button" tabindex="0">
+                                                    </div>
+                                                    <div class="search-filter-content" id="sf-content">
+                                                        <ul>
+                                                            <li>
+                                                                <button class="mc-dropdown-item" aria-labelledby="search-filters-label filterSelectorLabel-00001"><span id="filterSelectorLabel-00001">All Files</span>
+                                                                </button>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                                <div class="search-submit-wrapper" dir="ltr">
+                                                    <div class="search-submit" title="Search" role="button" tabindex="0"><span class="invisible-label">Submit Search</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </nav>
+                    </div>
+                    <div class="main-section">
+                        <div class="row outer-row sidenav-layout">
+                            <nav class="sidenav-wrapper">
+                                <div class="sidenav-container">
+                                    <ul class="off-canvas-accordion vertical menu sidenav" data-accordion-menu="" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu accordion-menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="False" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True" data-mc-side-nav-menu="True">
+                                    </ul>
+                                </div>
+                            </nav>
+                            <div class="body-container">
+                                <div data-mc-content-body="True">
+                                    <p class="page-title"> <span class="mc-variable Primary.Product variable">XFMEA/RCM++</span> Version <span class="mc-variable Primary.Version4digit variable">2023</span> <span class="mc-variable Primary.Publication variable">Online Help</span></p>
+                                    <div class="nocontent">
+                                        <div class="MCBreadcrumbsBox_0 breadcrumbs" role="navigation" aria-label="Breadcrumbs" data-mc-breadcrumbs-divider=" / " data-mc-breadcrumbs-count="3" data-mc-toc="True"><span class="MCBreadcrumbsPrefix"> </span>
+                                        </div>
+                                    </div>
+                                    <div class="buttons popup-container clearfix topicToolbarProxy mc-component nocontent" style="mc-topic-toolbar-items: Home PreviousTopic NextTopic Back Forward Separator Print;">
+                                        <div class="button-group-container-left">
+                                            <button class="button needs-pie previous-topic-button" title="Navigate previous" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate previous">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <button class="button needs-pie next-topic-button" title="Navigate next" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate next">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <div class="button-separator">
+                                            </div>
+                                            <button class="button needs-pie print-button" title="Print">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Print">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div role="main" id="mc-main-content">
+                                        <div class="wrapper">
+                                            <div class="leftCol">
+                                                <h1><span class="mc-variable System.Title variable">Import or Sync from XFRACAS</span>
+                                                </h1>
+                                                <p>If your organization uses ReliaSoft’s <a href="http://xfracas.reliasoft.com" target="_blank">XFRACAS</a> for incident/failure reporting and team-based problem resolution, you can import or synchronize data with related analyses in <span class="mc-variable Primary.XFMEAProducts variable">XFMEA/RCM++</span>. The available options depend on the database you are working with.</p>
+                                                <p><span style="font-weight: bold;">Enterprise Databases</span> – In an enterprise database that has an XFRACAS website, the <img src="images/icon_xfracas16.png" alt="" style="border: none;" border="0" /> icon in the XFRACAS Associated Hierarchy Item column in the System Hierarchy (<a href="system_hierarchy.htm#Available_Columns">if displayed on your computer</a>) indicates that the desktop item is "associated" with a template part in XFRACAS.</p>
+                                                <p>When an association exists, you will be able to synchronize the following:</p>
+                                                <ul style="list-style: disc;">
+                                                    <li>
+Certain item properties:
+                   <ul style="list-style: disc;"><li>
+		Item name</li><li>
+		Part number&#160;(if enabled in the desktop project)</li><li>
+		Version (if enabled in the desktop project)</li><li>
+		Item category (if there is a corresponding detail field in XFRACAS)</li></ul></li>
+                                                    <li>
+Failure and cause descriptions (called "failure mode" and "root cause" in XFRACAS)</li>
+                                                </ul>
+                                                <p>You can also view the number of <a href="#Observed_Occurrences" style="font-weight: bold;">Observed Occurrences</a> reported in XFRACAS for a particular part and failure mode. &#160;</p>
+                                                <p>The following actions require the "Synthesis – Read Failure Mode Data" permission in XFRACAS:</p>
+                                                <ul style="list-style: disc;">
+                                                    <li><span style="font-weight: bold;"><a href="#Import_XFRACAS_Items">Import XFRACAS Items</a></span> adds new items in the desktop system hierarchy &#160;that are associated to the XFRACAS parts they were copied from.</li>
+                                                    <li><span style="font-weight: bold;"><a href="#Associate_Item">Associate Item</a></span> creates association(s) for a desktop item or branch that already exists.</li>
+                                                    <li><span style="font-weight: bold;"><a href="#Remove_Association">Remove Association</a></span> breaks the association(s) for an item or branch.</li>
+                                                    <li><span style="font-weight: bold;"><a href="#Synchronize_Item">Synchronize Item</a></span> updates part names, dependents and/or failures and causes in the desktop to reflect any changes to associated records in XFRACAS.</li>
+                                                    <li><span style="font-weight: bold;"><a href="#Import_Failures">Import Failures</a></span> adds or updates failures and causes in the FMEA based on failure modes defined for the XFRACAS template part. &#160;</li>
+                                                </ul>
+                                                <p class="Note"><span style="font-style: italic;font-weight: bold;">Tip:</span> For users with the required admin permission in XFRACAS, the Template page provides similar options to a) import desktop items, b) remove the association to a desktop item and/or c) update part names, dependents or failure modes to reflect any changes to associated desktop items. In other words, users in either application can choose to copy more recent data from the other. If you will be importing desktop items into XFRACAS and plan to be creating serialized incidents using those items, you must make sure that the Part Number field is enabled and populated for each item.</p>
+                                                <p><span style="font-weight: bold;">Standard Databases</span> – If the file is connected to an enterprise database that has XFRACAS data (see <a href="xfracas_connection.htm">XFRACAS Connection</a>), the <span style="font-weight: bold;">Import XFRACAS Items</span> or <span style="font-weight: bold;">Import Failures</span> commands will copy data from XFRACAS without creating an association.</p>
+                                                <h2><a name="Observed_Occurrences" id="Observed_Occurrences"></a>Observed Occurrences</h2>
+                                                <p>For desktop items that are associated with an XFRACAS template part, the Observed Occurrences column in the FMEA Hierarchy (<a href="system_hierarchy.htm#Available_Columns">if displayed on your computer</a>) shows the number of occurrences reported in XFRACAS for a particular part and failure mode.</p>
+                                                <p>Depending on your selection on the <a href="application_setup_system_hierarchy_page.htm">FMEA Hierarchy page</a> of the Application Setup, the quantity can be calculated based on one of the following XFRACAS record types:</p>
+                                                <ul style="list-style: disc;">
+                                                    <li><span style="font-weight: bold;">Incidents</span> – the quantity of XFRACAS incidents that match the "responsible part" and "failure mode."</li>
+                                                    <li><span style="font-weight: bold;">Problems</span> – the quantity of XFRACAS incidents that are assigned to an XFRACAS problem that matches the "part category" and "failure mode." This may be useful if the XFRACAS entity is configured to assign the failure mode at the problem level rather than for each individual incident. If a problem matches the part and failure mode but does not have any assigned incidents, it will not be counted.</li>
+                                                    <li><span style="font-weight: bold;">Failure Analyses</span> – the quantity of XFRACAS failure analysis reports that match the repaired/replaced part ("incoming part") and the "failure mode."</li>
+                                                </ul>
+                                                <p class="Note"><span style="font-style: italic;font-weight: bold;">Tip:</span> Although failure modes can be assigned in XFRACAS as a combination of failure mode and root cause, the quantity of observed occurrences is based only on the failure mode. For example, "Failure Mode1 &gt; Root Cause1" and "Failure Mode1 &gt; Root Cause2" will both be counted as occurrences of "Failure Mode1." If both of those root causes are assigned to the same incident or failure analysis report, it will be counted as 2 occurrences of the failure mode. If both root causes are assigned to a problem that has 5 incidents, it will be counted as 10 occurrences.</p>
+                                                <h2><a name="Import_XFRACAS_Items" id="Import_XFRACAS_Items"></a>Import XFRACAS Items</h2>
+                                                <p>Choose <span style="font-weight: bold;">System Hierarchy &gt; XFRACAS &gt; XFRACAS &gt; Import XFRACAS Items</span>.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/icon_import_xfracas_hierarchy_items.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <ul style="list-style: disc;">
+                                                    <li><span style="font-weight: bold;">Select Entity</span> – select from a list of entities that you have permission to import from in XFRACAS.</li>
+                                                    <li><span style="font-weight: bold;">Select Parts</span> – select from a list of template parts in the entity you selected.</li>
+                                                    <li>
+An <img src="images/icon_fmea16.png" alt="" style="border: none;" border="0" /> icon indicates that failure modes have been defined for the part in XFRACAS. Select the <span style="font-weight: bold;">Import associated failures and causes</span> check box if you want to import these "failure modes" and "root causes" to start new FMEA(s) for the new item(s).</li>
+                                                </ul>
+                                                <p>In an enterprise database, the new desktop items will be associated with the XFRACAS template parts they were copied from. &#160;In a standard database, the data will be copied without creating an association.</p>
+                                                <h2><a name="Associate_Item" id="Associate_Item"></a>Associate Item</h2>
+                                                <p>Select an item in the desktop system hierarchy that a) <span style="text-decoration: underline;">is not</span> associated with an XFRACAS part and b) <span style="text-decoration: underline;">is not</span> the dependent of an item that is associated. Then choose <span style="font-weight: bold;">System Hierarchy &gt; XFRACAS &gt; Associate Item</span>. &#160;</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/icon_link_xfracas_lg.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <p>You may be prompted to select an XFRACAS entity and template part. If you also want to copy any failure modes that don’t already exist in the FMEA, select the <span style="font-weight: bold;">Import associated failures and causes</span> check box. Note that:</p>
+                                                <ul style="list-style: disc;">
+                                                    <li>
+If the XFRACAS part has different item properties (i.e., name, part number, version and item category), this will update the properties of the desktop item.</li>
+                                                    <li>
+If the XFRACAS part has dependents, this will also create associations for any desktop item dependents that have the same names. If the names of the dependents do not match, this will create new desktop items that are associated to the XFRACAS parts they were copied from.</li>
+                                                </ul>
+                                                <h2><a name="Remove_Association" id="Remove_Association"></a>Remove Association</h2>
+                                                <p>Select an item in the desktop system hierarchy that a) <span style="text-decoration: underline;">is</span> associated with an XFRACAS part and b) <span style="text-decoration: underline;">is not</span> the dependent of an item that is associated. &#160;Then choose <span style="font-weight: bold;">System Hierarchy &gt; XFRACAS &gt; XFRACAS &gt; Remove Association</span>.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/icon_remove_xfracas_association.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <p>If the item has dependents that are also associated, you will be prompted to select:</p>
+                                                <ul style="list-style: disc;">
+                                                    <li style="font-weight: bold;">
+Remove association from current item only</li>
+                                                    <li style="font-weight: bold;">
+Remove association from current item and its dependents</li>
+                                                </ul>
+                                                <h2><a name="Synchronize_Item" id="Synchronize_Item"></a>Synchronize Item</h2>
+                                                <p>Select an item in the desktop hierarchy that is associated with an XFRACAS part and choose <span style="font-weight: bold;">System Hierarchy &gt; XFRACAS &gt; XFRACAS &gt; Synchronize Item</span>.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/icon_synch_xfracas_with_fmea.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <p>You can choose which updates will be performed if applicable for the current data.</p>
+                                                <ul style="list-style: disc;">
+                                                    <li><span style="font-weight: bold;">Current item</span> changes the item properties (i.e., name, part number, version and item category) of the desktop item to match the current properties of the associated XFRACAS part.</li>
+                                                    <li><span style="font-weight: bold;">Current item's failures and causes</span> changes the descriptions for any failures and causes in the current item's FMEA that were previously synchronized with XFRACAS failure modes. This option will not be available if the FMEA has an active change log with no open revision.</li>
+                                                    <li><span style="font-weight: bold;">Sub-items</span> changes the properties of the desktop item’s dependents to match the current properties of the associated XFRACAS parts. If there are any unassociated dependents of the desktop item that have the same names as dependents of the XFRACAS part, this will create the associations.</li>
+                                                    <li><span style="font-weight: bold;">Sub-items' failures and causes</span> changes the descriptions for any failures and causes in the dependents' FMEAs that were previously synchronized with XFRACAS failure modes. &#160;This option will not be available if any dependent's FMEA has an active change log with no open revision.</li>
+                                                </ul>
+                                                <p>You can choose to update only records that are already associated (<span style="font-weight: bold;">Only update existing</span>), or to also add and associate new records (<span style="font-weight: bold;">Update existing and add new</span>).</p>
+                                                <h2><a name="Import_Failures" id="Import_Failures"></a>Import Failures</h2>
+                                                <p>Select an item and choose <span style="font-weight: bold;">System Hierarchy &gt; XFRACAS &gt; XFRACAS &gt; Import Failures</span>.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/icon_import_xfracas_failures.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <p>In the first window, select an entity and a part that has failure modes defined in XFRACAS (indicated with an <img src="images/icon_fmea16.png" alt="" style="border: none;" border="0" /> icon) and click <span style="font-weight: bold;">OK</span>.</p>
+                                                <p>In the second window, you can compare the failure modes already defined in the existing FMEA (on the left) to the failure modes that have been defined for the part in XFRACAS (on the right), and select which records you want to import or update.</p>
+                                                <ul style="list-style: disc;">
+                                                    <li><span style="font-weight: bold;">Pink</span> indicates that the failure/cause does not exist in the FMEA; select the check box if you want to import it.</li>
+                                                    <li><span style="font-weight: bold;">Yellow</span> indicates that the failure/cause has been previously imported but the description has changed in XFRACAS; select the check box if you want to update the desktop description.</li>
+                                                    <li><span style="font-weight: bold;">Green</span> indicates that the failure/cause already exists; the check box is disabled.</li>
+                                                </ul>
+                                                <p>For failure modes that have not been previously imported, you can use the Associated Function column to either create a new function or select an existing function. When applicable, effects will be created with a default description ("&lt;Undefined&gt;") that you can modify after the import.</p>
+                                                <!-- closing leftCol div -->
+                                            </div>
+                                            <div class="rightCol" data-mc-conditions="Primary.online_only">
+                                                <h4>Related Topics and Links</h4>
+                                                <ul>
+                                                    <li style="text-align: left;"><a href="xfracas_connection.htm">XFRACAS Connection</a>
+                                                    </li>
+                                                </ul>
+                                                <!-- closing rightCol div -->
+                                            </div>
+                                            <!-- closing wrapper div -->
+                                        </div>
+                                    </div>
+                                    <p class="footer-text"><a href="copyright.htm"><span style="text-decoration: none;">© </span><span class="mc-variable Primary.Year variable">2023</span><span style="text-decoration: none;"> </span><span class="mc-variable Primary.Company variable">Hottinger Bruel &amp; Kjaer Inc.</span><span style="text-decoration: none;"> All rights reserved.</span></a>
+                                    </p>
+                                    <script type="text/javascript">/*<![CDATA[*/$('a[target="_blank"]').attr("rel", "noopener");/*]]>*/</script>
+                                </div>
+                            </div>
+                        </div>
+                    </div><a data-close="true"></a>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>
