@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" class="_Skins_HTML5___Side_Navigation" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../" data-mc-has-content-body="True" data-mc-toc-path="Dashboards|Dashboard Layout Designer" data-mc-conditions="Primary.rs_common" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic;Default" data-mc-preload-images="false" data-mc-in-preview-mode="false">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><title>Configuring a Dashboard Item</title>
+        <script type="text/javascript" async="async" src="" data-consent-src="https://www.googletagmanager.com/gtag/js?id=UA-73405023-4" data-category-consent="cookie_cat_statistic">
+        </script>
+        <link href="../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/foundation.6.2.3.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <style>/*&lt;meta /&gt;*/
+
+.button.previous-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.next-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.separator-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.print-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.needs-pie
+{
+	behavior: url('../Resources/Scripts/PIE-no-motw.htc');
+}
+
+</style>
+        <link href="resources/stylesheets/styles.css" rel="stylesheet" type="text/css" />
+        <script src="../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../Resources/Scripts/purify.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.config.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/foundation.6.2.3_custom.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/plugins.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/MadCapAll.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="https://code.jquery.com/jquery-2.2.4.min.js">
+        </script>
+        <script>/*<![CDATA[*/
+			if (window.location.hostname == 'help.reliasoft.com') {
+			const head = document.getElementsByTagName('head')[0];
+			const script = document.createElement('script');
+			script.type = 'text/javascript';
+			script.src = 'https://policy.app.cookieinformation.com/uc.js';
+			head.appendChild(script);
+			}/*]]>*/
+		</script>
+        <script type="text/javascript">/* <![CDATA[ */
+			window.dataLayer = window.dataLayer || [];
+			function gtag(){dataLayer.push(arguments);}
+			gtag('js', new Date());
+
+			gtag('config', 'UA-73405023-4');
+		/* ]]> */</script>
+        <script type="text/javascript" data-category-consent="cookie_cat_statistic">/* <![CDATA[ */	
+			$(document).ready(function(){
+			/* ----- record search terms with no results ------ */      
+			if($(".total-results").length == 0) {
+			/* not search results page */
+			} else {
+			/* check for any DOM changes in results number */
+			$(".total-results").on('DOMSubtreeModified', function () {
+			var totalResults = $(this).text();
+			/* strip quotes from term string */
+			var searchTerm = $(".query").text().replace(/\"/g, "");
+			/* if results number equals zero, send analytics event */
+			if (totalResults == "0") {
+			gtag('event', 'No results', {
+			'event_category': 'search',
+			'event_label': searchTerm,
+			});
+			}
+			});
+			}
+			});
+		/* ]]> */</script>
+    </head>
+    <body>
+        <div class="foundation-wrap off-canvas-wrapper">
+            <div class="off-canvas-wrapper-inner" data-off-canvas-wrapper="">
+                <aside class="off-canvas position-left" role="navigation" id="offCanvas" data-off-canvas="" data-position="left" data-mc-ignore="true">
+                    <ul class="off-canvas-accordion vertical menu off-canvas-list" data-accordion-menu="" data-mc-back-link="Back" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="True" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True">
+                    </ul>
+                </aside>
+                <div class="off-canvas-content inner-wrap" data-off-canvas-content="">
+                    <div data-sticky-container="" class="title-bar-container">
+                        <nav class="title-bar tab-bar sticky" role="banner" data-sticky="" data-options="marginTop:0" style="width:100%" data-sticky-on="only screen and (max-width: 1279px)" data-mc-ignore="true"><a class="skip-to-content fluid-skip showOnFocus" href="#">Skip To Main Content</a>
+                            <div class="middle title-bar-section outer-row clearfix">
+                                <div class="menu-icon-container relative clearfix">
+                                    <div class="central-account-wrapper">
+                                        <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                            <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                                <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <button class="menu-icon" aria-label="Show Navigation Panel" data-toggle="offCanvas"><span></span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="title-bar-layout outer-row">
+                                <div class="logo-wrapper"><a class="logo" href="current_application_intro.htm" alt="Logo"></a>
+                                </div>
+                                <div class="navigation-wrapper nocontent">
+                                    <ul class="navigation clearfix" role="navigation" data-mc-css-tree-node-has-children="has-children" data-mc-css-sub-menu="sub-menu" data-mc-expand-event="mouseenter" data-mc-top-nav-menu="True" data-mc-max-depth="3" data-mc-include-icon="False" data-mc-include-indicator="False" data-mc-include-children="True" data-mc-include-siblings="True" data-mc-include-parent="True" data-mc-toc="True">
+                                        <li class="placeholder" style="visibility:hidden"><a>placeholder</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="central-account-wrapper">
+                                    <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                        <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                            <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="nav-search-wrapper">
+                                    <div class="nav-search row">
+                                        <form class="search" action="#">
+                                            <div class="search-bar search-bar-container needs-pie">
+                                                <input class="search-field needs-pie" type="search" aria-label="Search Field" placeholder="Search" />
+                                                <div class="search-filter-wrapper"><span class="invisible-label" id="search-filters-label">Filter: </span>
+                                                    <div class="search-filter" aria-haspopup="true" aria-controls="sf-content" aria-expanded="false" aria-label="Search Filter" title="All Files" role="button" tabindex="0">
+                                                    </div>
+                                                    <div class="search-filter-content" id="sf-content">
+                                                        <ul>
+                                                            <li>
+                                                                <button class="mc-dropdown-item" aria-labelledby="search-filters-label filterSelectorLabel-00001"><span id="filterSelectorLabel-00001">All Files</span>
+                                                                </button>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                                <div class="search-submit-wrapper" dir="ltr">
+                                                    <div class="search-submit" title="Search" role="button" tabindex="0"><span class="invisible-label">Submit Search</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </nav>
+                    </div>
+                    <div class="main-section">
+                        <div class="row outer-row sidenav-layout">
+                            <nav class="sidenav-wrapper">
+                                <div class="sidenav-container">
+                                    <ul class="off-canvas-accordion vertical menu sidenav" data-accordion-menu="" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu accordion-menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="False" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True" data-mc-side-nav-menu="True">
+                                    </ul>
+                                </div>
+                            </nav>
+                            <div class="body-container">
+                                <div data-mc-content-body="True">
+                                    <p class="page-title"> <span class="mc-variable Primary.Product variable">BlockSim</span> Version <span class="mc-variable Primary.Version4digit variable">2023</span> <span class="mc-variable Primary.Publication variable">Online Help</span></p>
+                                    <div class="nocontent">
+                                        <div class="MCBreadcrumbsBox_0 breadcrumbs" role="navigation" aria-label="Breadcrumbs" data-mc-breadcrumbs-divider=" / " data-mc-breadcrumbs-count="3" data-mc-toc="True"><span class="MCBreadcrumbsPrefix"> </span>
+                                        </div>
+                                    </div>
+                                    <div class="buttons popup-container clearfix topicToolbarProxy mc-component nocontent" style="mc-topic-toolbar-items: Home PreviousTopic NextTopic Back Forward Separator Print;">
+                                        <div class="button-group-container-left">
+                                            <button class="button needs-pie previous-topic-button" title="Navigate previous" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate previous">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <button class="button needs-pie next-topic-button" title="Navigate next" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate next">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <div class="button-separator">
+                                            </div>
+                                            <button class="button needs-pie print-button" title="Print">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Print">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div role="main" id="mc-main-content">
+                                        <div class="wrapper">
+                                            <div class="leftCol">
+                                                <h1><span class="mc-variable System.Title variable">Configuring a Dashboard Item</span>
+                                                </h1>
+                                                <p>This topic demonstrates some of the basic steps for configuring 
+		 a dashboard item (bar chart, pie chart, gauges, etc.) in the <a href="dashboard_layout_designer.htm">Dashboard Layout Designer</a>. 
+		 The simple bar chart in this example is based on block-level simulation 
+		 results from a reliability block diagram in BlockSim. The data 
+		 source options will be different for other locations where dashboards 
+		 are available, see <a href="project_planner_dashboards.htm">Project 
+		 Planner</a>, <a href="analysis_explorer_dashboards.htm" style="background-color: Transparent;">Analysis 
+		 Explorer</a>, <a href="https://help.reliasoft.com/blocksim23/content/simulation_diagram_dashboards.htm" target="_blank" style="background-color: Transparent;">Simulation 
+		 Diagram Dashboards</a> (BlockSim), <a href="https://help.reliasoft.com/xfmea_rcm23/content/fmea_dashboards.htm" target="_blank" style="background-color: Transparent;">FMEA 
+		 Dashboards</a> (<span class="mc-variable Primary.XFMEAProducts variable">XFMEA/RCM++</span>) or <a href="https://help.reliasoft.com/weibull23/content/rdw_dashboards.htm" target="_blank" style="background-color: Transparent;">RDW 
+		 Dashboards</a> (Weibull++).</p>
+                                                <p>In a secure database, only users with the <a href="managing_security_groups.htm#Administrative_permissions_throughout_repository">"Manage 
+		 dashboard layouts" permissions</a> can create layouts.</p>
+                                                <h2>Add the Chart</h2>
+                                                <p>Add a chart to the Layout panel by choosing <span style="font-weight: bold;">Home 
+		 &gt; Insert &gt; Chart</span>.</p>
+                                                <p style="text-align: center;">&#160;<img src="images/icon_dashboard_chart.png" alt="" style="border: none;" border="0" /></p>
+                                                <h2>Define the Chart Data</h2>
+                                                <ol style="list-style: decimal;">
+                                                    <li value="1">Select a data source from the drop-down list in the 
+			 Data Source panel, if applicable.</li>
+                                                </ol>
+                                                <p style="text-align: center;">
+                                                    <img src="images/dashboard_select_blocks.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <ol start="2" style="list-style: decimal;">
+                                                    <li value="2">Choose the data field (or fields) that will be displayed 
+			 in the y-axis of the bar chart, then drag each field into 
+			 the <span style="font-weight: bold;">Values</span> area in 
+			 the DATA ITEMS panel. For this example, the chart will display 
+			 total operating cost, cost from preventive maintenance and 
+			 cost from corrective maintenance.</li>
+                                                </ol>
+                                                <p class="indent-level1">Note that when different data sources 
+		 are available, all of the data fields used within a chart must 
+		 come from the same source.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/dashboard_layout_designer_bind_data.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <p class="Note-indent1"><span style="font-weight: bold;font-style: italic;">Tip:</span> 
+		 To replace a data item, drag a new field on top of the current 
+		 one. To remove a field, drag it anywhere outside of the data item; 
+		 and to completely clear the DATA ITEMS panel, right-click the 
+		 chart and select <span style="font-weight: bold;">Remove Data 
+		 Items</span>.</p>
+                                                <ol start="3" style="list-style: decimal;">
+                                                    <li value="3">Use the drop-down list to see which values are available 
+			 for this data field (e.g., count, sum, average, etc.) and 
+			 choose one to display in the chart. Note that the same option 
+			 must be selected for all values in the same chart.</li>
+                                                </ol>
+                                                <p class="indent-level1">Because we want the total cost from all 
+		 blocks that meet the given criteria, we use the default <span style="font-weight: bold;">Sum</span> for this example.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/dashboard_layout_designer_calculation_options.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <ol start="4" style="list-style: decimal;">
+                                                    <li value="4">If appropriate, use the <span style="font-weight: bold;">Rename</span> 
+			 command to change the name that will be displayed in the chart 
+			 legend, tooltip, etc.</li>
+                                                </ol>
+                                                <p style="text-align: center;">&#160;<img src="images/dashboard_layout_designer_rename.png" alt="" style="border: none;" border="0" /></p>
+                                                <ol start="5" style="list-style: decimal;">
+                                                    <li value="5">Choose the data field that will be displayed in the 
+			 x-axis, then drag it to the <span style="font-weight: bold;">Argument</span> 
+			 bar.</li>
+                                                </ol>
+                                                <p style="text-align: center;"><a class="MCPopupThumbnailLink MCPopupThumbnailHover" href="images/dashboard_layout_designer_multiple_values_all.png" data-mc-popup-alt=""><img class="MCPopupThumbnail img" data-mc-width="1084" data-mc-height="349" src="images/dashboard_layout_designer_multiple_values_all_thumb_900_0.png" style="border: none;mc-thumbnail: hover;mc-thumbnail-max-width: 900px;mc-thumbnail-max-height: auto;" alt="" tabindex="" /></a>
+                                                </p>
+                                                <h2>Filter the Data</h2>
+                                                <p>To filter the data displayed in the chart, choose <span style="font-weight: bold;">Data 
+		 &gt; Filtering &gt; Edit Filter</span>.</p>
+                                                <p style="text-align: center;">&#160;<img src="images/icon_dashboard_edit_filter.png" alt="" style="border: none;" border="0" /></p>
+                                                <p>Use the <a href="using_the_filter_editor.htm">Filter Editor</a> 
+		 to define the criteria. For this example, we’re using the "Not 
+		 And" operator to exclude any blocks with a name that contains 
+		 "Hub."</p>
+                                                <p style="text-align: center;">&#160;<a class="MCPopupThumbnailLink MCPopupThumbnailHover" href="images/dashboard_example_edit_filter_all_hubs.png" data-mc-popup-alt=""><img class="MCPopupThumbnail img" data-mc-width="813" data-mc-height="357" src="images/dashboard_example_edit_filter_all_hubs_thumb_900_0.png" style="border: none;mc-thumbnail: hover;mc-thumbnail-max-width: 900px;mc-thumbnail-max-height: auto;" alt="" tabindex="" /></a></p>
+                                                <p class="Note"><span style="font-weight: bold;font-style: italic;">Tip</span>: 
+		 You can use <a href="available_dashboard_items.htm#Data_Shaping">hidden 
+		 data items</a> to filter based on fields that are not displayed 
+		 in the chart.</p>
+                                                <h2><a name="Sort_by__Top_N_" id="Sort_by__Top_N_"></a>Sort by “Top 
+		 N”</h2>
+                                                <p>To configure the chart to show only the top 5, bottom 10, etc., 
+		 use the <span style="font-weight: bold;">Top N</span> command 
+		 in the Argument data item’s drop-down list.</p>
+                                                <p>For this example, we’re showing only the Top 5 blocks, based 
+		 on total operating cost. The results are displayed from highest 
+		 to lowest and the order cannot be changed.</p>
+                                                <p style="text-align: center;"><a class="MCPopupThumbnailLink MCPopupThumbnailHover" href="images/dashboard_layout_designer_aftertop_n.png" data-mc-popup-alt=""><img class="MCPopupThumbnail img" data-mc-width="1023" data-mc-height="352" src="images/dashboard_layout_designer_aftertop_n_thumb_900_0.png" style="border: none;mc-thumbnail-max-width: 900px;mc-thumbnail-max-height: auto;mc-thumbnail: hover;" alt="" tabindex="" /></a>
+                                                </p>
+                                                <p class="Note"><span style="font-weight: bold;font-style: italic;">Tip:</span> 
+		 Alternatively, you could use the <span style="font-weight: bold;">Sort 
+		 by</span> command to sort by the argument data item — which is 
+		 labeled (Value) in this menu — or by any of the value data items. 
+		 Click the Argument bar to toggle the sort between ascending and 
+		 descending order.</p>
+                                                <h2>Other Design Options</h2>
+                                                <p>Click the <span style="font-weight: bold;">Design</span> tab 
+		 on the ribbon to access other configurable options for this type 
+		 of chart. For example:</p>
+                                                <ol style="list-style: decimal;">
+                                                    <li value="1">To hide or display the caption bar above the chart, 
+			 choose <span style="font-weight: bold;">Show Caption</span>.</li>
+                                                </ol>
+                                                <p style="text-align: center;">&#160;<img src="images/icon_dashboard_show_caption.png" alt="" style="border: none;" border="0" /></p>
+                                                <p class="indent-level1">We will keep it displayed for this example.</p>
+                                                <ol start="2" style="list-style: decimal;">
+                                                    <li value="2">To change the title in the caption bar to something 
+			 more meaningful, choose <span style="font-weight: bold;">Edit 
+			 Names</span>.</li>
+                                                </ol>
+                                                <p style="text-align: center;">&#160;<img src="images/icon_dashboard_edit_names.png" alt="" style="border: none;" border="0" /></p>
+                                                <p class="indent-level1">For this example, we will set the Dashboard 
+		 item name to “Top 5 Blocks by Total Operating Cost” and clear 
+		 all of the <span style="font-weight: bold;">Series</span> fields 
+		 to make sure the latest data item name (set via the <span style="font-weight: bold;">Rename</span> 
+		 command in the data item’s drop-down list) will always be used 
+		 in the chart legend and tooltip.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/dashboard_layout_designer_chart_name.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <ol start="3" style="list-style: decimal;">
+                                                    <li value="3">To change the y-axis title to a more meaningful name, 
+			 choose <span style="font-weight: bold;">Y-Axis Settings</span>.</li>
+                                                </ol>
+                                                <p style="text-align: center;">
+                                                    <img src="images/icon_dashboard_y-axis_settings.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <p style="text-align: center;">&#160;</p>
+                                                <p style="text-align: center;"><a class="MCPopupThumbnailLink MCPopupThumbnailHover" href="images/dashboard_layout_designer_y_axis.png" data-mc-popup-alt=""><img class="MCPopupThumbnail img" data-mc-width="1020" data-mc-height="360" src="images/dashboard_layout_designer_y_axis_thumb_900_0.png" style="border: none;mc-thumbnail: hover;mc-thumbnail-max-width: 900px;mc-thumbnail-max-height: auto;" alt="" tabindex="" /></a>
+                                                </p>
+                                                <!-- closing leftCol div -->
+                                            </div>
+                                            <div class="rightCol" data-mc-conditions="Primary.online_only">
+                                                <h4>Related Topics and Links</h4>
+                                                <ul>
+                                                    <li style="text-align: left;"><a href="dashboard_layout_designer.htm">Dashboard 
+			 Layout Designer</a>
+                                                    </li>
+                                                </ul>
+                                                <!-- closing rightCol div -->
+                                            </div>
+                                            <!-- closing wrapper div -->
+                                        </div>
+                                    </div>
+                                    <p class="footer-text"><a href="copyright.htm"><span style="text-decoration: none;">© </span><span class="mc-variable Primary.Year variable">2023</span><span style="text-decoration: none;"> </span><span class="mc-variable Primary.Company variable">Hottinger Bruel &amp; Kjaer Inc.</span><span style="text-decoration: none;"> All rights reserved.</span></a>
+                                    </p>
+                                    <script type="text/javascript">/*<![CDATA[*/$('a[target="_blank"]').attr("rel", "noopener");/*]]>*/</script>
+                                </div>
+                            </div>
+                        </div>
+                    </div><a data-close="true"></a>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>

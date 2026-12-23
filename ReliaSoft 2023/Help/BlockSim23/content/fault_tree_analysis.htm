@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" class="_Skins_HTML5___Side_Navigation" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../" data-mc-has-content-body="True" data-mc-toc-path="RBDs and Fault Trees|Fault Trees" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic;Default" data-mc-preload-images="false" data-mc-in-preview-mode="false">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><title>Fault Tree Analysis Considerations and Special Cases</title>
+        <script type="text/javascript" async="async" src="" data-consent-src="https://www.googletagmanager.com/gtag/js?id=UA-73405023-4" data-category-consent="cookie_cat_statistic">
+        </script>
+        <link href="../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/foundation.6.2.3.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <style>/*&lt;meta /&gt;*/
+
+.button.previous-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.next-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.separator-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.print-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.needs-pie
+{
+	behavior: url('../Resources/Scripts/PIE-no-motw.htc');
+}
+
+</style>
+        <link href="resources/stylesheets/styles.css" rel="stylesheet" type="text/css" />
+        <script src="../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../Resources/Scripts/purify.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.config.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/foundation.6.2.3_custom.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/plugins.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/MadCapAll.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="https://code.jquery.com/jquery-2.2.4.min.js">
+        </script>
+        <script>/*<![CDATA[*/
+			if (window.location.hostname == 'help.reliasoft.com') {
+			const head = document.getElementsByTagName('head')[0];
+			const script = document.createElement('script');
+			script.type = 'text/javascript';
+			script.src = 'https://policy.app.cookieinformation.com/uc.js';
+			head.appendChild(script);
+			}/*]]>*/
+		</script>
+        <script type="text/javascript">/* <![CDATA[ */
+			window.dataLayer = window.dataLayer || [];
+			function gtag(){dataLayer.push(arguments);}
+			gtag('js', new Date());
+
+			gtag('config', 'UA-73405023-4');
+		/* ]]> */</script>
+        <script type="text/javascript" data-category-consent="cookie_cat_statistic">/* <![CDATA[ */	
+			$(document).ready(function(){
+			/* ----- record search terms with no results ------ */      
+			if($(".total-results").length == 0) {
+			/* not search results page */
+			} else {
+			/* check for any DOM changes in results number */
+			$(".total-results").on('DOMSubtreeModified', function () {
+			var totalResults = $(this).text();
+			/* strip quotes from term string */
+			var searchTerm = $(".query").text().replace(/\"/g, "");
+			/* if results number equals zero, send analytics event */
+			if (totalResults == "0") {
+			gtag('event', 'No results', {
+			'event_category': 'search',
+			'event_label': searchTerm,
+			});
+			}
+			});
+			}
+			});
+		/* ]]> */</script>
+    </head>
+    <body>
+        <div class="foundation-wrap off-canvas-wrapper">
+            <div class="off-canvas-wrapper-inner" data-off-canvas-wrapper="">
+                <aside class="off-canvas position-left" role="navigation" id="offCanvas" data-off-canvas="" data-position="left" data-mc-ignore="true">
+                    <ul class="off-canvas-accordion vertical menu off-canvas-list" data-accordion-menu="" data-mc-back-link="Back" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="True" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True">
+                    </ul>
+                </aside>
+                <div class="off-canvas-content inner-wrap" data-off-canvas-content="">
+                    <div data-sticky-container="" class="title-bar-container">
+                        <nav class="title-bar tab-bar sticky" role="banner" data-sticky="" data-options="marginTop:0" style="width:100%" data-sticky-on="only screen and (max-width: 1279px)" data-mc-ignore="true"><a class="skip-to-content fluid-skip showOnFocus" href="#">Skip To Main Content</a>
+                            <div class="middle title-bar-section outer-row clearfix">
+                                <div class="menu-icon-container relative clearfix">
+                                    <div class="central-account-wrapper">
+                                        <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                            <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                                <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <button class="menu-icon" aria-label="Show Navigation Panel" data-toggle="offCanvas"><span></span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="title-bar-layout outer-row">
+                                <div class="logo-wrapper"><a class="logo" href="current_application_intro.htm" alt="Logo"></a>
+                                </div>
+                                <div class="navigation-wrapper nocontent">
+                                    <ul class="navigation clearfix" role="navigation" data-mc-css-tree-node-has-children="has-children" data-mc-css-sub-menu="sub-menu" data-mc-expand-event="mouseenter" data-mc-top-nav-menu="True" data-mc-max-depth="3" data-mc-include-icon="False" data-mc-include-indicator="False" data-mc-include-children="True" data-mc-include-siblings="True" data-mc-include-parent="True" data-mc-toc="True">
+                                        <li class="placeholder" style="visibility:hidden"><a>placeholder</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="central-account-wrapper">
+                                    <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                        <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                            <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="nav-search-wrapper">
+                                    <div class="nav-search row">
+                                        <form class="search" action="#">
+                                            <div class="search-bar search-bar-container needs-pie">
+                                                <input class="search-field needs-pie" type="search" aria-label="Search Field" placeholder="Search" />
+                                                <div class="search-filter-wrapper"><span class="invisible-label" id="search-filters-label">Filter: </span>
+                                                    <div class="search-filter" aria-haspopup="true" aria-controls="sf-content" aria-expanded="false" aria-label="Search Filter" title="All Files" role="button" tabindex="0">
+                                                    </div>
+                                                    <div class="search-filter-content" id="sf-content">
+                                                        <ul>
+                                                            <li>
+                                                                <button class="mc-dropdown-item" aria-labelledby="search-filters-label filterSelectorLabel-00001"><span id="filterSelectorLabel-00001">All Files</span>
+                                                                </button>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                                <div class="search-submit-wrapper" dir="ltr">
+                                                    <div class="search-submit" title="Search" role="button" tabindex="0"><span class="invisible-label">Submit Search</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </nav>
+                    </div>
+                    <div class="main-section">
+                        <div class="row outer-row sidenav-layout">
+                            <nav class="sidenav-wrapper">
+                                <div class="sidenav-container">
+                                    <ul class="off-canvas-accordion vertical menu sidenav" data-accordion-menu="" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu accordion-menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="False" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True" data-mc-side-nav-menu="True">
+                                    </ul>
+                                </div>
+                            </nav>
+                            <div class="body-container">
+                                <div data-mc-content-body="True">
+                                    <p class="page-title"> <span class="mc-variable Primary.Product variable">BlockSim</span> Version <span class="mc-variable Primary.Version4digit variable">2023</span> <span class="mc-variable Primary.Publication variable">Online Help</span></p>
+                                    <div class="nocontent">
+                                        <div class="MCBreadcrumbsBox_0 breadcrumbs" role="navigation" aria-label="Breadcrumbs" data-mc-breadcrumbs-divider=" / " data-mc-breadcrumbs-count="3" data-mc-toc="True"><span class="MCBreadcrumbsPrefix"> </span>
+                                        </div>
+                                    </div>
+                                    <div class="buttons popup-container clearfix topicToolbarProxy mc-component nocontent" style="mc-topic-toolbar-items: Home PreviousTopic NextTopic Back Forward Separator Print;">
+                                        <div class="button-group-container-left">
+                                            <button class="button needs-pie previous-topic-button" title="Navigate previous" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate previous">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <button class="button needs-pie next-topic-button" title="Navigate next" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate next">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <div class="button-separator">
+                                            </div>
+                                            <button class="button needs-pie print-button" title="Print">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Print">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div role="main" id="mc-main-content">
+                                        <div class="wrapper">
+                                            <div class="leftCol">
+                                                <h1><span class="mc-variable System.Title variable">Fault Tree Analysis Considerations and Special Cases</span>
+                                                </h1>
+                                                <p>In order to permit analysis, all fault tree diagrams created 
+		 in BlockSim must conform to the following constraints:</p>
+                                                <ul style="list-style: disc;">
+                                                    <li>A diagram must contain a top gate and at least one event.</li>
+                                                    <li>All blocks in the diagram must be connected.</li>
+                                                    <li>An event can have only one output event, and no input 
+			 events or gates.</li>
+                                                    <li>Additional gates are not allowed below a load sharing 
+			 gate or standby gate.</li>
+                                                    <li>The inputs to negative gates (i.e., NOT, NAND and NOR 
+			 gates) must be fixed probabilities, or evaluate to fixed probabilities; 
+			 this is checked at analysis, and any input that evaluates 
+			 to a time-varying model will result in an error, indicated 
+			 with a flag applied to the gate.</li>
+                                                </ul>
+                                                <p><a name="Fault_Tree_Analysis_Types"></a>
+                                                </p>
+                                                <h2 class="hide-toc">Fault Tree Analysis Types</h2>
+                                                <p>As of Version 2023, there are three analysis types available for use with analytical fault trees. These are based on two analysis engines.</p>
+                                                <ul>
+                                                    <li>
+                                                        <p>The <i>Equation analysis type</i>, which is based on the original engine that has been used by all versions of BlockSim, generates a reliability equation to calculate results.</p>
+                                                    </li>
+                                                    <li>
+                                                        <p>The newer Binary Decision Diagram (BDD) engine generates a binary decision diagram from the fault tree to calculate results. This can handle scenarios that the equation method cannot and generally has better performance. There are two analysis types based on this engine:</p>
+                                                        <ul>
+                                                            <li>
+                                                                <p>In the <i>exact BDD analysis type</i> (typically referred to as just Binary Decision Diagram or BDD), when you click Analyze, a binary decision diagram is constructed based on the fault tree and is stored. This is then used to calculate results.</p>
+                                                            </li>
+                                                            <li>
+                                                                <p>In the <i>BDD Approximation analysis type</i>, the binary decision diagram is not constructed upon analysis. Instead, it is calculated when a specific numeric result (e.g., failure rate, reliability, etc.) is requested, using the reliability values for events at the time specified. The result is a BDD that has been trimmed of branches of logic that are redundant or statistically insignificant to the overall end calculation. The BDD is not stored, as it cannot be assumed that any subsequent requested value will be at the same point in time.</p>
+                                                            </li>
+                                                        </ul>
+                                                    </li>
+                                                </ul>
+                                                <h3>Which Analysis Type Should I&#160;Choose?</h3>
+                                                <p>Your choice of analysis type will depend on the overall size of your fault tree(s), the kinds of results you're looking for and any additional analyses that you might want to perform.</p>
+                                                <p>The Equation analysis type:</p>
+                                                <ul>
+                                                    <li>
+                                                        <p>Is best suited for fault trees with up to a few thousand elements.</p>
+                                                    </li>
+                                                    <li>
+                                                        <p>Can handle "hybrid" scenarios where a fault tree has RBD subdiagrams.</p>
+                                                    </li>
+                                                    <li>
+                                                        <p>Allows you to perform <a href="allocation_analysis.htm">allocation analysis</a> based on the fault tree analysis results.</p>
+                                                    </li>
+                                                    <li>
+                                                        <p>Offers the full range of analytical plots.</p>
+                                                    </li>
+                                                </ul>
+                                                <p>The Binary Decision Diagram analysis type:</p>
+                                                <ul>
+                                                    <li>
+                                                        <p>Is well suited to fault trees with up to about 20,000 elements.</p>
+                                                    </li>
+                                                    <li>
+                                                        <p>Can calculate cut sets in scenarios where there are multiple subdiagrams using the same mirrored event blocks.</p>
+                                                    </li>
+                                                    <li>
+                                                        <p>Can provide accurate numeric and cut set results in a variety of scenarios where the Equation analysis type fails (often involving mirrors or containers).</p>
+                                                    </li>
+                                                    <li>
+                                                        <p>Offers the full range of analytical plots.</p>
+                                                    </li>
+                                                </ul>
+                                                <p>The BDD Approximation analysis type:</p>
+                                                <ul>
+                                                    <li>
+                                                        <p>Is the best choice for extremely large fault trees.</p>
+                                                    </li>
+                                                    <li>
+                                                        <p>Like the BDD analysis type, can calculate cut sets in scenarios where there are multiple subdiagrams using the same mirrored event blocks and can provide accurate numeric and cut set results in a variety of scenarios where the Equation analysis type fails (often involving mirrors or containers).</p>
+                                                    </li>
+                                                    <li>
+                                                        <p>Demands less memory and is "lighter" in the database than the BDD analysis type due to its on-demand nature.</p>
+                                                    </li>
+                                                    <li>
+                                                        <p>Takes longer to generate results than the Equation analysis type or the BDD analysis type.</p>
+                                                    </li>
+                                                    <li>
+                                                        <p>Offers only Static Reliability Importance plots.</p>
+                                                    </li>
+                                                    <li>
+                                                        <p>Introduces higher uncertainty in numeric calculations due to inherently ignoring some branches of the fault tree.</p>
+                                                    </li>
+                                                </ul>
+                                                <h2 class="hide-toc">Fault Tree Special Cases</h2>
+                                                <p>For analytical fault trees, the ways in which duty cycles and mirrored event blocks interact differ depending on the analysis type used. Consequently, analysis results will differ. Consider the following example: </p>
+                                                <p style="text-align: center;"><a class="MCPopupThumbnailLink MCPopupThumbnailHover" href="images/ana_ft_special_case.png"><img class="MCPopupThumbnail img" data-mc-width="1030" data-mc-height="616" src="images/ana_ft_special_case_thumb_900_0.png" style="mc-thumbnail: hover;mc-thumbnail-max-width: 900px;mc-thumbnail-max-height: auto;" tabindex="" /></a>
+                                                </p>
+                                                <p>Here, assume that a duty cycle has been applied to one subdiagram; the FaultTree1 subdiagram block on the left has a duty cycle of 1, while the FaultTree1 subdiagram block on the right has a duty cycle of 4. If you use the Equation analysis type, the duty cycle will be applied to the right subdiagram but not the left. If you use a Binary Decision Diagram (BDD) analysis type, the duty cycle will be ignored entirely due to the mirrored event block in the subdiagram, and specifically due to the fact that the mirroring is not wholly contained within the subdiagram. </p>
+                                                <!-- closing leftCol div -->
+                                            </div>
+                                            <div class="rightCol" data-mc-conditions="Primary.online_only">
+                                                <h4>Related Topics and Links</h4>
+                                                <ul>
+                                                    <li style="text-align: left;"><a href="fault_trees.htm">Fault 
+			 Trees</a>
+                                                    </li>
+                                                </ul>
+                                                <!-- closing rightCol div -->
+                                            </div>
+                                            <!-- closing wrapper div -->
+                                        </div>
+                                    </div>
+                                    <p class="footer-text"><a href="copyright.htm"><span style="text-decoration: none;">© </span><span class="mc-variable Primary.Year variable">2023</span><span style="text-decoration: none;"> </span><span class="mc-variable Primary.Company variable">Hottinger Bruel &amp; Kjaer Inc.</span><span style="text-decoration: none;"> All rights reserved.</span></a>
+                                    </p>
+                                    <script type="text/javascript">/*<![CDATA[*/$('a[target="_blank"]').attr("rel", "noopener");/*]]>*/</script>
+                                </div>
+                            </div>
+                        </div>
+                    </div><a data-close="true"></a>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>

@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" class="_Skins_HTML5___Side_Navigation" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../" data-mc-has-content-body="True" data-mc-toc-path="Event Analysis Flowcharts|Event Analysis Resources" data-mc-conditions="Primary.RENO" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic;Default" data-mc-preload-images="false" data-mc-in-preview-mode="false">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><title>Event Analysis Functions and Static Functions</title>
+        <script type="text/javascript" async="async" src="" data-consent-src="https://www.googletagmanager.com/gtag/js?id=UA-73405023-4" data-category-consent="cookie_cat_statistic">
+        </script>
+        <link href="../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/foundation.6.2.3.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <style>/*&lt;meta /&gt;*/
+
+.button.previous-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.next-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.separator-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.print-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.needs-pie
+{
+	behavior: url('../Resources/Scripts/PIE-no-motw.htc');
+}
+
+</style>
+        <link href="resources/stylesheets/styles.css" rel="stylesheet" type="text/css" />
+        <script src="../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../Resources/Scripts/purify.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.config.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/foundation.6.2.3_custom.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/plugins.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/MadCapAll.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="https://code.jquery.com/jquery-2.2.4.min.js">
+        </script>
+        <script>/*<![CDATA[*/
+			if (window.location.hostname == 'help.reliasoft.com') {
+			const head = document.getElementsByTagName('head')[0];
+			const script = document.createElement('script');
+			script.type = 'text/javascript';
+			script.src = 'https://policy.app.cookieinformation.com/uc.js';
+			head.appendChild(script);
+			}/*]]>*/
+		</script>
+        <script type="text/javascript">/* <![CDATA[ */
+			window.dataLayer = window.dataLayer || [];
+			function gtag(){dataLayer.push(arguments);}
+			gtag('js', new Date());
+
+			gtag('config', 'UA-73405023-4');
+		/* ]]> */</script>
+        <script type="text/javascript" data-category-consent="cookie_cat_statistic">/* <![CDATA[ */	
+			$(document).ready(function(){
+			/* ----- record search terms with no results ------ */      
+			if($(".total-results").length == 0) {
+			/* not search results page */
+			} else {
+			/* check for any DOM changes in results number */
+			$(".total-results").on('DOMSubtreeModified', function () {
+			var totalResults = $(this).text();
+			/* strip quotes from term string */
+			var searchTerm = $(".query").text().replace(/\"/g, "");
+			/* if results number equals zero, send analytics event */
+			if (totalResults == "0") {
+			gtag('event', 'No results', {
+			'event_category': 'search',
+			'event_label': searchTerm,
+			});
+			}
+			});
+			}
+			});
+		/* ]]> */</script>
+    </head>
+    <body>
+        <div class="foundation-wrap off-canvas-wrapper">
+            <div class="off-canvas-wrapper-inner" data-off-canvas-wrapper="">
+                <aside class="off-canvas position-left" role="navigation" id="offCanvas" data-off-canvas="" data-position="left" data-mc-ignore="true">
+                    <ul class="off-canvas-accordion vertical menu off-canvas-list" data-accordion-menu="" data-mc-back-link="Back" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="True" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True">
+                    </ul>
+                </aside>
+                <div class="off-canvas-content inner-wrap" data-off-canvas-content="">
+                    <div data-sticky-container="" class="title-bar-container">
+                        <nav class="title-bar tab-bar sticky" role="banner" data-sticky="" data-options="marginTop:0" style="width:100%" data-sticky-on="only screen and (max-width: 1279px)" data-mc-ignore="true"><a class="skip-to-content fluid-skip showOnFocus" href="#">Skip To Main Content</a>
+                            <div class="middle title-bar-section outer-row clearfix">
+                                <div class="menu-icon-container relative clearfix">
+                                    <div class="central-account-wrapper">
+                                        <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                            <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                                <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <button class="menu-icon" aria-label="Show Navigation Panel" data-toggle="offCanvas"><span></span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="title-bar-layout outer-row">
+                                <div class="logo-wrapper"><a class="logo" href="current_application_intro.htm" alt="Logo"></a>
+                                </div>
+                                <div class="navigation-wrapper nocontent">
+                                    <ul class="navigation clearfix" role="navigation" data-mc-css-tree-node-has-children="has-children" data-mc-css-sub-menu="sub-menu" data-mc-expand-event="mouseenter" data-mc-top-nav-menu="True" data-mc-max-depth="3" data-mc-include-icon="False" data-mc-include-indicator="False" data-mc-include-children="True" data-mc-include-siblings="True" data-mc-include-parent="True" data-mc-toc="True">
+                                        <li class="placeholder" style="visibility:hidden"><a>placeholder</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="central-account-wrapper">
+                                    <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                        <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                            <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="nav-search-wrapper">
+                                    <div class="nav-search row">
+                                        <form class="search" action="#">
+                                            <div class="search-bar search-bar-container needs-pie">
+                                                <input class="search-field needs-pie" type="search" aria-label="Search Field" placeholder="Search" />
+                                                <div class="search-filter-wrapper"><span class="invisible-label" id="search-filters-label">Filter: </span>
+                                                    <div class="search-filter" aria-haspopup="true" aria-controls="sf-content" aria-expanded="false" aria-label="Search Filter" title="All Files" role="button" tabindex="0">
+                                                    </div>
+                                                    <div class="search-filter-content" id="sf-content">
+                                                        <ul>
+                                                            <li>
+                                                                <button class="mc-dropdown-item" aria-labelledby="search-filters-label filterSelectorLabel-00001"><span id="filterSelectorLabel-00001">All Files</span>
+                                                                </button>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                                <div class="search-submit-wrapper" dir="ltr">
+                                                    <div class="search-submit" title="Search" role="button" tabindex="0"><span class="invisible-label">Submit Search</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </nav>
+                    </div>
+                    <div class="main-section">
+                        <div class="row outer-row sidenav-layout">
+                            <nav class="sidenav-wrapper">
+                                <div class="sidenav-container">
+                                    <ul class="off-canvas-accordion vertical menu sidenav" data-accordion-menu="" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu accordion-menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="False" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True" data-mc-side-nav-menu="True">
+                                    </ul>
+                                </div>
+                            </nav>
+                            <div class="body-container">
+                                <div data-mc-content-body="True">
+                                    <p class="page-title"> <span class="mc-variable Primary.Product variable">BlockSim</span> Version <span class="mc-variable Primary.Version4digit variable">2023</span> <span class="mc-variable Primary.Publication variable">Online Help</span></p>
+                                    <div class="nocontent">
+                                        <div class="MCBreadcrumbsBox_0 breadcrumbs" role="navigation" aria-label="Breadcrumbs" data-mc-breadcrumbs-divider=" / " data-mc-breadcrumbs-count="3" data-mc-toc="True"><span class="MCBreadcrumbsPrefix"> </span>
+                                        </div>
+                                    </div>
+                                    <div class="buttons popup-container clearfix topicToolbarProxy mc-component nocontent" style="mc-topic-toolbar-items: Home PreviousTopic NextTopic Back Forward Separator Print;">
+                                        <div class="button-group-container-left">
+                                            <button class="button needs-pie previous-topic-button" title="Navigate previous" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate previous">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <button class="button needs-pie next-topic-button" title="Navigate next" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate next">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <div class="button-separator">
+                                            </div>
+                                            <button class="button needs-pie print-button" title="Print">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Print">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div role="main" id="mc-main-content">
+                                        <div class="wrapper">
+                                            <div class="leftCol">
+                                                <h1><span class="mc-variable System.Title variable">Event Analysis Functions and Static Functions</span>
+                                                </h1>
+                                                <p>Event analysis functions and static functions store equations 
+		 for use in event analysis flowcharts. The key difference between 
+		 them is that a event analysis function is always recomputed whenever 
+		 it is encountered during simulation, and it allows you to pass 
+		 input variables (also known as <span style="font-style: italic;">parameters</span> 
+		 or <span style="font-style: italic;">arguments</span>) to the 
+		 equation while simulation is in progress. A static function, on 
+		 the other hand, is computed only once, before the simulation begins, 
+		 and its value will remain constant while the simulation is in 
+		 progress. It will be recomputed only after the current simulation 
+		 ends and before the next simulation begins (unless manually forced 
+		 to recompute).</p>
+                                                <p>As a rule of thumb, use an event analysis static function if 
+		 you need the <span style="font-style: italic;">final</span> value 
+		 of the equation before the simulation even begins, and use an 
+		 event analysis function if you expect the equation to <span style="font-style: italic;">find</span> 
+		 the values of its parameters during the simulation. The following 
+		 example illustrates these concepts.</p>
+                                                <p>Suppose you wish to calculate the area of an object: Area = 
+		 Length * Width, where Length = 106 and Width = 112. To use a static 
+		 function to calculate the area, you can define the numerical values 
+		 directly within the equation or use other event analysis resources 
+		 (e.g., variables, models, etc.) to represent those values, as 
+		 shown in the following example.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/def_static_function_block_properties.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <p>Once you have defined the static function, you can use it in 
+		 a flowchart by referencing its name, as shown in the following 
+		 example.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/def_function_example.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <p class="Note"><span style="font-weight: bold;font-style: italic;">Tip:</span> 
+		 You can force all static functions in a flowchart to recompute 
+		 during simulation by using a <a href="reset_blocks.htm">reset 
+		 block</a>. You can also recompute only the static function(s) 
+		 that you specify by using the <a href="blocksim_and_reno_functions.htm#RENO_Internal_Functions" data-mc-exclude-action="unbind" data-mc-conditions="Primary.online_only">event 
+		 analysis internal function</a> called "staticfunc_reset."</p>
+                                                <p>Now suppose that Length is a random number from 100 to 150, 
+		 and Width = 112. In this case, you first need to obtain the length 
+		 of the object before you can compute its area, but the value for 
+		 length can be obtained only during simulation. An event analysis 
+		 function would therefore be more appropriate for handling this 
+		 problem.</p>
+                                                <p>There are two ways to use event analysis functions: you can 
+		 use other event analysis resources to supply the values for the 
+		 equation (similar to the example shown above for the event analysis 
+		 static function), or you can choose to explicitly define the parameters 
+		 of the equation by using the optional <span style="font-weight: bold;">Function 
+		 Parameters</span> field, as shown in the example below.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/def_function_properties_window.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <p>When you explicitly define the parameters, you will be required 
+		 to define their inputs whenever you use the equation in a flowchart. 
+		 You can do this by referencing the function name as shown in the 
+		 example below (where "in" represents the output of the 
+		 block that obtains the length, and width is set to a value of 
+		 112). The Preview area shows the order in which the inputs must 
+		 be entered.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/def_function_block.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <p>The following picture shows the modified flowchart:</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/def_function_example_2.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <p>The expressions in event analysis functions and static functions 
+		 can include:</p>
+                                                <ul style="list-style: disc;">
+                                                    <li>
+                                                        <p>Numerical values</p>
+                                                    </li>
+                                                    <li>
+                                                        <p><a href="event_analysis_standard_and_special_operators.htm">Standard 
+	 and special operators</a> </p>
+                                                    </li>
+                                                    <li>
+                                                        <p><a href="blocksim_and_reno_functions.htm#RENO_Predefined_Functions" data-mc-exclude-action="unbind" data-mc-conditions="Primary.online_only">Predefined 
+	 mathematical functions</a> (exp, log, sin, etc.)</p>
+                                                    </li>
+                                                    <li>
+                                                        <p><a href="blocksim_and_reno_functions.htm#RENO_Internal_Functions" data-mc-exclude-action="unbind" data-mc-conditions="Primary.online_only">Event 
+	 analysis internal functions</a>
+                                                        </p>
+                                                    </li>
+                                                    <li>
+                                                        <p><a href="event_analysis_resources.htm">Event analysis&#160;resources</a>
+                                                        </p>
+                                                    </li>
+                                                    <li>
+                                                        <p>References to any <a href="reliasoft_workbooks.htm">ReliaSoft 
+	 Workbooks</a> </p>
+                                                    </li>
+                                                </ul>
+                                                <p>You can enter the equation manually, or you can use the <a href="equation_editor_and_function_selector.htm">function 
+ selector or the equation editor</a> to assist you. Resources, ReliaSoft 
+ Workbooks and internal functions are automatically color-coded while you 
+ are editing the equation, to improve readability. </p>
+                                                <p>When the cursor is positioned on a resource, ReliaSoft Workbook or predefined 
+ or internal function, a preview area appears and displays a summary of 
+ the item. If a function requires parameters, 
+ the preview area indicates (in all capital letters) which parameter you 
+ are currently entering; additionally, for nested functions, the preview 
+ area displays the current function and the parent function. If the item 
+ is a resource, you can click the <span style="font-weight: bold;">View</span> 
+ icon in the preview area to open that resource's properties window. </p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/icon_view_resource.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <p>You can enclose a resource name in single quotes to reference it <span style="font-style: italic;">by name</span>. When the item using the 
+ expression is transferred to another project or database, any resource 
+ referenced by name will not be transferred along with it. If the destination 
+ project contains a resource with the same name as the one referenced by 
+ name, that resource will be used during simulation of the transferred 
+ item. For example, if you export a diagram that contains a block using 
+ the expression <span style="font-weight: bold;">'Model1'(1000)</span> 
+ from Project1 to Project2, Model1 will not be transferred along with that 
+ diagram. If Project2 already contains a model called Model1, that model 
+ will be used in simulating the transferred diagram. You can also reference 
+ ReliaSoft Workbooks by name.</p>
+                                                <p class="Note"><span style="font-weight: bold;font-style: italic;">IMPORTANT:</span> 
+ All values and results are assumed to be in terms of the default unit 
+ specified for the database. See <a href="using_time_units_in_event_analysis.htm">Using 
+ Time Units in Event Analysis Flowcharts</a> for details on how this may 
+ affect your analysis.</p>
+                                                <!-- closing leftCol div -->
+                                            </div>
+                                            <div class="rightCol" data-mc-conditions="Primary.online_only">
+                                                <h4>Related Topics and Links</h4>
+                                                <ul>
+                                                    <li style="text-align: left;"><a href="event_analysis_resources.htm">Event 
+			 Analysis Resources</a>
+                                                    </li>
+                                                </ul>
+                                                <!-- closing rightCol div -->
+                                            </div>
+                                            <!-- closing wrapper div -->
+                                        </div>
+                                        <p>&#160;</p>
+                                    </div>
+                                    <p class="footer-text"><a href="copyright.htm"><span style="text-decoration: none;">© </span><span class="mc-variable Primary.Year variable">2023</span><span style="text-decoration: none;"> </span><span class="mc-variable Primary.Company variable">Hottinger Bruel &amp; Kjaer Inc.</span><span style="text-decoration: none;"> All rights reserved.</span></a>
+                                    </p>
+                                    <script type="text/javascript">/*<![CDATA[*/$('a[target="_blank"]').attr("rel", "noopener");/*]]>*/</script>
+                                </div>
+                            </div>
+                        </div>
+                    </div><a data-close="true"></a>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>

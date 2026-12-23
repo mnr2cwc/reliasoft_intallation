@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" class="_Skins_HTML5___Side_Navigation" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../" data-mc-has-content-body="True" data-mc-toc-path="RBDs and Fault Trees|Creating Diagrams from ReliaSoft Data" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic;Default" data-mc-preload-images="false" data-mc-in-preview-mode="false">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><title>Building RBDs and Fault Trees from XFMEA/RCM++</title>
+        <script type="text/javascript" async="async" src="" data-consent-src="https://www.googletagmanager.com/gtag/js?id=UA-73405023-4" data-category-consent="cookie_cat_statistic">
+        </script>
+        <link href="../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/foundation.6.2.3.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <style>/*&lt;meta /&gt;*/
+
+.button.previous-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.next-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.separator-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.print-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.needs-pie
+{
+	behavior: url('../Resources/Scripts/PIE-no-motw.htc');
+}
+
+</style>
+        <link href="resources/stylesheets/styles.css" rel="stylesheet" type="text/css" />
+        <script src="../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../Resources/Scripts/purify.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.config.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/foundation.6.2.3_custom.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/plugins.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/MadCapAll.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="https://code.jquery.com/jquery-2.2.4.min.js">
+        </script>
+        <script>/*<![CDATA[*/
+			if (window.location.hostname == 'help.reliasoft.com') {
+			const head = document.getElementsByTagName('head')[0];
+			const script = document.createElement('script');
+			script.type = 'text/javascript';
+			script.src = 'https://policy.app.cookieinformation.com/uc.js';
+			head.appendChild(script);
+			}/*]]>*/
+		</script>
+        <script type="text/javascript">/* <![CDATA[ */
+			window.dataLayer = window.dataLayer || [];
+			function gtag(){dataLayer.push(arguments);}
+			gtag('js', new Date());
+
+			gtag('config', 'UA-73405023-4');
+		/* ]]> */</script>
+        <script type="text/javascript" data-category-consent="cookie_cat_statistic">/* <![CDATA[ */	
+			$(document).ready(function(){
+			/* ----- record search terms with no results ------ */      
+			if($(".total-results").length == 0) {
+			/* not search results page */
+			} else {
+			/* check for any DOM changes in results number */
+			$(".total-results").on('DOMSubtreeModified', function () {
+			var totalResults = $(this).text();
+			/* strip quotes from term string */
+			var searchTerm = $(".query").text().replace(/\"/g, "");
+			/* if results number equals zero, send analytics event */
+			if (totalResults == "0") {
+			gtag('event', 'No results', {
+			'event_category': 'search',
+			'event_label': searchTerm,
+			});
+			}
+			});
+			}
+			});
+		/* ]]> */</script>
+    </head>
+    <body>
+        <div class="foundation-wrap off-canvas-wrapper">
+            <div class="off-canvas-wrapper-inner" data-off-canvas-wrapper="">
+                <aside class="off-canvas position-left" role="navigation" id="offCanvas" data-off-canvas="" data-position="left" data-mc-ignore="true">
+                    <ul class="off-canvas-accordion vertical menu off-canvas-list" data-accordion-menu="" data-mc-back-link="Back" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="True" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True">
+                    </ul>
+                </aside>
+                <div class="off-canvas-content inner-wrap" data-off-canvas-content="">
+                    <div data-sticky-container="" class="title-bar-container">
+                        <nav class="title-bar tab-bar sticky" role="banner" data-sticky="" data-options="marginTop:0" style="width:100%" data-sticky-on="only screen and (max-width: 1279px)" data-mc-ignore="true"><a class="skip-to-content fluid-skip showOnFocus" href="#">Skip To Main Content</a>
+                            <div class="middle title-bar-section outer-row clearfix">
+                                <div class="menu-icon-container relative clearfix">
+                                    <div class="central-account-wrapper">
+                                        <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                            <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                                <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <button class="menu-icon" aria-label="Show Navigation Panel" data-toggle="offCanvas"><span></span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="title-bar-layout outer-row">
+                                <div class="logo-wrapper"><a class="logo" href="current_application_intro.htm" alt="Logo"></a>
+                                </div>
+                                <div class="navigation-wrapper nocontent">
+                                    <ul class="navigation clearfix" role="navigation" data-mc-css-tree-node-has-children="has-children" data-mc-css-sub-menu="sub-menu" data-mc-expand-event="mouseenter" data-mc-top-nav-menu="True" data-mc-max-depth="3" data-mc-include-icon="False" data-mc-include-indicator="False" data-mc-include-children="True" data-mc-include-siblings="True" data-mc-include-parent="True" data-mc-toc="True">
+                                        <li class="placeholder" style="visibility:hidden"><a>placeholder</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="central-account-wrapper">
+                                    <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                        <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                            <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="nav-search-wrapper">
+                                    <div class="nav-search row">
+                                        <form class="search" action="#">
+                                            <div class="search-bar search-bar-container needs-pie">
+                                                <input class="search-field needs-pie" type="search" aria-label="Search Field" placeholder="Search" />
+                                                <div class="search-filter-wrapper"><span class="invisible-label" id="search-filters-label">Filter: </span>
+                                                    <div class="search-filter" aria-haspopup="true" aria-controls="sf-content" aria-expanded="false" aria-label="Search Filter" title="All Files" role="button" tabindex="0">
+                                                    </div>
+                                                    <div class="search-filter-content" id="sf-content">
+                                                        <ul>
+                                                            <li>
+                                                                <button class="mc-dropdown-item" aria-labelledby="search-filters-label filterSelectorLabel-00001"><span id="filterSelectorLabel-00001">All Files</span>
+                                                                </button>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                                <div class="search-submit-wrapper" dir="ltr">
+                                                    <div class="search-submit" title="Search" role="button" tabindex="0"><span class="invisible-label">Submit Search</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </nav>
+                    </div>
+                    <div class="main-section">
+                        <div class="row outer-row sidenav-layout">
+                            <nav class="sidenav-wrapper">
+                                <div class="sidenav-container">
+                                    <ul class="off-canvas-accordion vertical menu sidenav" data-accordion-menu="" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu accordion-menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="False" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True" data-mc-side-nav-menu="True">
+                                    </ul>
+                                </div>
+                            </nav>
+                            <div class="body-container">
+                                <div data-mc-content-body="True">
+                                    <p class="page-title"> <span class="mc-variable Primary.Product variable">BlockSim</span> Version <span class="mc-variable Primary.Version4digit variable">2023</span> <span class="mc-variable Primary.Publication variable">Online Help</span></p>
+                                    <div class="nocontent">
+                                        <div class="MCBreadcrumbsBox_0 breadcrumbs" role="navigation" aria-label="Breadcrumbs" data-mc-breadcrumbs-divider=" / " data-mc-breadcrumbs-count="3" data-mc-toc="True"><span class="MCBreadcrumbsPrefix"> </span>
+                                        </div>
+                                    </div>
+                                    <div class="buttons popup-container clearfix topicToolbarProxy mc-component nocontent" style="mc-topic-toolbar-items: Home PreviousTopic NextTopic Back Forward Separator Print;">
+                                        <div class="button-group-container-left">
+                                            <button class="button needs-pie previous-topic-button" title="Navigate previous" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate previous">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <button class="button needs-pie next-topic-button" title="Navigate next" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate next">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <div class="button-separator">
+                                            </div>
+                                            <button class="button needs-pie print-button" title="Print">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Print">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div role="main" id="mc-main-content">
+                                        <div class="wrapper">
+                                            <div class="leftCol">
+                                                <h1><span class="mc-variable System.Title variable">Building RBDs and Fault Trees from XFMEA/RCM++</span>
+                                                </h1>
+                                                <p>You can create RBDs that represent items from analyses performed 
+		 in the current project in <span class="mc-variable Primary.XFMEAProducts variable">XFMEA/RCM++</span> in order to perform 
+		 system maintainability and availability analysis for these items. 
+		 To do this, choose <span style="font-weight: bold;">Home &gt; 
+		 Insert &gt; Build RBDs and FTs from ReliaSoft Application</span>.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/icon_build_diagram_from_rs_app.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <p>The Build RBDs and FTs from ReliaSoft Application window consists 
+		 of two steps. When the window opens, you will see the Options 
+		 step. Specify that you want to use <span class="mc-variable Primary.XFMEAProducts variable">XFMEA/RCM++</span> as the data 
+		 source in the <span style="font-weight: bold;">ReliaSoft Application 
+		 to</span><span style="font-weight: bold;">Build From</span> area.</p>
+                                                <p>In the <span style="font-weight: bold;">Diagram Type</span> 
+		 area:</p>
+                                                <ul style="list-style: disc;">
+                                                    <li>Specify whether you want to represent the imported items' 
+			 reliability-wise relationships using fault trees, RBDs or 
+			 a hybrid of the two. If you choose the <span style="font-weight: bold;">Hybrid</span> 
+			 option, all systems will be imported as RBDs, while FMEA information 
+			 will be imported as fault trees.</li>
+                                                    <li>Choose whether you want the new diagrams to be analytical 
+			 diagrams or simulation diagrams.</li>
+                                                    <li>If you select the <span style="font-weight: bold;">Create 
+			 folders</span> check box in this area, each diagram will be 
+			 added to the current project explorer within its own folder 
+			 under the Fault Trees or RBDs folder. The new folders will 
+			 be arranged hierarchically in the same way as the information 
+			 in the original analysis, thus making their hierarchical relationship 
+			 visually apparent within the current project explorer.</li>
+                                                </ul>
+                                                <p>The reliability information for each branch of the FMRA hierarchy 
+		 is taken from the highest-level item for which reliability is 
+		 specifically defined, rather than inherited. For example, imagine 
+		 that you are importing from the following hierarchy and creating 
+		 fault trees from the information:</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/fmra_hierarchy.png" alt="" title="" style="border: none;" border="0" />
+                                                </p>
+                                                <p>If a URD is assigned to the Automobile item, then only the following 
+		 diagram will be created:</p>
+                                                <p style="text-align: center;"><a class="MCPopupThumbnailLink MCPopupThumbnailHover" href="images/fmra_import1.png" data-mc-popup-alt=""><img class="MCPopupThumbnail img" data-mc-width="818" data-mc-height="389" src="images/fmra_import1_thumb_900_0.png" style="border: none;mc-thumbnail: hover;mc-thumbnail-max-width: 900px;mc-thumbnail-max-height: auto;" alt="" tabindex="" /></a>
+                                                </p>
+                                                <p>If a URD is assigned to the Body Closures item and the Automobile 
+		 item is set to inherit its reliability characteristics from that, 
+		 then the following diagram will be created:</p>
+                                                <p style="text-align: center;"><a class="MCPopupThumbnailLink MCPopupThumbnailHover" href="images/fmra_import2.png" data-mc-popup-alt=""><img class="MCPopupThumbnail img" data-mc-width="818" data-mc-height="389" src="images/fmra_import2_thumb_900_0.png" style="border: none;mc-thumbnail: hover;mc-thumbnail-max-width: 900px;mc-thumbnail-max-height: auto;" alt="" tabindex="" /></a>
+                                                </p>
+                                                <p>If a URD is assigned to the Front Door L.H. item and the Automobile 
+		 and Body Closures items are set to inherit their reliability characteristics, 
+		 then the following diagrams will be created:</p>
+                                                <p style="text-align: center;"><a class="MCPopupThumbnailLink MCPopupThumbnailHover" href="images/fmra_import3a.png" data-mc-popup-alt=""><img class="MCPopupThumbnail img" data-mc-width="818" data-mc-height="389" src="images/fmra_import3a_thumb_900_0.png" style="border: none;mc-thumbnail: hover;mc-thumbnail-max-width: 900px;mc-thumbnail-max-height: auto;" alt="" tabindex="" /></a>
+                                                </p>
+                                                <p style="text-align: center;"><a class="MCPopupThumbnailLink MCPopupThumbnailHover" href="images/fmra_import3b.png" data-mc-popup-alt=""><img class="MCPopupThumbnail img" data-mc-width="818" data-mc-height="389" src="images/fmra_import3b_thumb_900_0.png" style="border: none;mc-thumbnail: hover;mc-thumbnail-max-width: 900px;mc-thumbnail-max-height: auto;" alt="" tabindex="" /></a>
+                                                </p>
+                                                <p>Finally, if all items are set to inherit their reliability characteristics 
+		 and URDs are assigned only to the causes in the FMEA for the Front 
+		 Door L.H. item, then the following diagrams will be created:</p>
+                                                <p style="text-align: center;"><a class="MCPopupThumbnailLink MCPopupThumbnailHover" href="images/fmra_import4a.png" data-mc-popup-alt=""><img class="MCPopupThumbnail img" data-mc-width="818" data-mc-height="390" src="images/fmra_import4a_thumb_900_0.png" style="border: none;mc-thumbnail: hover;mc-thumbnail-max-width: 900px;mc-thumbnail-max-height: auto;" alt="" tabindex="" /></a>
+                                                </p>
+                                                <p style="text-align: center;"><a class="MCPopupThumbnailLink MCPopupThumbnailHover" href="images/fmra_import4b.png" data-mc-popup-alt=""><img class="MCPopupThumbnail img" data-mc-width="818" data-mc-height="390" src="images/fmra_import4b_thumb_900_0.png" style="border: none;mc-thumbnail: hover;mc-thumbnail-max-width: 900px;mc-thumbnail-max-height: auto;" alt="" tabindex="" /></a>
+                                                </p>
+                                                <p style="text-align: center;"><a class="MCPopupThumbnailLink MCPopupThumbnailHover" href="images/fmra_import4c.png" data-mc-popup-alt=""><img class="MCPopupThumbnail img" data-mc-width="818" data-mc-height="665" src="images/fmra_import4c_thumb_900_0.png" style="border: none;mc-thumbnail: hover;mc-thumbnail-max-width: 900px;mc-thumbnail-max-height: auto;" alt="" tabindex="" /></a>
+                                                </p>
+                                                <p>If you are creating RBDs or a hybrid of RBDs and fault trees, 
+		 the <span style="font-weight: bold;">Subdiagram Grouping</span> 
+		 area will be available. The options in this area allow you to 
+		 control which levels of analysis will be represented by subdiagrams. 
+		 For example, consider the final case above, where all system hierarchy 
+		 items are set to inherit their reliability characteristics and 
+		 URDs are assigned only to the causes in the FMEA for the Front 
+		 Door L.H. item.</p>
+                                                <ul style="list-style: disc;">
+                                                    <li>If you are creating RBDs, your choices in the <span style="font-weight: bold;">Subdiagram Grouping</span> area 
+			 will determine how the system and reliability information 
+			 is represented across diagrams, as follows:
+                   <ul style="list-style: disc;"><li>
+				If you select <span style="font-weight: bold;">Create 
+				 system-level diagrams</span>, then a diagram will be created 
+				 for each item in the system hierarchy. The top level (i.e., 
+				 Automobile) diagram will contain a subdiagram block representing 
+				 the next level item (i.e., Body Closures) and so on. The 
+				 diagram representing the lowest level in the system hierarchy 
+				 (i.e., Front Door L.H.) will contain the FMEA information. 
+				 This may be shown as causes or additional levels of subdiagrams 
+				 may be included to represent the function and/or failure, 
+				 depending on your choices for the next two options.</li><li>
+				If you select <span style="font-weight: bold;">Create 
+				 subdiagrams for functions</span>, then the function level 
+				 of the FMEA will be represented by a diagram. Note that 
+				 if you select this check box but do not choose to create 
+				 subdiagrams for items in the system hierarchy, then the 
+				 function diagram will be the top level diagram.</li><li>
+				If you select <span style="font-weight: bold;">Create 
+				 subdiagrams for failures</span>, then the failure level 
+				 of the FMEA will be represented by a diagram. Note that 
+				 if you select this check box but do not choose to create 
+				 subdiagrams for items in the system hierarchy, then the 
+				 failure diagram will be the top level diagram.</li></ul></li>
+                                                </ul>
+                                                <p class="indent-level1">By combining these options, you can control 
+		 the levels that are represented in the RBD(s) created. Bear in 
+		 mind that, as with fault trees, the reliability information for 
+		 each branch of the FMRA hierarchy is taken from the highest-level 
+		 item for which reliability is specifically defined, rather than 
+		 inherited. This is true not only for system hierarchy items, but 
+		 also for FMEA records. For example, if reliability is defined 
+		 for a function, that function will be shown as a block in the 
+		 resulting RBD and no subdiagram will be created for it (i.e., 
+		 any failures and causes assigned to the functions will not be 
+		 imported, as they are not relevant to the reliability).</p>
+                                                <p class="indent-level1">The <span style="font-weight: bold;">Create 
+		 subdiagrams for functions</span> and <span style="font-weight: bold;">Create 
+		 subdiagrams for failures</span> check boxes control only how information 
+		 is organized, not what information is imported. All items with 
+		 reliability information defined will be imported, regardless of 
+		 your selections for these check boxes. For example, consider a 
+		 component with an FMEA that includes three functions, each of 
+		 which has a failure and a cause defined. Its FMRA is shown next.</p>
+                                                <p class="indent-level1" style="text-align: center;">
+                                                    <img src="images/xrr_import_fmra.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <p class="indent-level1">As you can see, the reliability is defined 
+		 at the function level for Function 1, at the failure level for 
+		 Failure 2 and at the cause level for Cause 3. If you imported 
+		 this configuration with both the <span style="font-weight: bold;">Create 
+		 subdiagrams for functions</span> and <span style="font-weight: bold;">Create 
+		 subdiagrams for failures</span> check boxes selected, you would 
+		 get the diagrams shown next.</p>
+                                                <p class="indent-level1" style="text-align: center;"><a class="MCPopupThumbnailLink MCPopupThumbnailHover" href="images/xrr_import_folders.png" data-mc-popup-alt=""><img class="MCPopupThumbnail img" data-mc-width="967" data-mc-height="477" src="images/xrr_import_folders_thumb_900_0.png" style="border: none;mc-thumbnail: hover;mc-thumbnail-max-width: 900px;mc-thumbnail-max-height: auto;" alt="" tabindex="" /></a>
+                                                </p>
+                                                <p class="indent-level1">On the other hand, if you imported the 
+		 same configuration with neither of the two check boxes selected, 
+		 you would get the following diagram:</p>
+                                                <p class="indent-level1" style="text-align: center;">
+                                                    <img src="images/xrr_import_no_folders.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <ul style="list-style: disc;">
+                                                    <li>If you are creating a hybrid of RBDs and fault trees, 
+			 only the <span style="font-weight: bold;">Create subdiagrams 
+			 for functions</span> check box will be available. In this 
+			 case, system-level diagrams are always created. Your selection 
+			 in this area determines whether the fault trees are created 
+			 at the function level or at the failure level.</li>
+                                                </ul>
+                                                <p>When creating either fault trees or RBDs, you can use the <span style="font-weight: bold;">Overridden Items</span> area to import 
+		 items that would normally not be imported.</p>
+                                                <ul style="list-style: disc;">
+                                                    <li>Select the <span style="font-weight: bold;">Import items 
+			 even though overridden by higher level definition</span> check 
+			 box to allow you to import lower-level items even if a higher-level 
+			 item has defined reliability characteristics. Selecting this 
+			 option causes the reliability of the higher-level item(s) 
+			 to be set to inherit from the lower-level item(s) for the 
+			 purposes of the import. The settings will not be changed in 
+			 the original analysis.</li>
+                                                    <li>Select the <span style="font-weight: bold;">Import items 
+			 regardless of reliability policy</span> check box to allow 
+			 you to import items even if they are set to inherit their 
+			 reliability characteristics and no reliability characteristics 
+			 are defined for any item below them. Selecting this option 
+			 can cause empty diagrams to be created.</li>
+                                                </ul>
+                                                <p>Click the <span style="font-weight: bold;">Next</span> button 
+		 to view the Hierarchical Representation step, which displays a 
+		 hierarchical view that corresponds to the diagram(s) that will 
+		 be created. You can select or clear items in this tree to specify 
+		 whether they will be included in the diagram(s). If the tree does 
+		 not correspond to the diagram(s) you have in mind, you can click 
+		 the <span style="font-weight: bold;">Back</span> button to return 
+		 to the Options step and try again. Otherwise, click <span style="font-weight: bold;">OK</span> 
+		 to create the diagram(s).</p>
+                                                <!-- closing leftCol div -->
+                                            </div>
+                                            <div class="rightCol" data-mc-conditions="Primary.online_only">
+                                                <h4>Related Topics and Links</h4>
+                                                <ul>
+                                                    <li style="text-align: left;"><a href="creating_diagrams_from_reliasoft_data.htm">Creating 
+			 Diagrams from ReliaSoft Data</a>
+                                                    </li>
+                                                    <li style="text-align: left;"><a href="building_rbds_from_lambda_predict.htm">Building 
+			 RBDs from Lambda Predict</a>
+                                                    </li>
+                                                    <li style="text-align: left;"><a href="building_effect_fault_trees_from_reliasoft_applications.htm">Building 
+			 Effect Fault Trees from ReliaSoft Applications</a>
+                                                    </li>
+                                                </ul>
+                                                <!-- closing rightCol div -->
+                                            </div>
+                                            <!-- closing wrapper div -->
+                                        </div>
+                                    </div>
+                                    <p class="footer-text"><a href="copyright.htm"><span style="text-decoration: none;">© </span><span class="mc-variable Primary.Year variable">2023</span><span style="text-decoration: none;"> </span><span class="mc-variable Primary.Company variable">Hottinger Bruel &amp; Kjaer Inc.</span><span style="text-decoration: none;"> All rights reserved.</span></a>
+                                    </p>
+                                    <script type="text/javascript">/*<![CDATA[*/$('a[target="_blank"]').attr("rel", "noopener");/*]]>*/</script>
+                                </div>
+                            </div>
+                        </div>
+                    </div><a data-close="true"></a>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>

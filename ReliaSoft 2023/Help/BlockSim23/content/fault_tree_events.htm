@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" class="_Skins_HTML5___Side_Navigation" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../" data-mc-has-content-body="True" data-mc-toc-path="RBDs and Fault Trees|Fault Trees|Fault Tree Events" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic;Default" data-mc-preload-images="false" data-mc-in-preview-mode="false">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><title>Fault Tree Events</title>
+        <script type="text/javascript" async="async" src="" data-consent-src="https://www.googletagmanager.com/gtag/js?id=UA-73405023-4" data-category-consent="cookie_cat_statistic">
+        </script>
+        <link href="../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/foundation.6.2.3.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <style>/*&lt;meta /&gt;*/
+
+.button.previous-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.next-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.separator-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.print-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.needs-pie
+{
+	behavior: url('../Resources/Scripts/PIE-no-motw.htc');
+}
+
+</style>
+        <link href="resources/stylesheets/styles.css" rel="stylesheet" type="text/css" />
+        <script src="../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../Resources/Scripts/purify.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.config.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/foundation.6.2.3_custom.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/plugins.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/MadCapAll.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="https://code.jquery.com/jquery-2.2.4.min.js">
+        </script>
+        <script>/*<![CDATA[*/
+			if (window.location.hostname == 'help.reliasoft.com') {
+			const head = document.getElementsByTagName('head')[0];
+			const script = document.createElement('script');
+			script.type = 'text/javascript';
+			script.src = 'https://policy.app.cookieinformation.com/uc.js';
+			head.appendChild(script);
+			}/*]]>*/
+		</script>
+        <script type="text/javascript">/* <![CDATA[ */
+			window.dataLayer = window.dataLayer || [];
+			function gtag(){dataLayer.push(arguments);}
+			gtag('js', new Date());
+
+			gtag('config', 'UA-73405023-4');
+		/* ]]> */</script>
+        <script type="text/javascript" data-category-consent="cookie_cat_statistic">/* <![CDATA[ */	
+			$(document).ready(function(){
+			/* ----- record search terms with no results ------ */      
+			if($(".total-results").length == 0) {
+			/* not search results page */
+			} else {
+			/* check for any DOM changes in results number */
+			$(".total-results").on('DOMSubtreeModified', function () {
+			var totalResults = $(this).text();
+			/* strip quotes from term string */
+			var searchTerm = $(".query").text().replace(/\"/g, "");
+			/* if results number equals zero, send analytics event */
+			if (totalResults == "0") {
+			gtag('event', 'No results', {
+			'event_category': 'search',
+			'event_label': searchTerm,
+			});
+			}
+			});
+			}
+			});
+		/* ]]> */</script>
+    </head>
+    <body>
+        <div class="foundation-wrap off-canvas-wrapper">
+            <div class="off-canvas-wrapper-inner" data-off-canvas-wrapper="">
+                <aside class="off-canvas position-left" role="navigation" id="offCanvas" data-off-canvas="" data-position="left" data-mc-ignore="true">
+                    <ul class="off-canvas-accordion vertical menu off-canvas-list" data-accordion-menu="" data-mc-back-link="Back" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="True" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True">
+                    </ul>
+                </aside>
+                <div class="off-canvas-content inner-wrap" data-off-canvas-content="">
+                    <div data-sticky-container="" class="title-bar-container">
+                        <nav class="title-bar tab-bar sticky" role="banner" data-sticky="" data-options="marginTop:0" style="width:100%" data-sticky-on="only screen and (max-width: 1279px)" data-mc-ignore="true"><a class="skip-to-content fluid-skip showOnFocus" href="#">Skip To Main Content</a>
+                            <div class="middle title-bar-section outer-row clearfix">
+                                <div class="menu-icon-container relative clearfix">
+                                    <div class="central-account-wrapper">
+                                        <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                            <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                                <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <button class="menu-icon" aria-label="Show Navigation Panel" data-toggle="offCanvas"><span></span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="title-bar-layout outer-row">
+                                <div class="logo-wrapper"><a class="logo" href="current_application_intro.htm" alt="Logo"></a>
+                                </div>
+                                <div class="navigation-wrapper nocontent">
+                                    <ul class="navigation clearfix" role="navigation" data-mc-css-tree-node-has-children="has-children" data-mc-css-sub-menu="sub-menu" data-mc-expand-event="mouseenter" data-mc-top-nav-menu="True" data-mc-max-depth="3" data-mc-include-icon="False" data-mc-include-indicator="False" data-mc-include-children="True" data-mc-include-siblings="True" data-mc-include-parent="True" data-mc-toc="True">
+                                        <li class="placeholder" style="visibility:hidden"><a>placeholder</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="central-account-wrapper">
+                                    <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                        <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                            <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="nav-search-wrapper">
+                                    <div class="nav-search row">
+                                        <form class="search" action="#">
+                                            <div class="search-bar search-bar-container needs-pie">
+                                                <input class="search-field needs-pie" type="search" aria-label="Search Field" placeholder="Search" />
+                                                <div class="search-filter-wrapper"><span class="invisible-label" id="search-filters-label">Filter: </span>
+                                                    <div class="search-filter" aria-haspopup="true" aria-controls="sf-content" aria-expanded="false" aria-label="Search Filter" title="All Files" role="button" tabindex="0">
+                                                    </div>
+                                                    <div class="search-filter-content" id="sf-content">
+                                                        <ul>
+                                                            <li>
+                                                                <button class="mc-dropdown-item" aria-labelledby="search-filters-label filterSelectorLabel-00001"><span id="filterSelectorLabel-00001">All Files</span>
+                                                                </button>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                                <div class="search-submit-wrapper" dir="ltr">
+                                                    <div class="search-submit" title="Search" role="button" tabindex="0"><span class="invisible-label">Submit Search</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </nav>
+                    </div>
+                    <div class="main-section">
+                        <div class="row outer-row sidenav-layout">
+                            <nav class="sidenav-wrapper">
+                                <div class="sidenav-container">
+                                    <ul class="off-canvas-accordion vertical menu sidenav" data-accordion-menu="" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu accordion-menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="False" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True" data-mc-side-nav-menu="True">
+                                    </ul>
+                                </div>
+                            </nav>
+                            <div class="body-container">
+                                <div data-mc-content-body="True">
+                                    <p class="page-title"> <span class="mc-variable Primary.Product variable">BlockSim</span> Version <span class="mc-variable Primary.Version4digit variable">2023</span> <span class="mc-variable Primary.Publication variable">Online Help</span></p>
+                                    <div class="nocontent">
+                                        <div class="MCBreadcrumbsBox_0 breadcrumbs" role="navigation" aria-label="Breadcrumbs" data-mc-breadcrumbs-divider=" / " data-mc-breadcrumbs-count="3" data-mc-toc="True"><span class="MCBreadcrumbsPrefix"> </span>
+                                        </div>
+                                    </div>
+                                    <div class="buttons popup-container clearfix topicToolbarProxy mc-component nocontent" style="mc-topic-toolbar-items: Home PreviousTopic NextTopic Back Forward Separator Print;">
+                                        <div class="button-group-container-left">
+                                            <button class="button needs-pie previous-topic-button" title="Navigate previous" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate previous">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <button class="button needs-pie next-topic-button" title="Navigate next" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate next">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <div class="button-separator">
+                                            </div>
+                                            <button class="button needs-pie print-button" title="Print">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Print">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div role="main" id="mc-main-content">
+                                        <div class="wrapper">
+                                            <div class="leftCol">
+                                                <h1><span class="mc-variable System.Title variable">Fault Tree Events</span>
+                                                </h1>
+                                                <div id="microcontent1">
+                                                    <p>In traditional fault trees, different shapes are used to represent 
+		 different types of events. These shapes convey additional visual 
+		 information for the analysis. However, unlike gates, each type 
+		 of event in a fault tree is treated the same way analytically. 
+		 Thus, BlockSim does not distinguish between event types during 
+		 analysis or simulation; the types are purely informational.</p>
+                                                    <p>In BlockSim, all events can be assigned properties via <a href="universal_reliability_definitions_urds.htm">URDs</a>, 
+		 just like blocks in reliability block diagrams. This is an enhancement 
+		 to traditional fault tree events, which generally include only 
+		 a fixed probability of occurrence and/or a constant failure rate.</p>
+                                                </div>
+                                                <p>BlockSim provides the following event blocks to fit the conventions 
+		 that are followed in most traditional fault trees. It should be 
+		 noted that the analysis method is the same for all events; therefore, 
+		 if you wish to include additional event shapes that are not available, 
+		 you can use the <a href="block_style_settings.htm">Block Style 
+		 window</a> to change the appearance of a block to illustrate a 
+		 different type of event.</p>
+                                                <table class="NoHeading" cellspacing="0" width="900" align="center">
+                                                    <col style="width: 16.148%;" />
+                                                    <col style="width: 21.223%;" />
+                                                    <col style="width: 62.629%;" />
+                                                    <tr class="t1Row">
+                                                        <td class="t1Col">
+                                                            <p style="text-align: center;">
+                                                                <img src="images/block_event_basic.png" alt="" title="" style="border: none;" border="0" />
+                                                            </p>
+                                                        </td>
+                                                        <td class="t2Col">
+                                                            <p>Basic Event</p>
+                                                        </td>
+                                                        <td class="t1Col">
+                                                            <p style="text-align: left;">A basic 
+				 event (or failure event) is identical to a standard block 
+				 in a reliability block diagram. Traditionally, a basic 
+				 event is represented by a circle.</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="t2Row">
+                                                        <td class="t1Col">
+                                                            <p style="text-align: center;">
+                                                                <img src="images/block_event_undeveloped.png" alt="" title="" style="border: none;" border="0" />
+                                                            </p>
+                                                        </td>
+                                                        <td class="t2Col">
+                                                            <p>Undeveloped Event</p>
+                                                        </td>
+                                                        <td class="t1Col">
+                                                            <p style="text-align: left;">The diamond 
+				 representation indicates that the event could have been 
+				 developed further (i.e., expanded into a separate fault 
+				 tree), but that it was chosen not to do so for the analysis.</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="t1Row">
+                                                        <td class="t1Col">
+                                                            <p style="text-align: center;">
+                                                                <img src="images/block_event_trigger.png" alt="" title="" style="border: none;" border="0" />
+                                                            </p>
+                                                        </td>
+                                                        <td class="t2Col">
+                                                            <p>Trigger Event</p>
+                                                        </td>
+                                                        <td class="t1Col">
+                                                            <p style="text-align: left;">A trigger 
+				 event is an event that can be set to occur or not occur 
+				 (i.e., it usually has a fixed probability of 0 or 1). 
+				 It is usually used to turn paths on or off or to make 
+				 paths of a tree functional or non-functional. Furthermore, 
+				 the terms failed house and working house have been used 
+				 to signify probabilities of 0 and 1, respectively. In 
+				 BlockSim, a trigger event has the same properties as a 
+				 basic event. To use the block to turn the path off, select 
+				 the <span style="font-weight: bold;">Set block as failed</span> 
+				 option in the Block Properties window. You can also set 
+				 this option by selecting the block in the diagram and 
+				 choosing <span style="font-weight: bold;">Fault Tree &gt; 
+				 Settings &gt; Set Block as Failed</span>. To use the block 
+				 to turn the path on, make sure no URD is assigned; this 
+				 means that the block cannot fail.</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="t2Row">
+                                                        <td class="t1Col">
+                                                            <p style="text-align: center;">
+                                                                <img src="images/block_event_resultant.png" alt="" title="" style="border: none;" border="0" />
+                                                            </p>
+                                                        </td>
+                                                        <td class="t2Col">
+                                                            <p>Resultant Event</p>
+                                                        </td>
+                                                        <td class="t1Col">
+                                                            <p style="text-align: left;">A resultant 
+				 event is represented by a square and specifies a result 
+				 in a fault tree diagram.</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="t1Row">
+                                                        <td class="t1Col">
+                                                            <p style="text-align: center;">
+                                                                <img src="images/block_event_conditional.png" alt="" title="" style="border: none;" border="0" />
+                                                            </p>
+                                                        </td>
+                                                        <td class="t2Col">
+                                                            <p>Conditional Event</p>
+                                                        </td>
+                                                        <td class="t1Col">
+                                                            <p style="text-align: left;">A conditional 
+				 event is represented by a rounded square and specifies 
+				 a condition in a fault tree diagram (i.e., an event, possibly 
+				 external to the configuration represented by the fault 
+				 tree, that must take place for the gate to succeed). It 
+				 can be applied to any gate. For example, this symbol would 
+				 be appropriate to use for the event that is specified 
+				 in the <span style="font-weight: bold;">Conditional Event</span> 
+				 drop-down list in the Block Properties window for an <a href="inhibit_gates.htm">inhibit gate</a>.</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="t2Row">
+                                                        <td class="t1Col">
+                                                            <p style="text-align: center;">
+                                                                <img src="images/block_subdiagram.png" alt="" title="" style="border: none;" border="0" />
+                                                            </p>
+                                                        </td>
+                                                        <td class="t2Col">
+                                                            <p>Subdiagram</p>
+                                                        </td>
+                                                        <td class="t1Col">
+                                                            <p style="text-align: left;">A block 
+				 that is in the shape of a folder indicates that the block 
+				 represents an existing diagram. Subdiagrams can be used 
+				 in fault trees in the same way they are <a href="subdiagrams.htm">used 
+				 in RBDs</a>.</p>
+                                                        </td>
+                                                    </tr>
+                                                </table>
+                                                <p>&#160;</p>
+                                                <p>All events have the same properties available for configuration, 
+		 with the exception of <a href="dependent_events.htm">dependent 
+		 events</a>. In addition to the <a href="block_properties.htm">common 
+		 block properties</a>, you will need to describe how the event 
+		 behaves. These properties are the same as those available for 
+		 configuring <a href="standard_blocks_and_basic_configurations.htm">standard 
+		 blocks</a> in RBDs except that you cannot define throughput properties, 
+		 as throughput is not calculated in fault trees.</p>
+                                                <p>An event can have only one output event, and no input events 
+		 or gates.</p>
+                                                <!-- closing leftCol div -->
+                                            </div>
+                                            <div class="rightCol" data-mc-conditions="Primary.online_only">
+                                                <h4>Related Topics and Links</h4>
+                                                <ul>
+                                                    <li style="text-align: left;"><a href="fault_trees.htm">Fault 
+			 Trees</a>
+                                                    </li>
+                                                    <li style="text-align: left;"><a href="block_properties.htm">Block 
+			 Properties</a>
+                                                    </li>
+                                                </ul>
+                                                <!-- closing rightCol div -->
+                                            </div>
+                                            <!-- closing wrapper div -->
+                                        </div>
+                                    </div>
+                                    <p class="footer-text"><a href="copyright.htm"><span style="text-decoration: none;">© </span><span class="mc-variable Primary.Year variable">2023</span><span style="text-decoration: none;"> </span><span class="mc-variable Primary.Company variable">Hottinger Bruel &amp; Kjaer Inc.</span><span style="text-decoration: none;"> All rights reserved.</span></a>
+                                    </p>
+                                    <script type="text/javascript">/*<![CDATA[*/$('a[target="_blank"]').attr("rel", "noopener");/*]]>*/</script>
+                                </div>
+                            </div>
+                        </div>
+                    </div><a data-close="true"></a>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>

@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" class="_Skins_HTML5___Side_Navigation" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../" data-mc-has-content-body="True" data-mc-toc-path="Process Flow Simulation Diagrams|PFS Block Types" data-mc-conditions="Primary.PFS" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic;Default" data-mc-preload-images="false" data-mc-in-preview-mode="false">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><title>PFS Subdiagram Blocks</title>
+        <script type="text/javascript" async="async" src="" data-consent-src="https://www.googletagmanager.com/gtag/js?id=UA-73405023-4" data-category-consent="cookie_cat_statistic">
+        </script>
+        <link href="../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/foundation.6.2.3.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <style>/*&lt;meta /&gt;*/
+
+.button.previous-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.next-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.separator-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.print-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.needs-pie
+{
+	behavior: url('../Resources/Scripts/PIE-no-motw.htc');
+}
+
+</style>
+        <link href="resources/stylesheets/styles.css" rel="stylesheet" type="text/css" />
+        <script src="../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../Resources/Scripts/purify.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.config.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/foundation.6.2.3_custom.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/plugins.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/MadCapAll.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="https://code.jquery.com/jquery-2.2.4.min.js">
+        </script>
+        <script>/*<![CDATA[*/
+			if (window.location.hostname == 'help.reliasoft.com') {
+			const head = document.getElementsByTagName('head')[0];
+			const script = document.createElement('script');
+			script.type = 'text/javascript';
+			script.src = 'https://policy.app.cookieinformation.com/uc.js';
+			head.appendChild(script);
+			}/*]]>*/
+		</script>
+        <script type="text/javascript">/* <![CDATA[ */
+			window.dataLayer = window.dataLayer || [];
+			function gtag(){dataLayer.push(arguments);}
+			gtag('js', new Date());
+
+			gtag('config', 'UA-73405023-4');
+		/* ]]> */</script>
+        <script type="text/javascript" data-category-consent="cookie_cat_statistic">/* <![CDATA[ */	
+			$(document).ready(function(){
+			/* ----- record search terms with no results ------ */      
+			if($(".total-results").length == 0) {
+			/* not search results page */
+			} else {
+			/* check for any DOM changes in results number */
+			$(".total-results").on('DOMSubtreeModified', function () {
+			var totalResults = $(this).text();
+			/* strip quotes from term string */
+			var searchTerm = $(".query").text().replace(/\"/g, "");
+			/* if results number equals zero, send analytics event */
+			if (totalResults == "0") {
+			gtag('event', 'No results', {
+			'event_category': 'search',
+			'event_label': searchTerm,
+			});
+			}
+			});
+			}
+			});
+		/* ]]> */</script>
+    </head>
+    <body>
+        <div class="foundation-wrap off-canvas-wrapper">
+            <div class="off-canvas-wrapper-inner" data-off-canvas-wrapper="">
+                <aside class="off-canvas position-left" role="navigation" id="offCanvas" data-off-canvas="" data-position="left" data-mc-ignore="true">
+                    <ul class="off-canvas-accordion vertical menu off-canvas-list" data-accordion-menu="" data-mc-back-link="Back" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="True" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True">
+                    </ul>
+                </aside>
+                <div class="off-canvas-content inner-wrap" data-off-canvas-content="">
+                    <div data-sticky-container="" class="title-bar-container">
+                        <nav class="title-bar tab-bar sticky" role="banner" data-sticky="" data-options="marginTop:0" style="width:100%" data-sticky-on="only screen and (max-width: 1279px)" data-mc-ignore="true"><a class="skip-to-content fluid-skip showOnFocus" href="#">Skip To Main Content</a>
+                            <div class="middle title-bar-section outer-row clearfix">
+                                <div class="menu-icon-container relative clearfix">
+                                    <div class="central-account-wrapper">
+                                        <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                            <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                                <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <button class="menu-icon" aria-label="Show Navigation Panel" data-toggle="offCanvas"><span></span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="title-bar-layout outer-row">
+                                <div class="logo-wrapper"><a class="logo" href="current_application_intro.htm" alt="Logo"></a>
+                                </div>
+                                <div class="navigation-wrapper nocontent">
+                                    <ul class="navigation clearfix" role="navigation" data-mc-css-tree-node-has-children="has-children" data-mc-css-sub-menu="sub-menu" data-mc-expand-event="mouseenter" data-mc-top-nav-menu="True" data-mc-max-depth="3" data-mc-include-icon="False" data-mc-include-indicator="False" data-mc-include-children="True" data-mc-include-siblings="True" data-mc-include-parent="True" data-mc-toc="True">
+                                        <li class="placeholder" style="visibility:hidden"><a>placeholder</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="central-account-wrapper">
+                                    <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                        <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                            <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="nav-search-wrapper">
+                                    <div class="nav-search row">
+                                        <form class="search" action="#">
+                                            <div class="search-bar search-bar-container needs-pie">
+                                                <input class="search-field needs-pie" type="search" aria-label="Search Field" placeholder="Search" />
+                                                <div class="search-filter-wrapper"><span class="invisible-label" id="search-filters-label">Filter: </span>
+                                                    <div class="search-filter" aria-haspopup="true" aria-controls="sf-content" aria-expanded="false" aria-label="Search Filter" title="All Files" role="button" tabindex="0">
+                                                    </div>
+                                                    <div class="search-filter-content" id="sf-content">
+                                                        <ul>
+                                                            <li>
+                                                                <button class="mc-dropdown-item" aria-labelledby="search-filters-label filterSelectorLabel-00001"><span id="filterSelectorLabel-00001">All Files</span>
+                                                                </button>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                                <div class="search-submit-wrapper" dir="ltr">
+                                                    <div class="search-submit" title="Search" role="button" tabindex="0"><span class="invisible-label">Submit Search</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </nav>
+                    </div>
+                    <div class="main-section">
+                        <div class="row outer-row sidenav-layout">
+                            <nav class="sidenav-wrapper">
+                                <div class="sidenav-container">
+                                    <ul class="off-canvas-accordion vertical menu sidenav" data-accordion-menu="" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu accordion-menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="False" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True" data-mc-side-nav-menu="True">
+                                    </ul>
+                                </div>
+                            </nav>
+                            <div class="body-container">
+                                <div data-mc-content-body="True">
+                                    <p class="page-title"> <span class="mc-variable Primary.Product variable">BlockSim</span> Version <span class="mc-variable Primary.Version4digit variable">2023</span> <span class="mc-variable Primary.Publication variable">Online Help</span></p>
+                                    <div class="nocontent">
+                                        <div class="MCBreadcrumbsBox_0 breadcrumbs" role="navigation" aria-label="Breadcrumbs" data-mc-breadcrumbs-divider=" / " data-mc-breadcrumbs-count="3" data-mc-toc="True"><span class="MCBreadcrumbsPrefix"> </span>
+                                        </div>
+                                    </div>
+                                    <div class="buttons popup-container clearfix topicToolbarProxy mc-component nocontent" style="mc-topic-toolbar-items: Home PreviousTopic NextTopic Back Forward Separator Print;">
+                                        <div class="button-group-container-left">
+                                            <button class="button needs-pie previous-topic-button" title="Navigate previous" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate previous">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <button class="button needs-pie next-topic-button" title="Navigate next" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate next">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <div class="button-separator">
+                                            </div>
+                                            <button class="button needs-pie print-button" title="Print">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Print">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div role="main" id="mc-main-content">
+                                        <div class="wrapper">
+                                            <div class="leftCol">
+                                                <h1><span class="mc-variable System.Title variable">PFS Subdiagram Blocks</span>
+                                                </h1>
+                                                <p>In <a href="blocksim_process_flow_simulation_diagrams.htm">process flow simulation diagrams</a>, subdiagram blocks represent 
+		 other PFS diagrams or, starting in Version 2021, simulation RBDs within the project. Using subdiagram 
+		 blocks allows you to maintain separate diagrams for portions of 
+		 a system and to incorporate those diagrams as components of another 
+		 diagram. PFS subdiagram blocks can have multiple inputs of various 
+		 types, and multiple outputs of various types.</p>
+                                                <h2>Subdiagram Assumptions</h2>
+                                                <p>Like any other PFS diagram, a subdiagram begins with one or 
+		 more source blocks and ends with one or more sink blocks. In order 
+		 for throughput allocations to function correctly, some assumptions 
+		 are made and some underlying changes are made to the subdiagram 
+		 at the time of simulation. You will not see these changes within 
+		 the diagram, but values related to them will appear in simulation 
+		 results.</p>
+                                                <p><span style="font-weight: bold;">Flows</span>: The flows exiting 
+		 the source blocks in a linked subdiagram are checked against the 
+		 inputs to the subdiagram block, and the flows exiting the sink 
+		 blocks are checked against the outputs. The flow types are matched 
+		 by name; if a match exists, the source blocks are connected to 
+		 the subdiagram block inputs and the sink blocks are connected 
+		 to the subdiagram block outputs; dummy tank blocks are used in 
+		 these connections, as explained next. In cases where no match 
+		 is found between inputs and source blocks, or between outputs 
+		 and sink blocks, you will see a warning and have the opportunity 
+		 to review the inconsistencies on the Notifications page of the 
+		 control panel. You can cancel the simulation, or you can choose 
+		 to continue with the simulation despite the inconsistencies.</p>
+                                                <p><span style="font-weight: bold;">Dummy tank blocks</span>: For 
+		 each flow type entering the subdiagram, a dummy tank block is 
+		 underlying added at the point of entry, ahead of the affected 
+		 source block(s). Similarly, for each type of output exiting the 
+		 subdiagram, a dummy tank is added at the point of exit, subsequent 
+		 to the affected sink block(s). These dummy tanks enable certain 
+		 types of throughput allocation, as explained in the subdiagram 
+		 block properties below.</p>
+                                                <p><span style="font-weight: bold;">Results</span>: The connected 
+		 source blocks and sink blocks are treated as tanks with a capacity 
+		 of 0; the dummy tank blocks also have a capacity of 0. In the 
+		 simulation results, all of these blocks will appear in the Tank 
+		 Summary worksheet, denoted with an asterisk at the beginning of 
+		 each name. Results are also reported for the connectors that exist 
+		 underlyingly between the dummy tank blocks and the source and 
+		 sink blocks.</p>
+                                                <h2>Subdiagram Block Properties</h2>
+                                                <p class="Note"><span style="font-style: italic;font-weight: bold;">Note:</span> 
+		 Double-clicking a subdiagram block will open the subdiagram that 
+		 the block is based on. Open the Block Properties window for a 
+		 subdiagram block by selecting the block and choosing <span style="font-weight: bold;">Process 
+		 Flow &gt; Properties &gt; Block Properties</span> or pressing 
+		 <span style="font-weight: bold;">CTRL+E</span>. To get a quick 
+		 preview of the subdiagram without actually opening it, select 
+		 the block and either press <span style="font-weight: bold;">SPACE</span> 
+		 or choose <span style="font-weight: bold;">Process Flow &gt; Selection 
+		 &gt; Quick View</span>.</p>
+                                                <p>To configure a subdiagram block, in addition to the <a href="block_properties.htm">common 
+		 block properties</a>, you will need to specify the diagram that 
+		 the subdiagram block represents. You will be prompted for this 
+		 information when you add the subdiagram block. When you are viewing 
+		 or editing the subdiagram properties in the Block Properties window, 
+		 you can change the diagram that it represents by choosing an existing 
+		 diagram from the <span style="font-weight: bold;">Based on diagram</span> 
+		 drop-down list.</p>
+                                                <p class="Note"><span style="font-style: italic;font-weight: bold;">Tip:</span> 
+		 You can drag a PFS diagram from the <a href="project_explorer.htm">current 
+		 project explorer</a> into the current PFS diagram to create a 
+		 subdiagram block based on that diagram.</p>
+                                                <p>In addition, you will need to specify the throughput properties. If the subdiagram block represents a PFS diagram, these are as follows:</p>
+                                                <ul style="list-style: disc;">
+                                                    <li><span style="font-weight: bold;">Throughput</span>
+                                                        <ul style="list-style: disc;">
+                                                            <li><span style="font-weight: bold;">Maximum output</span> 
+				 defines, for each connected path, a maximum amount of 
+				 output that can be sent to the path.</li>
+                                                            <li><span style="font-weight: bold;">Demand allocation 
+				 per input type</span> allows you to specify, for each 
+				 flow type, how input is accepted into the subdiagram block 
+				 and, by extension, into the dummy tank block within the 
+				 subdiagram. This setting applies if there are multiple 
+				 incoming paths of that flow type entering the subdiagram 
+				 and the amount of input that they deliver exceeds the 
+				 subdiagram's capacity as limited by capacities within 
+				 the subdiagram itself or downstream. If all input can 
+				 be handled by the subdiagram, the selection here is ignored. 
+				 To understand the demand allocation types, consider a 
+				 block (rather than a subdiagram, for the sake of simplicity) 
+				 with a capacity of 10 units, receiving inputs A - 5 units, 
+				 B - 3 units and C - 2 units. Now assume that downstream 
+				 issues have limited the block’s capacity to 5 units.
+                        <ul style="list-style: disc;"><li>
+					If <span style="font-weight: bold;">Allocate 
+					 according to connection priorities</span> is selected, 
+					 the input will be allocated according to the priorities 
+					 specified for each connection (i.e., all input will 
+					 be taken from the highest priority connector until 
+					 its capacity is reached, then all input will be taken 
+					 from the next highest priority connector and so on, 
+					 until the subdiagram’s capacity is filled). When this 
+					 option is selected, you will be able to set priorities 
+					 by selecting each connector that carries input to 
+					 the subdiagram block and using the commands at 
+					<span style="font-weight: bold;">Process Flow &gt; Selection 
+					 &gt; Input Priority</span>. The input priority for 
+					 each connector is shown at the end of the connector 
+					 caption. In our example, if path A has the top priority, 
+					 then input will be accepted only from A, because the 
+					 5 units it provides fill the block’s capacity. However, 
+					 if B has the top priority, followed by A, then 3 units 
+					 will be accepted from B and the remaining 2 units 
+					 to fill the block’s capacity will be accepted from 
+					 A.</li><li>
+					If <span style="font-weight: bold;">Weighted 
+					 allocation across paths</span> is selected, the amount 
+					 of input refused when the subdiagram’s capacity is 
+					 filled will be weighted according to the capacity 
+					 of each incoming path. The software calculates the 
+					 total capacity of all paths and then determines the 
+					 percentage of the total capacity represented by each 
+					 path. An equal percentage of each path’s capacity 
+					 will be refused, thereby maintaining the weights of 
+					 the paths. In our example, the block’s capacity has 
+					 decreased by 50%, so 50% of each path’s input will 
+					 be refused. The following amounts will be accepted: 
+					 A – 2.5 units, B – 1.5 units and C - 1 unit.</li><li>
+					If <span style="font-weight: bold;">Allocate 
+					 equal share to all paths</span> is selected, an equal 
+					 amount of input will be refused from each of the paths 
+					 when the subdiagram's capacity is filled. In our example, 
+					 the block’s capacity has decreased by 5 units, so 
+					 5/3 = 1.67 units will be refused from each path. The 
+					 following amounts will be accepted: A – 3.33 units, 
+					 B – 1.33 units and &#160;C – 0.33 units.</li></ul></li>
+                                                            <li><span style="font-weight: bold;">Allocation per 
+				 input type</span> allows you to specify, for each flow 
+				 type, how output is routed from the dummy tank block to 
+				 the source blocks within the subdiagram if there are multiple 
+				 source blocks of that flow type in the subdiagram.
+                        <ul style="list-style: disc;"><li>
+					If <span style="font-weight: bold;">Allocate 
+					 according to connection priorities</span> is selected, 
+					 the output will be allocated according to the priorities 
+					 specified for each connection (i.e., all output will 
+					 go to the highest priority connector until its capacity 
+					 is reached, then all output will go to the next highest 
+					 priority connector and so on). In the case of PFS 
+					 subdiagram blocks, connector priorities are based 
+					 on the block order within the subdiagram. By default, 
+					 this order is based the underlying block ID; you can 
+					 customize the block order and, therefore, the connector 
+					 priorities by choosing <span style="font-weight: bold;">Process 
+					 Flow &gt; Selection &gt; Diagram Actions &gt; Set 
+					 Block Order</span>.</li><li>
+					If <span style="font-weight: bold;">Weighted++</span> 
+					 is selected, the allocation will be weighted according 
+					 to the maximum output specified for each path (in 
+					 the section directly below). The software calculates 
+					 the total capacity of all possible paths and determines 
+					 the percentage of the total capacity represented by 
+					 each path, then sends that percentage of the "stream" 
+					 to each path. Once this allocation is calculated, 
+					 if a particular path is unable to handle what is allocated 
+					 to it due to restrictions downstream, that path will 
+					 &#160;handle only as much throughput as the restriction 
+					 allows. The throughput of the other paths will be 
+					 adjusted using the maximum output for all the throughput 
+					 that is left beyond the restricted path.</li><li>
+					If <span style="font-weight: bold;">Equal++</span> 
+					 is selected, an equal share of output will be allocated 
+					 to each of the paths as long as the equally allocated 
+					 output is equal to or less than the total throughput. 
+					 If the total throughput is greater than what can be 
+					 achieved by equal allocation, then the system will 
+					 allocate as much as possible using equal allocation 
+					 across all the paths, then try to allocate what is 
+					 left equally into the paths that still have capacity 
+					 left. This is repeated until all paths have reached 
+					 maximum capacity or the total throughput has been 
+					 allocated across the paths.</li><li>
+					If <span style="font-weight: bold;">Weighted 
+					 allocation across paths</span> is selected, the allocation 
+					 will be weighted according to the throughput specified 
+					 for each source block. The software calculates the 
+					 total capacity of all possible paths and determines 
+					 the percentage of the total capacity represented by 
+					 each path, then sends that percentage of the "stream" 
+					 to each path. Once this allocation is calculated, 
+					 if a particular path is unable to handle what is allocated 
+					 to it due to restrictions downstream, that path will 
+					 handle only as much throughput as the restriction 
+					 allows. The throughput for the other paths is not 
+					 changed.</li><li>
+					If <span style="font-weight: bold;">Allocate 
+					 equal share to all paths</span> is selected, an equal 
+					 share of output will be allocated to each of the paths. 
+					 If a given path's capacity is reduced, all other paths 
+					 will be reduced accordingly.&#160;For example, in 
+					 extreme cases, this can lead to zero throughput for 
+					 all paths if any one path's flow is reduced to zero.</li></ul></li>
+                                                            <li><![CDATA[
+				]]><b>Demand allocation per 
+				 output type</b> allows 
+				 you to specify, for each flow type, how input is accepted 
+				 from the sink blocks into the dummy tank block within 
+				 the subdiagram if there are multiple sink blocks handling 
+				 that flow type.&#160;<ul style="list-style: disc;"><li>If 
+					 <b>Allocate according to connection priorities</b> 
+					is selected, the input 
+					 will be allocated according to the priorities specified 
+					 for each connection (i.e., all input will be taken 
+					 from the highest priority connector until its capacity 
+					 is reached, then all input will be taken from the 
+					 next highest priority connector and so on, until the 
+					 dummy tank block's capacity is reached, i.e., when 
+					 downstream limits are met). In the case of PFS subdiagram 
+					 blocks, connector priorities are based on the block 
+					 order within the subdiagram. By default, this order 
+					 is based the underlying block ID; you can customize 
+					 the block order and, therefore, the connector priorities 
+					 by choosing <b>Process Flow &gt; Selection &gt; 
+					 Diagram Actions &gt; Set Block Order</b>.</li><li>If 
+					 <b>Weighted allocation across paths</b> 
+					is 
+					 selected, the amount of input refused when the dummy 
+					 tank block's capacity is reached (i.e., when downstream 
+					 limits are met) will be weighted according to the 
+					 capacity of each incoming path. The software calculates 
+					 the total capacity of all paths and then determines 
+					 the percentage of the total capacity represented by 
+					 each path. An equal percentage of each path’s capacity 
+					 will be refused, thereby maintaining the weights of 
+					 the paths.</li><li>If 
+					 <b>Allocate equal share to all paths</b> 
+					is 
+					 selected, an equal amount of input will be refused 
+					 from each of the paths when the dummy tank block's 
+					 capacity is reached (i.e., when downstream limits 
+					 are met).</li></ul></li>
+                                                            <li><span style="font-weight: bold;">Allocation per 
+				 output type</span> allows you to specify, for each flow 
+				 type, how output is routed from the dummy tank block within 
+				 the subdiagram and, by extension, from the subdiagram 
+				 block itself. This setting applies if there are multiple 
+				 outgoing paths of that flow type exiting the subdiagram.
+                        <ul style="list-style: disc;"><li>
+					If <span style="font-weight: bold;">Allocate 
+					 according to connection priorities</span> is selected, 
+					 the output will be allocated according to the priorities 
+					 specified for each connection (i.e., all output go 
+					 to the highest priority connector until its capacity 
+					 is reached, then all output will go to the next highest 
+					 priority connector and so on). When this option is 
+					 selected, you will be able to set priorities by selecting 
+					 each connector that carries output from the subdiagram 
+					 block and using the commands at 
+					<span style="font-weight: bold;">Process 
+					 Flow &gt; Selection &gt; Output Priority</span>. The 
+					 output priority for each connector is shown at the 
+					 beginning of the connector caption.</li><li>
+					If <span style="font-weight: bold;">Weighted++</span> 
+					 is selected, the allocation will be weighted according 
+					 to the maximum output specified for each path (in 
+					 the section directly below). The software calculates 
+					 the total capacity of all possible paths and determines 
+					 the percentage of the total capacity represented by 
+					 each path, then sends that percentage of the "stream" 
+					 to each path. Once this allocation is calculated, 
+					 if a particular path is unable to handle what is allocated 
+					 to it due to restrictions downstream, that path will 
+					 &#160;handle only as much throughput as the restriction 
+					 allows. The throughput of the other paths will be 
+					 adjusted using the maximum output for all the throughput 
+					 that is left beyond the restricted path.</li><li>
+					If <span style="font-weight: bold;">Equal++</span> 
+					 is selected, an equal share of output will be allocated 
+					 to each of the paths as long as the equally allocated 
+					 output is equal to or less than the total throughput. 
+					 If the total throughput is greater than what can be 
+					 achieved by equal allocation, then the system will 
+					 allocate as much as possible using equal allocation 
+					 across all the paths, then try to allocate what is 
+					 left equally into the paths that still have capacity 
+					 left. This is repeated until all paths have reached 
+					 maximum capacity or the total throughput has been 
+					 allocated across the paths.</li><li>
+					If <span style="font-weight: bold;">Weighted 
+					 allocation across paths</span> is selected, the allocation 
+					 will be weighted according to the throughput specified 
+					 for each path exiting the subdiagram. The software 
+					 calculates the total capacity of all possible paths 
+					 and determines the percentage of the total capacity 
+					 represented by each path, then sends that percentage 
+					 of the "stream" to each path. Once this 
+					 allocation is calculated, if a particular path is 
+					 unable to handle what is allocated to it due to restrictions 
+					 downstream, that path will handle only as much throughput 
+					 as the restriction allows. The throughput for the 
+					 other paths is not changed.</li><li>
+					If <span style="font-weight: bold;">Allocate 
+					 equal share to all paths</span> is selected, an equal 
+					 share of output will be allocated to each of the paths. 
+					 If a given path's capacity is reduced, all other paths 
+					 will be reduced accordingly.&#160;For example, in 
+					 extreme cases, this can lead to zero throughput for 
+					 all paths if any one path's flow is reduced to zero.</li></ul></li>
+                                                        </ul>
+                                                    </li>
+                                                </ul>
+                                                <p>If the subdiagram represents a simulation RBD, the subdiagram block is essentially used as a process block in terms of throughput; the throughput properties are as follows:</p>
+                                                <ul style="list-style: disc;">
+                                                    <li><span style="font-weight: bold;">Throughput</span> can 
+			 be used to define a mass balance equation (e.g., 4.032 kg 
+			 H<span style="vertical-align: Sub;">2</span> + 31.998 kg O<span style="vertical-align: Sub;">2</span> = 36.030 kg H<span style="vertical-align: Sub;">2</span>O) 
+			 that will constrain the ratios of fluids entering and exiting 
+			 the subdiagram block, or to combine or break streams in a prescribed 
+			 manner (e.g., 100kg H<span style="vertical-align: Sub;">2</span>O 
+			 input goes to 60kg H<span style="vertical-align: Sub;">2</span>O 
+			 on output A and 40kg H<span style="vertical-align: Sub;">2</span>O 
+			 output B). The ratios defined here constrain both input and 
+			 output; limiting input of one type will reduce the amount 
+			 of any other inputs accepted and, consequently, the amount 
+			 of output. Similarly, if there is decreased capacity in one 
+			 location downstream, the amounts of all outputs and, consequently, 
+			 the amount of inputs accepted by the subdiagram block, will be 
+			 reduced accordingly.
+                   <ul style="list-style: disc;"><li><span style="font-weight: bold;">Units</span> 
+				 allows you to specify the units used for measuring input/output 
+				 (mass) and time. For example, you might measure throughput 
+				 in terms of kilograms per hour.</li><li><span style="font-weight: bold;">Inputs</span> and 
+				 <span style="font-weight: bold;">Outputs</span> define 
+				 the mass coefficients used in the ratios that determine 
+				 how much of each input is accepted and how much of each 
+				 output is sent. The sum of the input coefficients must 
+				 be equal to the sum of the output coefficients.</li><li><span style="font-weight: bold;">Maximum output</span> 
+				 defines, for each connected path, a maximum amount of 
+				 output that can be sent to the path.</li></ul></li>
+                                                </ul>
+                                                <!-- closing leftCol div -->
+                                            </div>
+                                            <div class="rightCol" data-mc-conditions="Primary.online_only">
+                                                <h4>Related Topics and Links</h4>
+                                                <ul>
+                                                    <li style="text-align: left;"><a href="blocksim_process_flow_simulation_diagrams.htm">Process 
+			 Flow Simulation Diagrams</a>
+                                                    </li>
+                                                    <li style="text-align: left;"><a href="block_properties.htm">Block 
+			 Properties</a>
+                                                    </li>
+                                                </ul>
+                                                <!-- closing rightCol div -->
+                                            </div>
+                                            <!-- closing wrapper div -->
+                                        </div>
+                                    </div>
+                                    <p class="footer-text"><a href="copyright.htm"><span style="text-decoration: none;">© </span><span class="mc-variable Primary.Year variable">2023</span><span style="text-decoration: none;"> </span><span class="mc-variable Primary.Company variable">Hottinger Bruel &amp; Kjaer Inc.</span><span style="text-decoration: none;"> All rights reserved.</span></a>
+                                    </p>
+                                    <script type="text/javascript">/*<![CDATA[*/$('a[target="_blank"]').attr("rel", "noopener");/*]]>*/</script>
+                                </div>
+                            </div>
+                        </div>
+                    </div><a data-close="true"></a>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>

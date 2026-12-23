@@ -1,0 +1,896 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" class="_Skins_HTML5___Side_Navigation" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../" data-mc-has-content-body="True" data-mc-toc-path="Simulation Diagrams|Available Results" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic;Default" data-mc-preload-images="false" data-mc-in-preview-mode="false">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><title>Simulation Plots</title>
+        <script type="text/javascript" async="async" src="" data-consent-src="https://www.googletagmanager.com/gtag/js?id=UA-73405023-4" data-category-consent="cookie_cat_statistic">
+        </script>
+        <link href="../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/foundation.6.2.3.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <style>/*&lt;meta /&gt;*/
+
+.button.previous-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.next-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.separator-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.print-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.needs-pie
+{
+	behavior: url('../Resources/Scripts/PIE-no-motw.htc');
+}
+
+</style>
+        <link href="resources/stylesheets/styles.css" rel="stylesheet" type="text/css" />
+        <script src="../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../Resources/Scripts/purify.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.config.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/foundation.6.2.3_custom.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/plugins.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/MadCapAll.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="https://code.jquery.com/jquery-2.2.4.min.js">
+        </script>
+        <script>/*<![CDATA[*/
+			if (window.location.hostname == 'help.reliasoft.com') {
+			const head = document.getElementsByTagName('head')[0];
+			const script = document.createElement('script');
+			script.type = 'text/javascript';
+			script.src = 'https://policy.app.cookieinformation.com/uc.js';
+			head.appendChild(script);
+			}/*]]>*/
+		</script>
+        <script type="text/javascript">/* <![CDATA[ */
+			window.dataLayer = window.dataLayer || [];
+			function gtag(){dataLayer.push(arguments);}
+			gtag('js', new Date());
+
+			gtag('config', 'UA-73405023-4');
+		/* ]]> */</script>
+        <script type="text/javascript" data-category-consent="cookie_cat_statistic">/* <![CDATA[ */	
+			$(document).ready(function(){
+			/* ----- record search terms with no results ------ */      
+			if($(".total-results").length == 0) {
+			/* not search results page */
+			} else {
+			/* check for any DOM changes in results number */
+			$(".total-results").on('DOMSubtreeModified', function () {
+			var totalResults = $(this).text();
+			/* strip quotes from term string */
+			var searchTerm = $(".query").text().replace(/\"/g, "");
+			/* if results number equals zero, send analytics event */
+			if (totalResults == "0") {
+			gtag('event', 'No results', {
+			'event_category': 'search',
+			'event_label': searchTerm,
+			});
+			}
+			});
+			}
+			});
+		/* ]]> */</script>
+    </head>
+    <body>
+        <div class="foundation-wrap off-canvas-wrapper">
+            <div class="off-canvas-wrapper-inner" data-off-canvas-wrapper="">
+                <aside class="off-canvas position-left" role="navigation" id="offCanvas" data-off-canvas="" data-position="left" data-mc-ignore="true">
+                    <ul class="off-canvas-accordion vertical menu off-canvas-list" data-accordion-menu="" data-mc-back-link="Back" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="True" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True">
+                    </ul>
+                </aside>
+                <div class="off-canvas-content inner-wrap" data-off-canvas-content="">
+                    <div data-sticky-container="" class="title-bar-container">
+                        <nav class="title-bar tab-bar sticky" role="banner" data-sticky="" data-options="marginTop:0" style="width:100%" data-sticky-on="only screen and (max-width: 1279px)" data-mc-ignore="true"><a class="skip-to-content fluid-skip showOnFocus" href="#">Skip To Main Content</a>
+                            <div class="middle title-bar-section outer-row clearfix">
+                                <div class="menu-icon-container relative clearfix">
+                                    <div class="central-account-wrapper">
+                                        <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                            <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                                <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <button class="menu-icon" aria-label="Show Navigation Panel" data-toggle="offCanvas"><span></span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="title-bar-layout outer-row">
+                                <div class="logo-wrapper"><a class="logo" href="current_application_intro.htm" alt="Logo"></a>
+                                </div>
+                                <div class="navigation-wrapper nocontent">
+                                    <ul class="navigation clearfix" role="navigation" data-mc-css-tree-node-has-children="has-children" data-mc-css-sub-menu="sub-menu" data-mc-expand-event="mouseenter" data-mc-top-nav-menu="True" data-mc-max-depth="3" data-mc-include-icon="False" data-mc-include-indicator="False" data-mc-include-children="True" data-mc-include-siblings="True" data-mc-include-parent="True" data-mc-toc="True">
+                                        <li class="placeholder" style="visibility:hidden"><a>placeholder</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="central-account-wrapper">
+                                    <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                        <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                            <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="nav-search-wrapper">
+                                    <div class="nav-search row">
+                                        <form class="search" action="#">
+                                            <div class="search-bar search-bar-container needs-pie">
+                                                <input class="search-field needs-pie" type="search" aria-label="Search Field" placeholder="Search" />
+                                                <div class="search-filter-wrapper"><span class="invisible-label" id="search-filters-label">Filter: </span>
+                                                    <div class="search-filter" aria-haspopup="true" aria-controls="sf-content" aria-expanded="false" aria-label="Search Filter" title="All Files" role="button" tabindex="0">
+                                                    </div>
+                                                    <div class="search-filter-content" id="sf-content">
+                                                        <ul>
+                                                            <li>
+                                                                <button class="mc-dropdown-item" aria-labelledby="search-filters-label filterSelectorLabel-00001"><span id="filterSelectorLabel-00001">All Files</span>
+                                                                </button>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                                <div class="search-submit-wrapper" dir="ltr">
+                                                    <div class="search-submit" title="Search" role="button" tabindex="0"><span class="invisible-label">Submit Search</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </nav>
+                    </div>
+                    <div class="main-section">
+                        <div class="row outer-row sidenav-layout">
+                            <nav class="sidenav-wrapper">
+                                <div class="sidenav-container">
+                                    <ul class="off-canvas-accordion vertical menu sidenav" data-accordion-menu="" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu accordion-menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="False" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True" data-mc-side-nav-menu="True">
+                                    </ul>
+                                </div>
+                            </nav>
+                            <div class="body-container">
+                                <div data-mc-content-body="True">
+                                    <p class="page-title"> <span class="mc-variable Primary.Product variable">BlockSim</span> Version <span class="mc-variable Primary.Version4digit variable">2023</span> <span class="mc-variable Primary.Publication variable">Online Help</span></p>
+                                    <div class="nocontent">
+                                        <div class="MCBreadcrumbsBox_0 breadcrumbs" role="navigation" aria-label="Breadcrumbs" data-mc-breadcrumbs-divider=" / " data-mc-breadcrumbs-count="3" data-mc-toc="True"><span class="MCBreadcrumbsPrefix"> </span>
+                                        </div>
+                                    </div>
+                                    <div class="buttons popup-container clearfix topicToolbarProxy mc-component nocontent" style="mc-topic-toolbar-items: Home PreviousTopic NextTopic Back Forward Separator Print;">
+                                        <div class="button-group-container-left">
+                                            <button class="button needs-pie previous-topic-button" title="Navigate previous" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate previous">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <button class="button needs-pie next-topic-button" title="Navigate next" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate next">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <div class="button-separator">
+                                            </div>
+                                            <button class="button needs-pie print-button" title="Print">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Print">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div role="main" id="mc-main-content">
+                                        <div class="wrapper">
+                                            <div class="leftCol">
+                                                <h1><span class="mc-variable System.Title variable">Simulation Plots</span>
+                                                </h1>
+                                                <p>Plots can be created and viewed by clicking the <span style="font-weight: bold;">Plot</span> 
+		 icon located on the Simulation page of the control panel for each 
+		 diagram.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/icon_plot.png" alt="" title="" style="border: none;" border="0" />
+                                                </p>
+                                                <p>If you click the <span style="font-weight: bold;">Plot</span> 
+		 icon before the diagram has been simulated, you will be prompted 
+		 to simulate the diagram and then the data will be plotted in the 
+		 plot sheet. (Note that the <span style="font-weight: bold;">Plot</span> 
+		 icon on the Plot sheet control panel refreshes the plot. If data 
+		 or settings have been changed since the diagram was last simulated, 
+		 you must resimulate the data before refreshing the plot.)</p>
+                                                <p class="Note"><span style="font-style: italic;font-weight: bold;">Tip:</span> 
+		 If you have <a href="maintainability_availability_simulation_window.htm#excluded_tasks">excluded 
+		 any task types from the simulation</a>, an "Excluded Tasks" 
+		 label will appear above the legend. To determine the excluded 
+		 task types, return to the Maintainability/Availability Simulation 
+		 window.</p>
+                                                <p>You can add additional plot sheets to the diagram by right-clicking 
+		 the sheet index tabs at the bottom of the window and choosing 
+		 <span style="font-weight: bold;">Insert Simulation Plot</span> 
+		 on the shortcut menu. You can delete a plot sheet from the diagram 
+		 by selecting the plot sheet, right-clicking and choosing <span style="font-weight: bold;">Delete Plot</span>.</p>
+                                                <p>The plots available for simulation diagrams fall into five types:</p>
+                                                <p><a targets="t1" style="font-weight: bold;" href="#" class="MCToggler MCTogglerHead MCTogglerHotSpot MCToggler_Open toggler MCTogglerHotSpot_ MCHotSpotImage" data-mc-targets="t1"><img class="MCToggler_Image_Icon" src="../Skins/Default/Stylesheets/Images/transparent.gif" height="13" width="16" alt="Closed" data-mc-alt2="Open" />System 
+		 Plots</a>
+                                                </p>
+                                                <div style="display: none;" data-mc-target-name="t1">
+                                                    <p style="font-weight: normal;">System plots display information 
+			 about the entire system. These plots are available for all 
+			 simulation diagrams.</p>
+                                                    <ul style="list-style: disc;">
+                                                        <li><span style="font-weight: bold;">Point Availability</span> 
+				 shows the system's point availability over time. The point 
+				 availability is the probability that a system (or component) 
+				 will be operational (up and running) at any random time, 
+				 t. Note that unlike reliability plots for analytical systems, 
+				 the point availability measure incorporates maintainability 
+				 information.</li>
+                                                        <li><span style="font-weight: bold;">Point Reliability</span> 
+				 shows the system's point reliability over time. The point 
+				 reliability is the probability that the system has not 
+				 failed by time t. This is similar to point availability 
+				 with the major exception that it looks only at the probability 
+				 that the system did not have a single failure. Other (non-failure) 
+				 downing events are ignored. It is very important to note 
+				 that this value is not always the same as the reliability 
+				 computed using the analytical methods, depending on the 
+				 redundancy present. The reason that it may differ is best 
+				 explained by the following scenario:Assume two units in parallel. 
+				 The analytical system reliability, which does not account 
+				 for repairs, is the probability that both units fail. 
+				 In this case, when one unit goes down, it does not get 
+				 repaired and the system fails after the second unit fails. 
+				 In the case of repairs, however, it is possible for one 
+				 of the two units to fail and get repaired before the second 
+				 unit fails. Thus, when the second unit fails, the system 
+				 will still be up due to the fact that the first unit was 
+				 repaired.</li>
+                                                        <li><span style="font-weight: bold;">Both Point A &amp; 
+				 R</span> shows the system's point availability over time 
+				 and the system's point reliability over time on the same 
+				 plot.</li>
+                                                        <li><span style="font-weight: bold;">Cost</span> shows 
+				 the system's cost over time. If there are costs associated 
+				 with crews and with spare part pools, these are also displayed.&#160;You 
+				 can select the <span style="font-weight: bold;">Show Intervals</span> 
+				 check box on the control panel to also display the cost 
+				 during each interval; the interval length is based on 
+				 the value entered in the <span style="font-weight: bold;">Point 
+				 Results Every</span> field in the Maintainability/Availability 
+				 Simulation window.</li>
+                                                        <li><span style="font-weight: bold;">Mean Availability</span> 
+				 shows the system's mean availability over time, which 
+				 is the proportion of time during a mission or time period 
+				 that the system is available for use. You can select the 
+				 <span style="font-weight: bold;">Show Intervals</span> 
+				 check box on the control panel to also display the mean 
+				 availability during each interval; the interval length 
+				 is based on the value entered in the <span style="font-weight: bold;">Point 
+				 Results Every</span> field in the Maintainability/Availability 
+				 Simulation window.</li>
+                                                        <li><span style="font-weight: bold;">System Failures</span> 
+				 shows the system's failures over time.&#160;You can select 
+				 the <span style="font-weight: bold;">Show Intervals</span> 
+				 check box on the control panel to also display the system 
+				 failures during each interval; the interval length is 
+				 based on the value entered in the <span style="font-weight: bold;">Point 
+				 Results Every</span> field in the Maintainability/Availability 
+				 Simulation window.</li>
+                                                        <li><span style="font-weight: bold;">Throughput</span> 
+				 shows the total number of units processed/produced by 
+				 the system over time.&#160;You can select the <span style="font-weight: bold;">Show 
+				 Intervals</span> check box on the control panel to display 
+				 the throughput during each interval; the interval length 
+				 is based on the value entered in the <span style="font-weight: bold;">Point 
+				 Results Every</span> field in the Maintainability/Availability 
+				 Simulation window.</li>
+                                                        <li><span style="font-weight: bold;">System Up/Down</span> 
+				 shows the system's uptimes and downtimes over the course 
+				 of the simulation. Please note that System Up/Down Plots 
+				 are designed for only one simulation (i.e., <span style="font-weight: bold;">1</span> 
+				 must be entered for the <span style="font-weight: bold;">Number 
+				 of Simulations</span> in the Maintainability/Availability 
+				 Simulation window). If you run multiple simulations, the 
+				 plot shows the results for the last simulation only.</li>
+                                                        <li><span style="font-weight: bold;">Block Up/Down</span> 
+				 shows each block's uptimes and downtimes over the course 
+				 of the simulation. Please note that Block Up/Down Plots 
+				 are designed for only one simulation (i.e., <span style="font-weight: bold;">1</span> 
+				 must be entered for the <span style="font-weight: bold;">Number 
+				 of Simulations</span> in the Maintainability/Availability 
+				 Simulation window). If you run multiple simulations, the 
+				 plot shows the results for the last simulation only. You 
+				 can specify which blocks to include in the plot by using 
+				 the <span style="font-weight: bold;">Available Blocks</span> 
+				 area of the control panel. If your diagram contains subdiagrams 
+				 and you have selected the <span style="font-weight: bold;">Report 
+				 subdiagram results</span> check box on the <a href="simulation_diagram_control_panel.htm#Control_Panel_Analysis_Settings_Page">Analysis 
+				 Settings page</a> of the diagram control panel, you can 
+				 also get results at the subdiagram level. In this case, 
+				 you can select or clear the check box for an item with 
+				 children to change the setting for just the item; you 
+				 can double-click the item itself to select or clear the 
+				 check boxes for the item and all of its children.<br /><br />				You can sort the list by clicking the <span style="font-weight: bold;">Sort 
+				 List</span> icon to open the <a href="sort_list_window.htm">Sort 
+				 List window</a>.</li>
+                                                    </ul>
+                                                    <p style="text-align: center;">
+                                                        <img src="images/icon_sort.png" alt="" style="border: none;" border="0" />
+                                                    </p>
+                                                    <p class="indent-level1">The order of the blocks in the plot 
+			 corresponds directly to the list order.</p>
+                                                </div>
+                                                <p><a targets="t2" style="font-weight: bold;" href="#" class="MCToggler MCTogglerHead MCTogglerHotSpot MCToggler_Open toggler MCTogglerHotSpot_ MCHotSpotImage" data-mc-targets="t2"><img class="MCToggler_Image_Icon" src="../Skins/Default/Stylesheets/Images/transparent.gif" height="13" width="16" alt="Closed" data-mc-alt2="Open" />Metrics 
+		 Plots</a>
+                                                </p>
+                                                <div style="display: none;" data-mc-target-name="t2">
+                                                    <p style="font-weight: normal;">Metrics plots display information 
+			 about the contributions that individual blocks make to failure 
+			 and downing events for the entire system. These plots are 
+			 available for all simulation diagrams.</p>
+                                                    <p style="font-weight: normal;">For the bar charts (i.e., not 
+			 the tableau plots), to specify which blocks to include in 
+			 the plot, you can:</p>
+                                                    <ul style="list-style: disc;">
+                                                        <li>Click <span style="font-weight: bold;">Select Blocks 
+				 by Value</span> to specify the number of blocks to show 
+				 in the plot. You can choose to show the blocks with the 
+				 largest values or the smallest values.<br /><br />				OR</li>
+                                                        <li>Manually select blocks 
+				 in the <span style="font-weight: bold;">Available Blocks</span> 
+				 area of the control panel. If your diagram contains subdiagrams 
+				 and you have selected the <span style="font-weight: bold;">Report 
+				 subdiagram results</span> check box on the Analysis Settings 
+				 page of the diagram control panel, you can also get results 
+				 at the subdiagram level. In this case, you can select 
+				 or clear the check box for an item with children to change 
+				 the setting for just the item; you can double-click the 
+				 item itself to select or clear the check boxes for the 
+				 item and all of its children.</li>
+                                                    </ul>
+                                                    <p class="indent-level1">You can sort the list by clicking 
+			 the <span style="font-weight: bold;">Sort List</span> icon 
+			 to open the <a href="sort_list_window.htm">Sort List window</a>.</p>
+                                                    <p style="text-align: center;">
+                                                        <img src="images/icon_sort.png" alt="" style="border: none;" border="0" />
+                                                    </p>
+                                                    <p class="indent-level1">Bar charts are always displayed in 
+			 descending order of value. The list order will not affect 
+			 this, except in cases where bars have equal values.</p>
+                                                    <p class="Note-indent1"><span style="font-style: italic;font-weight: bold;">Tip:</span> 
+			 When you point to the <span style="font-weight: bold;">Sort 
+			 List</span> icon, a tooltip will appear that shows the current 
+			 selections in the Sort List window.&#160;</p>
+                                                    <p>Metrics plots include:</p>
+                                                    <ul style="list-style: disc;">
+                                                        <li><span style="font-weight: bold;">RS FCI</span> shows 
+				 the ReliaSoft Failure Criticality Index and the availability 
+				 for each block. RS FCI is a relative index showing the 
+				 percentage of times that a failure of the block caused 
+				 a system failure (i.e., the number of system failures 
+				 caused by the block divided by the total number of system 
+				 failures). Note that this relates only to failures; it 
+				 does not include every event that could bring the system 
+				 down (such as routine maintenance). Bar size indicates 
+				 RS FCI; bar color indicates availability, as shown in 
+				 the legend. Point to a bar to view the block's name, availability 
+				 and RS FCI.</li>
+                                                        <li><span style="font-weight: bold;">RS FCI Tableau</span> 
+				 shows the ReliaSoft Failure Criticality Index in tableau 
+				 format, along with each block's availability. The block 
+				 name appears on each section of the plot. The largest 
+				 sections represent the blocks with the highest RS FCI 
+				 value. Section color indicates availability, as shown 
+				 in the legend. Point to a plot section to view the block's 
+				 name, availability and RS FCI.</li>
+                                                        <li><span style="font-weight: bold;">RS DECI</span> 
+				 shows the ReliaSoft Downing Event Criticality Index and 
+				 the availability for each block. RS DECI is a relative 
+				 index showing the percentage of times that a downing event 
+				 of the block caused the system to go down (i.e., the number 
+				 of system downing events caused by the block divided by 
+				 the total number of system downing events). Bar size indicates 
+				 RS DECI; bar color indicates availability, as shown in 
+				 the legend. Point to a bar to view the block's name, availability 
+				 and RS DECI.</li>
+                                                        <li><span style="font-weight: bold;">RS DECI Tableau</span> 
+				 shows the ReliaSoft Downing Event Criticality Index for 
+				 each block in tableau format, along with each block's 
+				 availability. The block name appears on each section of 
+				 the plot. The largest sections represent the blocks with 
+				 the highest RS DECI value. Section color indicates availability, 
+				 as shown in the legend. Point to a plot section to view 
+				 the block's name, availability and RS DECI.</li>
+                                                        <li><span style="font-weight: bold;">RS DTCI</span> 
+				 shows the ReliaSoft Downtime Criticality Index and the 
+				 availability for each block. RS DTCI is a relative index 
+				 showing the contribution of each block to the system's 
+				 downtime (i.e., the system downtime caused by a particular 
+				 block divided by the total system downtime). Bar size 
+				 indicates RS DTCI; bar color indicates availability, as 
+				 shown in the legend. Point to a bar to view the block's 
+				 name, availability and RS DTCI.</li>
+                                                        <li><span style="font-weight: bold;">RS DTCI Tableau</span> 
+				 shows the ReliaSoft Downtime Criticality Index for each 
+				 block in tableau format, along with each block's availability. 
+				 The block name appears on each section of the plot. The 
+				 largest sections represent the blocks with the highest 
+				 RS DTCI value. Section color indicates availability, as 
+				 shown in the legend. Point to a plot section to view the 
+				 block's name, availability and RS DTCI.</li>
+                                                    </ul>
+                                                </div>
+                                                <p><a targets="t3" style="font-weight: bold;" href="#" class="MCToggler MCTogglerHead MCTogglerHotSpot MCToggler_Open toggler MCTogglerHotSpot_ MCHotSpotImage" data-mc-targets="t3"><img class="MCToggler_Image_Icon" src="../Skins/Default/Stylesheets/Images/transparent.gif" height="13" width="16" alt="Closed" data-mc-alt2="Open" />Blocks 
+		 Plots</a>
+                                                </p>
+                                                <div style="display: none;" data-mc-target-name="t3">
+                                                    <p style="font-weight: normal;"><span><span style="font-weight: normal;">Blocks 
+			 plots display information about the individual blocks that 
+			 make up the system. These plots are available for all simulation 
+			 diagrams.</span></span>
+                                                    </p>
+                                                    <p>To specify which blocks to include in the plot, you can:</p>
+                                                    <ul style="list-style: disc;">
+                                                        <li>Click <span style="font-weight: bold;">Select 
+				 Blocks by Value</span> to specify the number of blocks 
+				 to show in the plot. You can choose to show the blocks 
+				 with the largest values or the smallest values.<br /><br />				OR</li>
+                                                        <li>Manually select blocks 
+				 in the <span style="font-weight: bold;">Available Blocks</span> 
+				 area of the control panel. If your diagram contains subdiagrams 
+				 and you have selected the <span style="font-weight: bold;">Report 
+				 subdiagram results</span> check box on the Analysis Settings 
+				 page of the diagram control panel, you can also get results 
+				 at the subdiagram level. In this case, you can select 
+				 or clear the check box for an item with children to change 
+				 the setting for just the item; you can double-click the 
+				 item itself to select or clear the check boxes for the 
+				 item and all of its children.</li>
+                                                    </ul>
+                                                    <p class="indent-level1">You can sort the list by clicking 
+			 the <span style="font-weight: bold;">Sort List</span> icon 
+			 to open the <a href="sort_list_window.htm">Sort List window</a>.</p>
+                                                    <p style="text-align: center;">
+                                                        <img src="images/icon_sort.png" alt="" style="border: none;" border="0" />
+                                                    </p>
+                                                    <p class="indent-level1">Bar charts are always displayed in 
+			 descending order of value. The list order will not affect 
+			 this, except in cases where bars have equal values.</p>
+                                                    <p class="Note-indent1"><span style="font-style: italic;font-weight: bold;">Tip:</span> 
+			 When you point to the <span style="font-weight: bold;">Sort 
+			 List</span> icon, a tooltip will appear that shows the current 
+			 selections in the Sort List window.</p>
+                                                    <p>Note that if your simulation does not include throughput 
+			 then no information will be displayed for those plots.</p>
+                                                    <p>Blocks plots include:</p>
+                                                    <ul style="list-style: disc;">
+                                                        <li><span style="font-weight: bold;">Block Availability</span> 
+				 shows the percent of time that each block is available 
+				 during the simulation, indicated by bar size, and each 
+				 block's RS DECI value, indicated by the colors shown in 
+				 the legend. Point to a bar to view the block's name, RS 
+				 DECI value and availability percentage.</li>
+                                                        <li><span style="font-weight: bold;">Block Costs</span> 
+				 shows the cost of each block during the simulation, indicated 
+				 by bar size, and each block's RS DECI value, indicated 
+				 by the colors shown in the legend. Point to a bar to view 
+				 the block's name, RS DECI value and total costs.</li>
+                                                        <li><span style="font-weight: bold;">Block Downtime</span> 
+				 shows the amount of time each block is down during the 
+				 simulation, indicated by bar size, and each block's RS 
+				 DECI value, indicated by the colors shown in the legend. 
+				 Point to a bar to view the block's name, RS DECI value 
+				 and total downtime.</li>
+                                                        <li><span style="font-weight: bold;">Block Expected 
+				 Failures</span> shows the expected number of failures 
+				 for each block during the simulation, indicated by bar 
+				 size, and each block's RS FCI value, indicated by the 
+				 colors shown in the legend. Point to a bar to view the 
+				 block's name, RS FCI value and expected number of failures.</li>
+                                                        <li><span style="font-weight: bold;">Block Expected 
+				 Downing Events</span> shows the expected number of downing 
+				 events for each block during the simulation, indicated 
+				 by bar size, and each block's RS DECI value, indicated 
+				 by the colors shown in the legend. Point to a bar to view 
+				 the block's name, RS DECI value and expected number of 
+				 downing events.</li>
+                                                        <li><span style="font-weight: bold;">Block Throughput</span> 
+				 shows the total number of units processed/produced by 
+				 each block during the simulation time, indicated by bar 
+				 size, and each block's utilization percentage, indicated 
+				 by the colors shown in the legend. Point to a bar to view 
+				 the block's name, utilization percentage and throughput 
+				 values.</li>
+                                                        <li><span style="font-weight: bold;">Block Excess Capacity</span> 
+				 shows the additional number of units each block could 
+				 have processed/produced during the simulation, indicated 
+				 by bar size, and each block's utilization percentage, 
+				 indicated by the colors shown in the legend. Point to 
+				 a bar to view the block's name, utilization percentage 
+				 and excess capacity values.</li>
+                                                        <li><span style="font-weight: bold;">Block Backlog</span> 
+				 shows the total number of units that were backlogged (i.e., 
+				 waiting to be processed) for each block at the end of 
+				 the simulation time, indicated by bar size, and each block's 
+				 utilization percentage, indicated by the colors shown 
+				 in the legend. Point to a bar to view the block's name, 
+				 utilization percentage and backlog values.</li>
+                                                        <li><span style="font-weight: bold;">Block Backlog Processed</span> 
+				 shows the total number of units that were backlogged but 
+				 eventually processed by each block during the simulation 
+				 time, indicated by bar size, and each block's utilization 
+				 percentage, indicated by the colors shown in the legend. 
+				 Point to a bar to view the block's name, utilization percentage 
+				 and backlog processed values.</li>
+                                                        <li><span style="font-weight: bold;">Block Bubble Plot</span> 
+				 allows you to specify three result types to be plotted 
+				 against each other for each block. Select one result type 
+				 for the x-axis and one result type for the y-axis. Select 
+				 a third result type that will dictate the size of the 
+				 scatter point for each block; the radius of the point 
+				 will be proportional to the size of the result value. 
+				 You can use the slider bar at the bottom of the <span style="font-weight: bold;">Available Results</span> area 
+				 on the control panel to set the maximum point size. Point 
+				 to a data point to view the three selected metrics for 
+				 the block.</li>
+                                                    </ul>
+                                                    <p class="indent-level1"><a targets="t4" href="#" class="MCToggler MCTogglerHead MCTogglerHotSpot MCToggler_Open toggler MCTogglerHotSpot_ MCHotSpotImage" data-mc-targets="t4"><img class="MCToggler_Image_Icon" src="../Skins/Default/Stylesheets/Images/transparent.gif" height="13" width="16" alt="Closed" data-mc-alt2="Open" />&#160;The 
+			 following result types are available for use in the plot.</a>
+                                                    </p>
+                                                    <div style="display: none;" data-mc-target-name="t4">
+                                                        <ol style="list-style: disc;">
+                                                            <ul style="list-style: disc;">
+                                                                <li><span style="font-weight: bold;">Uptime</span>: 
+						 The total amount of time that the block was up 
+						 (i.e., operational) during the simulation.</li>
+                                                                <li><span style="font-weight: bold;">Downtime</span>: 
+						 The total amount of time that the block was down 
+						 (i.e., not operational) during the simulation.</li>
+                                                                <li><span style="font-weight: bold;">Active 
+						 Downtime</span>: For contained standby blocks, 
+						 the amount of time that the block was down while 
+						 in an active state during the simulation.</li>
+                                                                <li><span style="font-weight: bold;">Quiescent 
+						 Downtime</span>: For contained standby blocks, 
+						 the amount of time that the block was down while 
+						 in a quiescent (i.e., standby) state during the 
+						 simulation.</li>
+                                                                <li><span style="font-weight: bold;">Mean Downtime 
+						 per Event</span>: The mean duration of downtime 
+						 events for the block during the simulation.</li>
+                                                                <li><span style="font-weight: bold;">RS DECI</span>: 
+						 The ReliaSoft Downing Event Criticality Index 
+						 for the block. This is a relative index showing 
+						 the percentage of times that a downing event of 
+						 the block caused the system to go down (i.e., 
+						 the number of system downing events caused by 
+						 the block divided by the total number of system 
+						 downing events).</li>
+                                                                <li><span style="font-weight: bold;">MTBDE</span>: 
+						 The mean time between downing events for the block 
+						 during the simulation.</li>
+                                                                <li><span style="font-weight: bold;">RS FCI</span>: 
+						 The ReliaSoft Failure Criticality Index for the 
+						 block. This is a relative index showing the percentage 
+						 of times that a failure of the block caused a 
+						 system failure (i.e., the number of system failures 
+						 caused by the block divided by the total number 
+						 of system failures). Note that this relates only 
+						 to failures; it does not include every event that 
+						 could bring the system down (such as routine maintenance).</li>
+                                                                <li><span style="font-weight: bold;">MTBF</span>: 
+						 The mean time between failures for the block during 
+						 the simulation.</li>
+                                                                <li><span style="font-weight: bold;">RS DTCI</span>: 
+						 The ReliaSoft Downtime Criticality Index for the 
+						 block. This is a relative index showing the contribution 
+						 of the block to the system's downtime (i.e., the 
+						 system downtime caused by a particular block divided 
+						 by the total system downtime).</li>
+                                                                <li><span style="font-weight: bold;">Number 
+						 of CMs</span>: The total number of corrective 
+						 tasks performed on the block during the simulation.</li>
+                                                                <li><span style="font-weight: bold;">CM Downtime</span>: 
+						 The total amount of time that the block was down 
+						 (i.e., not operational) due to corrective maintenance 
+						 during the simulation.</li>
+                                                                <li><span style="font-weight: bold;">Number 
+						 of Inspections</span>: The total number of inspections 
+						 performed on the block during the simulation.</li>
+                                                                <li><span style="font-weight: bold;">Inspection 
+						 Downtime</span>: The total amount of time that 
+						 the block was down (i.e., not operational) due 
+						 to an inspection during the simulation.</li>
+                                                                <li><span style="font-weight: bold;">Number 
+						 of PMs</span>: The total number of preventive 
+						 tasks performed on the block during the simulation.</li>
+                                                                <li><span style="font-weight: bold;">PM Downtime</span>: 
+						 The total amount of time that the block was down 
+						 (i.e., not operational) due to a preventive task 
+						 during the simulation.</li>
+                                                                <li><span style="font-weight: bold;">Number 
+						 of OCs</span>: The total number of on condition 
+						 tasks performed on the block during the simulation.</li>
+                                                                <li><span style="font-weight: bold;">OC Downtime</span>: 
+						 The total amount of time that the block was down 
+						 (i.e., not operational) due to an on condition 
+						 task during the simulation.</li>
+                                                                <li><span style="font-weight: bold;">Number 
+						 of OFFs</span>: The total number of times that 
+						 the block was turned off due to state change triggers 
+						 during the simulation.</li>
+                                                                <li><span style="font-weight: bold;">OFF Downtime</span>: 
+						 The total amount of time that the block was off 
+						 due to state change triggers during the simulation.</li>
+                                                                <li><span style="font-weight: bold;">Total Cost 
+						 CM</span>: The total costs due to corrective tasks 
+						 that accrued during the simulation time. This 
+						 includes costs associated with the crews and spare 
+						 part pools used for the tasks, as well as any 
+						 downtime costs and additional per-task costs.</li>
+                                                                <li><span style="font-weight: bold;">Total Cost 
+						 IN</span>: The total costs due to inspection tasks 
+						 that accrued during the simulation time. This 
+						 includes costs associated with the crews used 
+						 for the tasks, as well as any downtime costs and 
+						 additional per-task costs.</li>
+                                                                <li><span style="font-weight: bold;">Total Cost 
+						 PM</span>: The total costs due to preventive tasks 
+						 that accrued during the simulation time. This 
+						 includes costs associated with the crews and spare 
+						 part pools used for the tasks, as well as any 
+						 downtime costs and additional per-task costs.</li>
+                                                                <li><span style="font-weight: bold;">Total Cost 
+						 OC</span>: The total costs due to on condition 
+						 tasks that accrued during the simulation time. 
+						 This includes costs associated with the crews 
+						 and spare part pools used for the tasks, as well 
+						 as any downtime costs and additional per-task 
+						 costs.</li>
+                                                                <li><span style="font-weight: bold;">Total Cost</span>: 
+						 The total cost that accrued during the simulation 
+						 time for the block, which is based on the maintenance 
+						 properties, policies, crews and spare part pools 
+						 costs.</li>
+                                                                <li><span style="font-weight: bold;">Throughput 
+						 Excess Capacity</span>: The additional number 
+						 of units the block could have processed/produced 
+						 during the simulation. The excess capacity will 
+						 be calculated only if you selected to run a throughput 
+						 simulation in the Maintainability/Availability 
+						 Simulation window.</li>
+                                                                <li><span style="font-weight: bold;">Throughput 
+						 Backlog</span>: The total number of backlogged 
+						 units (i.e., units waiting to be processed/produced) 
+						 for the block at the end of the simulation. This 
+						 is based on whether the block can accept a backlog 
+						 and how the backlog units were allocated, as specified 
+						 in the Block Properties window and Maintainability/Availability 
+						 Simulation window.</li>
+                                                                <li><span style="font-weight: bold;">Throughput 
+						 Backlog Processed</span>: The total number of 
+						 units that were backlogged but eventually processed/produced 
+						 by the block during the simulation.</li>
+                                                                <li><span style="font-weight: bold;">Throughput 
+						 Backlog Excess</span>: The number of backlogged 
+						 units that were rejected (i.e., not processed/produced) 
+						 by the block during the simulation. Backlogged 
+						 units will be rejected if the block has a limited 
+						 backlog (i.e., a limit to the number of units 
+						 that can be stored in the backlog).</li>
+                                                                <li><span style="font-weight: bold;">Throughput 
+						 Max Uptime Capacity</span>: The maximum number 
+						 of units the block could have processed/produced 
+						 while it was up during the simulation.</li>
+                                                                <li><span style="font-weight: bold;">Throughput 
+						 Uptime Utilization</span>: The percent of units 
+						 the block actually produced/processed of what 
+						 it could have processed/produced while it was 
+						 up during the simulation. (i.e., the ratio of 
+						 the block throughput and the block uptime capacity.)</li>
+                                                                <li><span style="font-weight: bold;">Throughput 
+						 Max Capacity</span>: The maximum capacity of the 
+						 block, which is the maximum number of units the 
+						 block could have processed/produced during the 
+						 simulation.</li>
+                                                                <li><span style="font-weight: bold;">Throughput 
+						 Actual Utilization</span>: The percent of units 
+						 the block actually produced/processed of what 
+						 it could have produced/processed (i.e., the ratio 
+						 of the block throughput and the block maximum 
+						 capacity).</li>
+                                                            </ul>
+                                                        </ol>
+                                                    </div>
+                                                </div>
+                                                <p><a targets="t5" style="font-weight: bold;" href="#" class="MCToggler MCTogglerHead MCTogglerHotSpot MCToggler_Open toggler MCTogglerHotSpot_ MCHotSpotImage" data-mc-targets="t5"><img class="MCToggler_Image_Icon" src="../Skins/Default/Stylesheets/Images/transparent.gif" height="13" width="16" alt="Closed" data-mc-alt2="Open" />Crews 
+		 Plots</a>
+                                                </p>
+                                                <div style="display: none;" data-mc-target-name="t5">
+                                                    <p style="font-weight: normal;"><span style="font-weight: normal;">Crews 
+			 plots display information about the crews that are used in 
+			 simulation of the system. These plots are available only if 
+			 your analysis includes maintenance tasks that use defined 
+			 crews.</span>
+                                                    </p>
+                                                    <p>To specify which crews to include in the plot, you can:</p>
+                                                    <ul style="list-style: disc;">
+                                                        <li>Click <span style="font-weight: bold;">Select 
+				 Crews by Value</span> to specify the number of crews to 
+				 show in the plot. You can choose to show the crews with 
+				 the largest values or the smallest values.<br /><br />				OR</li>
+                                                        <li>Manually select crews 
+				 in the <span style="font-weight: bold;">Available Crews</span> 
+				 area of the control panel. You can sort the list by clicking 
+				 the <span style="font-weight: bold;">Sort List</span> 
+				 icon to open the <a href="sort_list_window.htm">Sort List 
+				 window</a>.</li>
+                                                    </ul>
+                                                    <p style="text-align: center;">
+                                                        <img src="images/icon_sort.png" alt="" style="border: none;" border="0" />
+                                                    </p>
+                                                    <p class="indent-level1">Bar charts are always displayed in 
+			 descending order of value. The list order will not affect 
+			 this, except in cases where bars have equal values.</p>
+                                                    <p class="Note-indent1"><span style="font-style: italic;font-weight: bold;">Tip:</span> 
+			 When you point to the <span style="font-weight: bold;">Sort 
+			 List</span> icon, a tooltip will appear that shows the current 
+			 selections in the Sort List window.</p>
+                                                    <p>Crews plots include:</p>
+                                                    <ul style="list-style: disc;">
+                                                        <li><span style="font-weight: bold;">Crew Accepted Calls</span> 
+				 shows the total number of calls that each crew accepted 
+				 during the simulation time, indicated by bar size, and 
+				 the percentage of calls each crew accepted, indicated 
+				 by the colors shown in the legend. Point to a bar to view 
+				 the crew's name, percentage of calls accepted and number 
+				 of accepted calls.</li>
+                                                        <li><span style="font-weight: bold;">Crew Rejected Calls</span> 
+				 shows the total number of calls that each crew rejected 
+				 during the simulation time, indicated by bar size, and 
+				 the percentage of calls each crew accepted, indicated 
+				 by the colors shown in the legend. Point to a bar to view 
+				 the crew's name, percentage of calls accepted and number 
+				 of rejected calls.</li>
+                                                        <li><span style="font-weight: bold;">Crew Costs</span> 
+				 shows the costs incurred by each crew during the simulation 
+				 time, indicated by bar size, and the percentage of calls 
+				 each crew accepted, indicated by the colors shown in the 
+				 legend. Point to a bar to view the crew's name, percentage 
+				 of calls accepted and total costs.</li>
+                                                        <li><span style="font-weight: bold;">Crew Time Used</span> 
+				 shows the amount of time used by each crew during the 
+				 simulation time, indicated by bar size, and the percentage 
+				 of calls each crew accepted, indicated by the colors shown 
+				 in the legend. Point to a bar to view the crew's name, 
+				 percentage of calls accepted and time used.</li>
+                                                    </ul>
+                                                </div>
+                                                <p><a targets="t6" style="font-weight: bold;" href="#" class="MCToggler MCTogglerHead MCTogglerHotSpot MCToggler_Open toggler MCTogglerHotSpot_ MCHotSpotImage" data-mc-targets="t6"><img class="MCToggler_Image_Icon" src="../Skins/Default/Stylesheets/Images/transparent.gif" height="13" width="16" alt="Closed" data-mc-alt2="Open" />Spare 
+		 Part Pools Plots</a>
+                                                </p>
+                                                <div style="display: none;" data-mc-target-name="t6">
+                                                    <p style="font-weight: normal;"><span style="font-weight: normal;">Spare 
+			 part pools plots display information about the spare part 
+			 pools that are used in simulation of the system. These plots 
+			 are available only if your analysis includes maintenance tasks 
+			 that use defined spare part pools.</span>
+                                                    </p>
+                                                    <p>To specify which pools to include in the plot, you can:</p>
+                                                    <ul style="list-style: disc;">
+                                                        <li>Click <span style="font-weight: bold;">Select 
+				 Pools by Value</span> to specify the number of pools to 
+				 show in the plot. You can choose to show the pools with 
+				 the largest values or the smallest values.<br /><br />				OR</li>
+                                                        <li>Manually select pools 
+				 in the <span style="font-weight: bold;">Available Pools</span> 
+				 area of the control panel. You can sort the list by clicking 
+				 the <span style="font-weight: bold;">Sort List</span> 
+				 icon to open the <a href="sort_list_window.htm">Sort List 
+				 window</a>.</li>
+                                                    </ul>
+                                                    <p style="text-align: center;">
+                                                        <img src="images/icon_sort.png" alt="" style="border: none;" border="0" />
+                                                    </p>
+                                                    <p class="indent-level1">Bar charts are always displayed in 
+			 descending order of value. The list order will not affect 
+			 this, except in cases where bars have equal values.</p>
+                                                    <p class="Note-indent1"><span style="font-style: italic;font-weight: bold;">Tip:</span> 
+			 When you point to the <span style="font-weight: bold;">Sort 
+			 List</span> icon, a tooltip will appear that shows the current 
+			 selections in the Sort List window.</p>
+                                                    <p>Spare part pools plots include:</p>
+                                                    <ul style="list-style: disc;">
+                                                        <li><span style="font-weight: bold;">Pool Average Stock 
+				 Level</span> shows the average number of spare parts in 
+				 the pool during the simulation time. Point to a bar to 
+				 view the pool name and average stock level.</li>
+                                                        <li><span style="font-weight: bold;">Pool Items Dispensed</span> 
+				 shows the average amount of spare parts dispensed during 
+				 the simulation time. Point to a bar to view the pool name 
+				 and number of items dispensed.</li>
+                                                        <li><span style="font-weight: bold;">Pool Average Time 
+				 to Dispense</span> shows the average amount of time taken 
+				 to dispense items during the simulation time. Point to 
+				 a bar to view the pool name and average time to dispense 
+				 items.</li>
+                                                        <li><span style="font-weight: bold;">Pool Rejected Calls</span> 
+				 shows the average number of calls rejected by the pool 
+				 during the simulation time. Point to a bar to view the 
+				 pool name and number of rejected calls.</li>
+                                                        <li><span style="font-weight: bold;">Pool Emergency 
+				 Calls</span> shows the average number of emergency restock 
+				 calls by the pool during the simulation time. Point to 
+				 a bar to view the pool name and number of emergency calls.</li>
+                                                        <li><span style="font-weight: bold;">Pool Costs</span> 
+				 shows the average cost of the pools during the simulation 
+				 time. Point to a bar to view the pool name and pool cost.</li>
+                                                        <li><span style="font-weight: bold;">Pool Cost Per Item</span> 
+				 shows the average cost of the items in each pool during 
+				 the simulation time. Point to a bar to view the pool name 
+				 and cost per item.</li>
+                                                    </ul>
+                                                </div>
+                                                <!-- closing leftCol div -->
+                                            </div>
+                                            <div class="rightCol" data-mc-conditions="Primary.online_only">
+                                                <h4>Related Topics and Links</h4>
+                                                <ul>
+                                                    <li style="text-align: left;"><a href="simulation_diagrams.htm">Simulation 
+			 Diagrams</a>
+                                                    </li>
+                                                    <li style="text-align: left;"><a href="phase_diagrams.htm">Phase 
+			 Diagrams</a>
+                                                    </li>
+                                                    <li><a href="plot_utilities.htm">Plot Utilities</a>
+                                                    </li>
+                                                </ul>
+                                                <!-- closing rightCol div -->
+                                            </div>
+                                            <!-- closing wrapper div -->
+                                        </div>
+                                    </div>
+                                    <p class="footer-text"><a href="copyright.htm"><span style="text-decoration: none;">© </span><span class="mc-variable Primary.Year variable">2023</span><span style="text-decoration: none;"> </span><span class="mc-variable Primary.Company variable">Hottinger Bruel &amp; Kjaer Inc.</span><span style="text-decoration: none;"> All rights reserved.</span></a>
+                                    </p>
+                                    <script type="text/javascript">/*<![CDATA[*/$('a[target="_blank"]').attr("rel", "noopener");/*]]>*/</script>
+                                </div>
+                            </div>
+                        </div>
+                    </div><a data-close="true"></a>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>

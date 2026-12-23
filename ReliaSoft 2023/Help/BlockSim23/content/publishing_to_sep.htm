@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" class="_Skins_HTML5___Side_Navigation" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../" data-mc-has-content-body="True" data-mc-toc-path="ReliaSoft Common Tools|SEP Web Portal" data-mc-conditions="Primary.rs_common" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic;Default" data-mc-preload-images="false" data-mc-in-preview-mode="false">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><title>Publishing to SEP</title>
+        <script type="text/javascript" async="async" src="" data-consent-src="https://www.googletagmanager.com/gtag/js?id=UA-73405023-4" data-category-consent="cookie_cat_statistic">
+        </script>
+        <link href="../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/foundation.6.2.3.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <style>/*&lt;meta /&gt;*/
+
+.button.previous-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.next-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.separator-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.print-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.needs-pie
+{
+	behavior: url('../Resources/Scripts/PIE-no-motw.htc');
+}
+
+</style>
+        <link href="resources/stylesheets/styles.css" rel="stylesheet" type="text/css" />
+        <script src="../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../Resources/Scripts/purify.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.config.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/foundation.6.2.3_custom.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/plugins.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/MadCapAll.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="https://code.jquery.com/jquery-2.2.4.min.js">
+        </script>
+        <script>/*<![CDATA[*/
+			if (window.location.hostname == 'help.reliasoft.com') {
+			const head = document.getElementsByTagName('head')[0];
+			const script = document.createElement('script');
+			script.type = 'text/javascript';
+			script.src = 'https://policy.app.cookieinformation.com/uc.js';
+			head.appendChild(script);
+			}/*]]>*/
+		</script>
+        <script type="text/javascript">/* <![CDATA[ */
+			window.dataLayer = window.dataLayer || [];
+			function gtag(){dataLayer.push(arguments);}
+			gtag('js', new Date());
+
+			gtag('config', 'UA-73405023-4');
+		/* ]]> */</script>
+        <script type="text/javascript" data-category-consent="cookie_cat_statistic">/* <![CDATA[ */	
+			$(document).ready(function(){
+			/* ----- record search terms with no results ------ */      
+			if($(".total-results").length == 0) {
+			/* not search results page */
+			} else {
+			/* check for any DOM changes in results number */
+			$(".total-results").on('DOMSubtreeModified', function () {
+			var totalResults = $(this).text();
+			/* strip quotes from term string */
+			var searchTerm = $(".query").text().replace(/\"/g, "");
+			/* if results number equals zero, send analytics event */
+			if (totalResults == "0") {
+			gtag('event', 'No results', {
+			'event_category': 'search',
+			'event_label': searchTerm,
+			});
+			}
+			});
+			}
+			});
+		/* ]]> */</script>
+    </head>
+    <body>
+        <div class="foundation-wrap off-canvas-wrapper">
+            <div class="off-canvas-wrapper-inner" data-off-canvas-wrapper="">
+                <aside class="off-canvas position-left" role="navigation" id="offCanvas" data-off-canvas="" data-position="left" data-mc-ignore="true">
+                    <ul class="off-canvas-accordion vertical menu off-canvas-list" data-accordion-menu="" data-mc-back-link="Back" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="True" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True">
+                    </ul>
+                </aside>
+                <div class="off-canvas-content inner-wrap" data-off-canvas-content="">
+                    <div data-sticky-container="" class="title-bar-container">
+                        <nav class="title-bar tab-bar sticky" role="banner" data-sticky="" data-options="marginTop:0" style="width:100%" data-sticky-on="only screen and (max-width: 1279px)" data-mc-ignore="true"><a class="skip-to-content fluid-skip showOnFocus" href="#">Skip To Main Content</a>
+                            <div class="middle title-bar-section outer-row clearfix">
+                                <div class="menu-icon-container relative clearfix">
+                                    <div class="central-account-wrapper">
+                                        <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                            <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                                <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <button class="menu-icon" aria-label="Show Navigation Panel" data-toggle="offCanvas"><span></span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="title-bar-layout outer-row">
+                                <div class="logo-wrapper"><a class="logo" href="current_application_intro.htm" alt="Logo"></a>
+                                </div>
+                                <div class="navigation-wrapper nocontent">
+                                    <ul class="navigation clearfix" role="navigation" data-mc-css-tree-node-has-children="has-children" data-mc-css-sub-menu="sub-menu" data-mc-expand-event="mouseenter" data-mc-top-nav-menu="True" data-mc-max-depth="3" data-mc-include-icon="False" data-mc-include-indicator="False" data-mc-include-children="True" data-mc-include-siblings="True" data-mc-include-parent="True" data-mc-toc="True">
+                                        <li class="placeholder" style="visibility:hidden"><a>placeholder</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="central-account-wrapper">
+                                    <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                        <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                            <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="nav-search-wrapper">
+                                    <div class="nav-search row">
+                                        <form class="search" action="#">
+                                            <div class="search-bar search-bar-container needs-pie">
+                                                <input class="search-field needs-pie" type="search" aria-label="Search Field" placeholder="Search" />
+                                                <div class="search-filter-wrapper"><span class="invisible-label" id="search-filters-label">Filter: </span>
+                                                    <div class="search-filter" aria-haspopup="true" aria-controls="sf-content" aria-expanded="false" aria-label="Search Filter" title="All Files" role="button" tabindex="0">
+                                                    </div>
+                                                    <div class="search-filter-content" id="sf-content">
+                                                        <ul>
+                                                            <li>
+                                                                <button class="mc-dropdown-item" aria-labelledby="search-filters-label filterSelectorLabel-00001"><span id="filterSelectorLabel-00001">All Files</span>
+                                                                </button>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                                <div class="search-submit-wrapper" dir="ltr">
+                                                    <div class="search-submit" title="Search" role="button" tabindex="0"><span class="invisible-label">Submit Search</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </nav>
+                    </div>
+                    <div class="main-section">
+                        <div class="row outer-row sidenav-layout">
+                            <nav class="sidenav-wrapper">
+                                <div class="sidenav-container">
+                                    <ul class="off-canvas-accordion vertical menu sidenav" data-accordion-menu="" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu accordion-menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="False" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True" data-mc-side-nav-menu="True">
+                                    </ul>
+                                </div>
+                            </nav>
+                            <div class="body-container">
+                                <div data-mc-content-body="True">
+                                    <p class="page-title"> <span class="mc-variable Primary.Product variable">BlockSim</span> Version <span class="mc-variable Primary.Version4digit variable">2023</span> <span class="mc-variable Primary.Publication variable">Online Help</span></p>
+                                    <div class="nocontent">
+                                        <div class="MCBreadcrumbsBox_0 breadcrumbs" role="navigation" aria-label="Breadcrumbs" data-mc-breadcrumbs-divider=" / " data-mc-breadcrumbs-count="3" data-mc-toc="True"><span class="MCBreadcrumbsPrefix"> </span>
+                                        </div>
+                                    </div>
+                                    <div class="buttons popup-container clearfix topicToolbarProxy mc-component nocontent" style="mc-topic-toolbar-items: Home PreviousTopic NextTopic Back Forward Separator Print;">
+                                        <div class="button-group-container-left">
+                                            <button class="button needs-pie previous-topic-button" title="Navigate previous" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate previous">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <button class="button needs-pie next-topic-button" title="Navigate next" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate next">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <div class="button-separator">
+                                            </div>
+                                            <button class="button needs-pie print-button" title="Print">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Print">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div role="main" id="mc-main-content">
+                                        <div class="wrapper">
+                                            <div class="leftCol">
+                                                <h1><span class="mc-variable System.Title variable">Publishing to SEP</span>
+                                                </h1>
+                                                <div id="microcontent1">
+                                                    <p>SEP does not display all of the analyses that were performed 
+		 in ReliaSoft desktop applications. Instead, your team can decide 
+		 which analyses to make available and publish selected analysis 
+		 summaries and reports.</p>
+                                                    <p>In the desktop applications, these features are only available 
+		 when:</p>
+                                                    <ul style="list-style: disc;">
+                                                        <li>You are connected to an enterprise database that has 
+			 an SEP web portal implemented and the "Enable publish 
+			 to SEP web portal" option is set to "Yes" for 
+			 the database.</li>
+                                                        <li>You have the <a href="managing_security_groups.htm#Basic_permissions_throughout_the_repository_">"Publish 
+			 to SEP web portal" permission</a>.</li>
+                                                    </ul>
+                                                    <p>The types of analysis summaries and reports that can be published 
+		 vary for each ReliaSoft desktop application. In addition, some 
+		 types &#160;of Weibull++ and BlockSim analyses/reports may not 
+		 be available, depending on your organization's licensing.</p>
+                                                </div>
+                                                <table cellspacing="0">
+                                                    <col style="width: 50%;" />
+                                                    <col />
+                                                    <tr class="t1st">
+                                                        <td>
+                                                            <p style="font-weight: bold;">Weibull++</p>
+                                                            <p>Life Data</p>
+                                                            <p>Non-Parametric LDA</p>
+                                                            <p>Life-Stress Data</p>
+                                                            <p>Weibull Degradation</p>
+                                                            <p>ALTA Degradation</p>
+                                                            <p>Parametric RDA</p>
+                                                            <p>Standard / Robust / Mixture / Free Form Design</p>
+                                                            <p>One Way ANOVA</p>
+                                                            <p>Linearity &amp; Bias, Gage R&amp;R, Gage Agreement</p>
+                                                            <p>Multiple Linear Regression</p>
+                                                            <p>Growth Data</p>
+                                                            <p>ReliaSoft Workbooks</p>
+                                                        </td>
+                                                        <td>
+                                                            <p style="font-weight: bold;"><span class="mc-variable Primary.XFMEAProducts variable">XFMEA/RCM++</span>
+                                                            </p>
+                                                            <p style="text-align: left;">Reports (saved with the project)</p>
+                                                            <p style="text-align: left;font-style: italic;">System 
+				 hierarchy and FMEAs are also visible in SEP — no publishing 
+				 is required.</p>
+                                                            <p style="font-weight: bold;">BlockSim</p>
+                                                            <p>Analytical RBD, Simulation RBD</p>
+                                                            <p>Analytical Fault Tree, Simulation RBD</p>
+                                                            <p>Phase Diagram</p>
+                                                            <p>Event Analysis Flowchart</p>
+                                                            <p>Continuous Markov, Discrete Markov</p>
+                                                            <p>ReliaSoft Workbooks</p>
+                                                            <p style="font-weight: bold;">Lambda Predict</p>
+                                                            <p>Reports</p>
+                                                            <p>Stored Plots</p>
+                                                        </td>
+                                                    </tr>
+                                                </table>
+                                                <p class="Note"><span style="font-weight: bold;font-style: italic;">Note:</span> If 
+		 you have published analysis summaries and you see a "Link 
+		 is not properly formatted" message when you attempt to open 
+		 the original analysis from SEP, the link may be corrupted or using 
+		 old encryption. Republish the analysis to refresh the link.</p>
+                                                <h2><a name="Data_Sheets_or_Diagrams" id="Data_Sheets_or_Diagrams"></a>Data 
+		 Sheets or Diagrams</h2>
+                                                <p>To publish an analysis summary from Weibull++ or BlockSim, open 
+		 the data sheet or diagram and click <span style="font-weight: bold;">Publish 
+		 SEP Summary</span> on the Publishing page of the control panel. 
+		 (For DOE design folios, the <span style="font-weight: bold;">Data</span> 
+		 tab with analyzed response data must be selected.)</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/sep_publish_sep_summary.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <p>To publish a data sheet, you must also click <span style="font-weight: bold;">Publish 
+		 SEP Summary</span> again in the preview of the spreadsheet summary.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/sep_publish_report.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <p>After publishing, the panel displays "Synchronized" 
+		 if the web version reflects the latest results from the analysis. 
+		 If the analysis has been modified (e.g., if more data has been 
+		 added, an analysis setting has changed, etc.), it displays "Out 
+		 of Sync" and you will need to recalculate and republish to 
+		 update the web portal.</p>
+                                                <p>To remove the summary from the web portal, click <span style="font-weight: bold;">Remove 
+		 SEP Summary</span>.</p>
+                                                <h2><a name="Synthesis_Workbooks" id="Synthesis_Workbooks"></a>ReliaSoft 
+		 Workbooks</h2>
+                                                <p>To publish a <a href="reliasoft_workbooks.htm">ReliaSoft Workbook</a> 
+		 from Weibull++ or BlockSim, open the module in the workbook that 
+		 you want to share (spreadsheet or word processing document) and 
+		 then click <span style="font-weight: bold;">Home &gt; SEP &gt; 
+		 Publish Report</span>.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/icon_publish_sep_summary.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <p>The status bar shows that the spreadsheet or document is visible 
+		 via SEP and indicates when the web version was last updated.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/sep_publish_status.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <p>If you subsequently make a change in the desktop application, 
+		 you will need to republish to update the web portal.</p>
+                                                <p>If you want to remove the report from the web portal, open the 
+		 module and click <span style="font-weight: bold;">Home &gt; SEP 
+		 &gt; Remove Report</span>.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/icon_unpublishsepsummary.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <h2><a name="Prediction_Reports_and_Plots" id="Prediction_Reports_and_Plots"></a>Prediction 
+		 Reports and Plots</h2>
+                                                <p>To publish a report for a standard item or block in Lambda Predict, 
+		 select the item/block and choose Prediction Tools &gt; Share &gt; 
+		 Publish SEP Summary.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/icon_publish_sep_summary.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <p>In the Select Report window, select what to include in the report 
+		 (e.g., template-based reports, default reports or plots) and click 
+		 <span style="font-weight: bold;">OK</span>. (See <a href="https://help.reliasoft.com/lp23/content/creating_reports.htm" target="_blank">Lambda 
+		 Predict Reports</a> in the Lambda Predict documentation.) There 
+		 can be only one published report for each item/block. If you publish 
+		 again for the same item, it will replace the report that was previously 
+		 published.</p>
+                                                <p>To publish a stored plot from Lambda Predict, open the plot, 
+		 then click the <span style="font-weight: bold;">Publish SEP Summary</span> 
+		 icon on the <span style="font-weight: bold;">Publishing</span> 
+		 page of the plot control panel.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/icon_publish_sep_summary.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <p>The following example shows two published reports and a published 
+		 plot.</p>
+                                                <p style="text-align: center;"><a class="MCPopupThumbnailLink MCPopupThumbnailHover" href="images/sep-report-sample.png" data-mc-popup-alt=""><img class="MCPopupThumbnail img" data-mc-width="1000" data-mc-height="270" src="images/sep-report-sample_thumb_900_0.png" style="border: none;mc-thumbnail: hover;mc-thumbnail-max-width: 900px;mc-thumbnail-max-height: auto;" alt="" tabindex="" /></a>
+                                                </p>
+                                                <p>To remove a report from the web portal, select the standard 
+		 item or block, then open the Publishing tab of the Properties 
+		 panel and click <span style="font-weight: bold;">Remove SEP Summary</span>.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/icon_unpublishsepsummary.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <p>To remove a plot from the web portal, open the plot, then click 
+		 the <span style="font-weight: bold;">Remove SEP Summary</span> 
+		 icon on the Publishing page of the plot control panel.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/icon_unpublishsepsummary.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <h2><a name="Xfmea_RCM_Reports" id="Xfmea_RCM_Reports"></a><span class="mc-variable Primary.XFMEAProducts variable">XFMEA/RCM++</span> 
+		 Reports</h2>
+                                                <p>To publish a report generated in <span class="mc-variable Primary.XFMEAProducts variable">XFMEA/RCM++</span>, use the Reports 
+		 window to build the document, select at least one of the <span style="font-weight: bold;">Save/Publish</span> file formats on 
+		 the ribbon (Word, Excel, or PDF) and click <span style="font-weight: bold;">Generate 
+		 Report</span>.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/sep_save_publish.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <p>To see all of the generated report documents 
+		 that have been saved with the project (and therefore will be visible 
+		 via SEP), click Published Reports Manager. You can also use the 
+		 manager to edit the name and description that will show in the 
+		 web portal.</p>
+                                                <p>For more information, see <a href="https://help.reliasoft.com/xfmea_rcm23/content/publishing_reports.htm" target="_blank">Save/Publish Reports</a> 
+		 in the <span class="mc-variable Primary.XFMEAProducts variable">XFMEA/RCM++</span> documentation.</p>
+                                                <!-- closing leftCol div -->
+                                            </div>
+                                            <div class="rightCol" data-mc-conditions="Primary.online_only">
+                                                <h4>Related Topics and Links</h4>
+                                                <ul>
+                                                    <li style="text-align: left;" data-mc-conditions="Primary.online_only"><a href="sep.htm">SEP Web Portal</a>
+                                                    </li>
+                                                    <h4>In This Topic</h4>
+                                                    <ul>
+                                                        <li style="text-align: left;" data-mc-conditions="Primary.online_only"><a href="#Data_Sheets_or_Diagrams">Data Sheets or Diagrams</a>
+                                                        </li>
+                                                        <li style="text-align: left;" data-mc-conditions="Primary.online_only"><a href="#Synthesis_Workbooks">ReliaSoft Workbooks</a>
+                                                        </li>
+                                                        <li style="text-align: left;" data-mc-conditions="Primary.online_only"><a href="#Prediction_Reports_and_Plots">Prediction Reports and 
+			 Plots</a>
+                                                        </li>
+                                                        <li style="text-align: left;" data-mc-conditions="Primary.online_only"><a href="#Xfmea_RCM_Reports"><span class="mc-variable Primary.XFMEAProducts variable">XFMEA/RCM++</span> Reports</a>
+                                                        </li>
+                                                    </ul>
+                                                    <!-- closing rightCol div -->
+                                                </ul>
+                                            </div>
+                                            <!-- closing wrapper div -->
+                                        </div>
+                                    </div>
+                                    <p class="footer-text"><a href="copyright.htm"><span style="text-decoration: none;">© </span><span class="mc-variable Primary.Year variable">2023</span><span style="text-decoration: none;"> </span><span class="mc-variable Primary.Company variable">Hottinger Bruel &amp; Kjaer Inc.</span><span style="text-decoration: none;"> All rights reserved.</span></a>
+                                    </p>
+                                    <script type="text/javascript">/*<![CDATA[*/$('a[target="_blank"]').attr("rel", "noopener");/*]]>*/</script>
+                                </div>
+                            </div>
+                        </div>
+                    </div><a data-close="true"></a>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>

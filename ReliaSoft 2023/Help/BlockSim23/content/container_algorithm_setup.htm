@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" class="_Skins_HTML5___Side_Navigation" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../" data-mc-has-content-body="True" data-mc-toc-path="RBDs and Fault Trees|Reliability Block Diagrams (RBDs)|Standby Configurations" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic;Default" data-mc-preload-images="false" data-mc-in-preview-mode="false">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><title>Container Algorithm Setup</title>
+        <script type="text/javascript" async="async" src="" data-consent-src="https://www.googletagmanager.com/gtag/js?id=UA-73405023-4" data-category-consent="cookie_cat_statistic">
+        </script>
+        <link href="../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/foundation.6.2.3.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <style>/*&lt;meta /&gt;*/
+
+.button.previous-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.next-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.separator-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.print-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.needs-pie
+{
+	behavior: url('../Resources/Scripts/PIE-no-motw.htc');
+}
+
+</style>
+        <link href="resources/stylesheets/styles.css" rel="stylesheet" type="text/css" />
+        <script src="../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../Resources/Scripts/purify.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.config.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/foundation.6.2.3_custom.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/plugins.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/MadCapAll.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="https://code.jquery.com/jquery-2.2.4.min.js">
+        </script>
+        <script>/*<![CDATA[*/
+			if (window.location.hostname == 'help.reliasoft.com') {
+			const head = document.getElementsByTagName('head')[0];
+			const script = document.createElement('script');
+			script.type = 'text/javascript';
+			script.src = 'https://policy.app.cookieinformation.com/uc.js';
+			head.appendChild(script);
+			}/*]]>*/
+		</script>
+        <script type="text/javascript">/* <![CDATA[ */
+			window.dataLayer = window.dataLayer || [];
+			function gtag(){dataLayer.push(arguments);}
+			gtag('js', new Date());
+
+			gtag('config', 'UA-73405023-4');
+		/* ]]> */</script>
+        <script type="text/javascript" data-category-consent="cookie_cat_statistic">/* <![CDATA[ */	
+			$(document).ready(function(){
+			/* ----- record search terms with no results ------ */      
+			if($(".total-results").length == 0) {
+			/* not search results page */
+			} else {
+			/* check for any DOM changes in results number */
+			$(".total-results").on('DOMSubtreeModified', function () {
+			var totalResults = $(this).text();
+			/* strip quotes from term string */
+			var searchTerm = $(".query").text().replace(/\"/g, "");
+			/* if results number equals zero, send analytics event */
+			if (totalResults == "0") {
+			gtag('event', 'No results', {
+			'event_category': 'search',
+			'event_label': searchTerm,
+			});
+			}
+			});
+			}
+			});
+		/* ]]> */</script>
+    </head>
+    <body>
+        <div class="foundation-wrap off-canvas-wrapper">
+            <div class="off-canvas-wrapper-inner" data-off-canvas-wrapper="">
+                <aside class="off-canvas position-left" role="navigation" id="offCanvas" data-off-canvas="" data-position="left" data-mc-ignore="true">
+                    <ul class="off-canvas-accordion vertical menu off-canvas-list" data-accordion-menu="" data-mc-back-link="Back" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="True" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True">
+                    </ul>
+                </aside>
+                <div class="off-canvas-content inner-wrap" data-off-canvas-content="">
+                    <div data-sticky-container="" class="title-bar-container">
+                        <nav class="title-bar tab-bar sticky" role="banner" data-sticky="" data-options="marginTop:0" style="width:100%" data-sticky-on="only screen and (max-width: 1279px)" data-mc-ignore="true"><a class="skip-to-content fluid-skip showOnFocus" href="#">Skip To Main Content</a>
+                            <div class="middle title-bar-section outer-row clearfix">
+                                <div class="menu-icon-container relative clearfix">
+                                    <div class="central-account-wrapper">
+                                        <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                            <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                                <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <button class="menu-icon" aria-label="Show Navigation Panel" data-toggle="offCanvas"><span></span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="title-bar-layout outer-row">
+                                <div class="logo-wrapper"><a class="logo" href="current_application_intro.htm" alt="Logo"></a>
+                                </div>
+                                <div class="navigation-wrapper nocontent">
+                                    <ul class="navigation clearfix" role="navigation" data-mc-css-tree-node-has-children="has-children" data-mc-css-sub-menu="sub-menu" data-mc-expand-event="mouseenter" data-mc-top-nav-menu="True" data-mc-max-depth="3" data-mc-include-icon="False" data-mc-include-indicator="False" data-mc-include-children="True" data-mc-include-siblings="True" data-mc-include-parent="True" data-mc-toc="True">
+                                        <li class="placeholder" style="visibility:hidden"><a>placeholder</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="central-account-wrapper">
+                                    <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                        <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                            <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="nav-search-wrapper">
+                                    <div class="nav-search row">
+                                        <form class="search" action="#">
+                                            <div class="search-bar search-bar-container needs-pie">
+                                                <input class="search-field needs-pie" type="search" aria-label="Search Field" placeholder="Search" />
+                                                <div class="search-filter-wrapper"><span class="invisible-label" id="search-filters-label">Filter: </span>
+                                                    <div class="search-filter" aria-haspopup="true" aria-controls="sf-content" aria-expanded="false" aria-label="Search Filter" title="All Files" role="button" tabindex="0">
+                                                    </div>
+                                                    <div class="search-filter-content" id="sf-content">
+                                                        <ul>
+                                                            <li>
+                                                                <button class="mc-dropdown-item" aria-labelledby="search-filters-label filterSelectorLabel-00001"><span id="filterSelectorLabel-00001">All Files</span>
+                                                                </button>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                                <div class="search-submit-wrapper" dir="ltr">
+                                                    <div class="search-submit" title="Search" role="button" tabindex="0"><span class="invisible-label">Submit Search</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </nav>
+                    </div>
+                    <div class="main-section">
+                        <div class="row outer-row sidenav-layout">
+                            <nav class="sidenav-wrapper">
+                                <div class="sidenav-container">
+                                    <ul class="off-canvas-accordion vertical menu sidenav" data-accordion-menu="" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu accordion-menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="False" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True" data-mc-side-nav-menu="True">
+                                    </ul>
+                                </div>
+                            </nav>
+                            <div class="body-container">
+                                <div data-mc-content-body="True">
+                                    <p class="page-title"> <span class="mc-variable Primary.Product variable">BlockSim</span> Version <span class="mc-variable Primary.Version4digit variable">2023</span> <span class="mc-variable Primary.Publication variable">Online Help</span></p>
+                                    <div class="nocontent">
+                                        <div class="MCBreadcrumbsBox_0 breadcrumbs" role="navigation" aria-label="Breadcrumbs" data-mc-breadcrumbs-divider=" / " data-mc-breadcrumbs-count="3" data-mc-toc="True"><span class="MCBreadcrumbsPrefix"> </span>
+                                        </div>
+                                    </div>
+                                    <div class="buttons popup-container clearfix topicToolbarProxy mc-component nocontent" style="mc-topic-toolbar-items: Home PreviousTopic NextTopic Back Forward Separator Print;">
+                                        <div class="button-group-container-left">
+                                            <button class="button needs-pie previous-topic-button" title="Navigate previous" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate previous">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <button class="button needs-pie next-topic-button" title="Navigate next" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate next">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <div class="button-separator">
+                                            </div>
+                                            <button class="button needs-pie print-button" title="Print">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Print">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div role="main" id="mc-main-content">
+                                        <div class="wrapper">
+                                            <div class="leftCol">
+                                                <h1><span class="mc-variable System.Title variable">Container Algorithm Setup</span>
+                                                </h1>
+                                                <p><a href="load_sharing_containers.htm">Load sharing</a> and <a href="standby_containers.htm">standby redundancy</a> configurations 
+		 in BlockSim’s analytical diagrams are analyzed using numerical 
+		 integration routines based on the Gaussian quadratures method. 
+		 As with any numerical analysis routine, the solution error depends 
+		 on the number of iterations performed, the step size chosen and 
+		 related factors, plus the behavior of the underlying function. 
+		 By default, BlockSim has a certain set of preset factors that 
+		 it uses. In general, these defaults are sufficient for most problems. 
+		 If a higher precision is required or if you want to verify the 
+		 precision for the specific container, open the container block’s 
+		 Block Properties window and click the <span style="font-weight: bold;">Algorithm 
+		 Setup</span> icon in the <span style="font-weight: bold;">Adjust 
+		 numerical convergence settings</span> field.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/icon_settings.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <p>The Algorithm Setup window for a standby container is shown 
+		 next, with the default settings. This window works in the same 
+		 way for load sharing containers.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/algorithm_setup_check_accuracy.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <p>In this case, the <span style="font-weight: bold;">Check accuracy</span> 
+		 check box is selected, which means that when the diagram is analyzed, 
+		 BlockSim will perform integrations for this container until the 
+		 desired accuracy is achieved.</p>
+                                                <ul style="list-style: disc;">
+                                                    <li>The <span style="font-weight: bold;">Accuracy</span> 
+			 field specifies the acceptable bounds for calculation results. 
+			 For example, if you are considering a reliability result, 
+			 allowable values would fall in the range of Reliability(1 
+			 – accuracy) to Reliability(1 + accuracy). Thus, smaller accuracy 
+			 values indicate narrower bounds (i.e., a greater precision); 
+			 the trade-off is that the greater the precision, the longer 
+			 the calculation will take.</li>
+                                                    <li>The <span style="font-weight: bold;">Baseline quadratures</span> 
+			 field specifies the number of points to be used in the first 
+			 integration.</li>
+                                                    <li>The <span style="font-weight: bold;">Point multiplier</span> 
+			 field specifies the multiplier applied to the quadratures 
+			 for each subsequent integration.</li>
+                                                    <li>The <span style="font-weight: bold;">Maximum number 
+			 of iterations</span> field specifies the maximum number of 
+			 integrations that will be performed. &#160;</li>
+                                                </ul>
+                                                <p>In the default settings shown above, we have specified that 
+		 we want results within a range of +/- 0.001. To get that, BlockSim 
+		 starts with 10 quadratures (i.e., points) in the first integration. 
+		 Then for the second integration, it will use 10 x 1.5 = 15 quadratures. 
+		 For the third integration, it will use 15 x 1.5 = 22 quadratures. 
+		 And so on, until the desired accuracy is reached, or until the 
+		 maximum number of iterations (i.e., integrations) is reached, 
+		 whichever comes first.</p>
+                                                <h2>Using the Container Integration Parameters Wizard</h2>
+                                                <p>Checking a container for accuracy each time it is calculated 
+		 can be time-consuming. To minimize the time that analysis takes, 
+		 you would aim for the number of iterations to be 1. The Container 
+		 Integration Parameters Wizard can help you determine the number 
+		 of quadratures you will need to achieve the desired accuracy in 
+		 a single integration. You can then clear the <span style="font-weight: bold;">Check 
+		 Accuracy</span> check box and simply use the recommended number 
+		 of quadratures.</p>
+                                                <p>To open the Container Integration Parameters Wizard, click the 
+		 <span style="font-weight: bold;">Wizard</span> button.</p>
+                                                <p class="Note"><span style="font-style: italic;font-weight: bold;">Note:</span> 
+		 The calculations performed in the Container Integration Parameters 
+		 Wizard are dependent upon the configuration of the container. 
+		 Therefore, you should have all contained blocks/dependent events 
+		 created and configured before working with the container’s algorithm 
+		 setup. At minimum, you must have at least two blocks in the container 
+		 (or, in fault trees, at least two dependent events connected to 
+		 the standby or load sharing gate) to use the Container Integration 
+		 Parameters Wizard; for standby containers, at least one of the 
+		 blocks must be in standby mode.</p>
+                                                <p>To use the Container Integration Parameters Wizard, enter all 
+		 of the inputs in the <span style="font-weight: bold;">Input Parameters</span> 
+		 area and the <span style="font-weight: bold;">Time</span> area.</p>
+                                                <ul style="list-style: disc;">
+                                                    <li>The input parameters work in the same way as the parameters 
+			 in the Algorithm Setup window.</li>
+                                                    <li>The time parameters specify the time frame at which 
+			 the container will be calculated. Enter the <span style="font-weight: bold;">Start 
+			 time</span> and the <span style="font-weight: bold;">End time</span> 
+			 for the integration, then specify the length of the intervals 
+			 into which the integration will be divided in the Interval 
+			 field. The shorter the interval, the greater the number of 
+			 points that will be calculated during each integration. Shorter 
+			 intervals may yield greater precision, but the calculation 
+			 will take longer.</li>
+                                                </ul>
+                                                <p>Once you have entered all required inputs, click <span style="font-weight: bold;">Calculate</span>. 
+		 The wizard will perform multiple integrations, up to the specified 
+		 maximum number of iterations. During calculation, the <span style="font-weight: bold;">Calculate</span> 
+		 button will become a <span style="font-weight: bold;">Stop</span> 
+		 button, allowing you to abort the calculation. The following results 
+		 will be returned:</p>
+                                                <ul style="list-style: disc;">
+                                                    <li>The <span style="font-weight: bold;">Suggested Parameters</span> 
+			 area gives you the number of quadrature points that should 
+			 be used to achieve the desired accuracy within a single iteration.</li>
+                                                    <li>In the <span style="font-weight: bold;">Results</span> 
+			 area, the <span style="font-weight: bold;">Calculated accuracy</span> 
+			 displays the maximum calculated accuracy value found in the 
+			 final integration (i.e., at the selected number of quadratures). 
+			 &#160;</li>
+                                                    <li>The table displays the analysis accuracy at each interval 
+			 for each integration. Each row in the table gives results 
+			 for a single integration, with the first column displaying 
+			 the number of quadratures used and each subsequent column 
+			 displaying the calculated accuracy for the given interval. 
+			 The software performs this calculation for each interval in 
+			 an integration, and finds the interval where the calculated 
+			 accuracy exceeds the required accuracy. That interval is then 
+			 used as the starting point for the next integration. When 
+			 all calculated accuracy values for an integration are less 
+			 than the required accuracy, the calculation ends and that 
+			 number of quadratures is chosen.</li>
+                                                </ul>
+                                                <!--                <p>The Container Integration Parameters Wizard shown next uses 
+		 the default settings we have been examining for its input parameters, 
+		 over a time range from 100 to 1,000 in intervals of 100 (i.e., 
+		 10 intervals).</p>
+                <p style="text-align: center;">
+                    <img src="Images/container integration parameters wizard.png" alt="" style="border: none;" border="0" />
+                </p>
+                <p>As you can see, two integrations were performed. The first used 
+		 10 quadratures and the second used 15 quadratures. The calculations 
+		 yielded an accuracy of 0.000547. The wizard indicates that, in 
+		 order to reach the desired accuracy of 0.001 in a single iteration, 
+		 15 quadratures should be used.</p> -->
+                                                <p>Click <span style="font-weight: bold;">Update</span> to accept 
+		 the values in the <span style="font-weight: bold;">Suggested Parameters</span> 
+		 area and apply these values to the Algorithm Setup window.</p>
+                                                <!-- closing leftCol div -->
+                                            </div>
+                                            <div class="rightCol" data-mc-conditions="Primary.online_only">
+                                                <h4>Related Topics and Links</h4>
+                                                <ul>
+                                                    <li style="text-align: left;"><a href="load_sharing_containers.htm">Load 
+			 Sharing Containers</a>
+                                                    </li>
+                                                    <li style="text-align: left;"><a href="standby_containers.htm">Standby 
+			 Containers</a>
+                                                    </li>
+                                                </ul>
+                                                <!-- closing rightCol div -->
+                                            </div>
+                                            <!-- closing wrapper div -->
+                                        </div>
+                                    </div>
+                                    <p class="footer-text"><a href="copyright.htm"><span style="text-decoration: none;">© </span><span class="mc-variable Primary.Year variable">2023</span><span style="text-decoration: none;"> </span><span class="mc-variable Primary.Company variable">Hottinger Bruel &amp; Kjaer Inc.</span><span style="text-decoration: none;"> All rights reserved.</span></a>
+                                    </p>
+                                    <script type="text/javascript">/*<![CDATA[*/$('a[target="_blank"]').attr("rel", "noopener");/*]]>*/</script>
+                                </div>
+                            </div>
+                        </div>
+                    </div><a data-close="true"></a>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>

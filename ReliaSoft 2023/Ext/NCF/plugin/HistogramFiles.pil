@@ -1,0 +1,11 @@
+fiolibr,4E093455-D9C8-49af-9443-3D4EFEAAAC04,HFAccGen,CYH histogram access
+fiolibr,E92730A1-C556-4816-B77D-A58997982433,HFAccGen,SIF histogram access
+fiolibr,FB3DAE1E-0E86-4f2d-9B58-3766EAE9A6EB,HFAccGen,S3 histogram access
+fiolibr,18666114-32A6-406f-B11D-8ABC437A91D5,HFAccGen,nCode XML histogram access
+fiolibr,4007FBD7-9887-4bbe-8C2D-2E024DAC8245,HFAccGen,LMS XML histogram access
+fiolibr,54BD01B7-AD8C-448b-8324-A485794B6A62,HFAccGen,Schedule histogram access
+fiolibr,C91F5B3A-6E05-40E4-BE26-3D76E8CE6E22,HFAccGen,SIE histogram access
+fiolibr,41992A4E-5A48-4C7A-8235-C5DE46CE7D0F,HFAccGen,UFF histogram access
+fiolibr,CBEBE9DE-70B7-45f1-A431-60A013CF62F8,HFAccGen,CV Slc histogram access
+abcdlibr,3F688FE0-4335-4c68-A7B4-7614F911D9F4,CDFHistAccABCD,ABCD histogram access
+fiolibr,3BCD8FC3-1F29-473C-B2B8-729A9254A6D7,HFAccGen,B&K BKC histogram access

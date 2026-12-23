@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" class="_Skins_HTML5___Side_Navigation" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../" data-mc-has-content-body="True" data-mc-toc-path="ReliaSoft Common Tools" data-mc-conditions="Primary.rs_common" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic;Default" data-mc-preload-images="false" data-mc-in-preview-mode="false">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><title>Select Existing Text Window</title>
+        <script type="text/javascript" async="async" src="" data-consent-src="https://www.googletagmanager.com/gtag/js?id=UA-73405023-4" data-category-consent="cookie_cat_statistic">
+        </script>
+        <link href="../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/foundation.6.2.3.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <style>/*&lt;meta /&gt;*/
+
+.button.previous-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.next-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.separator-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.print-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.needs-pie
+{
+	behavior: url('../Resources/Scripts/PIE-no-motw.htc');
+}
+
+</style>
+        <link href="resources/stylesheets/styles.css" rel="stylesheet" type="text/css" />
+        <script src="../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../Resources/Scripts/purify.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.config.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/foundation.6.2.3_custom.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/plugins.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/MadCapAll.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="https://code.jquery.com/jquery-2.2.4.min.js">
+        </script>
+        <script>/*<![CDATA[*/
+			if (window.location.hostname == 'help.reliasoft.com') {
+			const head = document.getElementsByTagName('head')[0];
+			const script = document.createElement('script');
+			script.type = 'text/javascript';
+			script.src = 'https://policy.app.cookieinformation.com/uc.js';
+			head.appendChild(script);
+			}/*]]>*/
+		</script>
+        <script type="text/javascript">/* <![CDATA[ */
+			window.dataLayer = window.dataLayer || [];
+			function gtag(){dataLayer.push(arguments);}
+			gtag('js', new Date());
+
+			gtag('config', 'UA-73405023-4');
+		/* ]]> */</script>
+        <script type="text/javascript" data-category-consent="cookie_cat_statistic">/* <![CDATA[ */	
+			$(document).ready(function(){
+			/* ----- record search terms with no results ------ */      
+			if($(".total-results").length == 0) {
+			/* not search results page */
+			} else {
+			/* check for any DOM changes in results number */
+			$(".total-results").on('DOMSubtreeModified', function () {
+			var totalResults = $(this).text();
+			/* strip quotes from term string */
+			var searchTerm = $(".query").text().replace(/\"/g, "");
+			/* if results number equals zero, send analytics event */
+			if (totalResults == "0") {
+			gtag('event', 'No results', {
+			'event_category': 'search',
+			'event_label': searchTerm,
+			});
+			}
+			});
+			}
+			});
+		/* ]]> */</script>
+    </head>
+    <body>
+        <div class="foundation-wrap off-canvas-wrapper">
+            <div class="off-canvas-wrapper-inner" data-off-canvas-wrapper="">
+                <aside class="off-canvas position-left" role="navigation" id="offCanvas" data-off-canvas="" data-position="left" data-mc-ignore="true">
+                    <ul class="off-canvas-accordion vertical menu off-canvas-list" data-accordion-menu="" data-mc-back-link="Back" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="True" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True">
+                    </ul>
+                </aside>
+                <div class="off-canvas-content inner-wrap" data-off-canvas-content="">
+                    <div data-sticky-container="" class="title-bar-container">
+                        <nav class="title-bar tab-bar sticky" role="banner" data-sticky="" data-options="marginTop:0" style="width:100%" data-sticky-on="only screen and (max-width: 1279px)" data-mc-ignore="true"><a class="skip-to-content fluid-skip showOnFocus" href="#">Skip To Main Content</a>
+                            <div class="middle title-bar-section outer-row clearfix">
+                                <div class="menu-icon-container relative clearfix">
+                                    <div class="central-account-wrapper">
+                                        <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                            <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                                <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <button class="menu-icon" aria-label="Show Navigation Panel" data-toggle="offCanvas"><span></span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="title-bar-layout outer-row">
+                                <div class="logo-wrapper"><a class="logo" href="current_application_intro.htm" alt="Logo"></a>
+                                </div>
+                                <div class="navigation-wrapper nocontent">
+                                    <ul class="navigation clearfix" role="navigation" data-mc-css-tree-node-has-children="has-children" data-mc-css-sub-menu="sub-menu" data-mc-expand-event="mouseenter" data-mc-top-nav-menu="True" data-mc-max-depth="3" data-mc-include-icon="False" data-mc-include-indicator="False" data-mc-include-children="True" data-mc-include-siblings="True" data-mc-include-parent="True" data-mc-toc="True">
+                                        <li class="placeholder" style="visibility:hidden"><a>placeholder</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="central-account-wrapper">
+                                    <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                        <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                            <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="nav-search-wrapper">
+                                    <div class="nav-search row">
+                                        <form class="search" action="#">
+                                            <div class="search-bar search-bar-container needs-pie">
+                                                <input class="search-field needs-pie" type="search" aria-label="Search Field" placeholder="Search" />
+                                                <div class="search-filter-wrapper"><span class="invisible-label" id="search-filters-label">Filter: </span>
+                                                    <div class="search-filter" aria-haspopup="true" aria-controls="sf-content" aria-expanded="false" aria-label="Search Filter" title="All Files" role="button" tabindex="0">
+                                                    </div>
+                                                    <div class="search-filter-content" id="sf-content">
+                                                        <ul>
+                                                            <li>
+                                                                <button class="mc-dropdown-item" aria-labelledby="search-filters-label filterSelectorLabel-00001"><span id="filterSelectorLabel-00001">All Files</span>
+                                                                </button>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                                <div class="search-submit-wrapper" dir="ltr">
+                                                    <div class="search-submit" title="Search" role="button" tabindex="0"><span class="invisible-label">Submit Search</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </nav>
+                    </div>
+                    <div class="main-section">
+                        <div class="row outer-row sidenav-layout">
+                            <nav class="sidenav-wrapper">
+                                <div class="sidenav-container">
+                                    <ul class="off-canvas-accordion vertical menu sidenav" data-accordion-menu="" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu accordion-menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="False" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True" data-mc-side-nav-menu="True">
+                                    </ul>
+                                </div>
+                            </nav>
+                            <div class="body-container">
+                                <div data-mc-content-body="True">
+                                    <p class="page-title"> <span class="mc-variable Primary.Product variable">BlockSim</span> Version <span class="mc-variable Primary.Version4digit variable">2023</span> <span class="mc-variable Primary.Publication variable">Online Help</span></p>
+                                    <div class="nocontent">
+                                        <div class="MCBreadcrumbsBox_0 breadcrumbs" role="navigation" aria-label="Breadcrumbs" data-mc-breadcrumbs-divider=" / " data-mc-breadcrumbs-count="3" data-mc-toc="True"><span class="MCBreadcrumbsPrefix"> </span>
+                                        </div>
+                                    </div>
+                                    <div class="buttons popup-container clearfix topicToolbarProxy mc-component nocontent" style="mc-topic-toolbar-items: Home PreviousTopic NextTopic Back Forward Separator Print;">
+                                        <div class="button-group-container-left">
+                                            <button class="button needs-pie previous-topic-button" title="Navigate previous" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate previous">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <button class="button needs-pie next-topic-button" title="Navigate next" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate next">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <div class="button-separator">
+                                            </div>
+                                            <button class="button needs-pie print-button" title="Print">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Print">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div role="main" id="mc-main-content">
+                                        <div class="wrapper">
+                                            <div class="leftCol">
+                                                <h1><span class="mc-variable System.Title variable">Select Existing Text Window</span>
+                                                </h1>
+                                                <div id="microcontent1">
+                                                    <p>The Select Existing Text window provides a list of existing 
+		 descriptions that might apply to the current text field or analysis. 
+		 This can help to save time on data entry, ensure consistency and 
+		 facilitate brainstorming. The utility is used extensively in applications 
+		 such as <span class="mc-variable Primary.XFMEAProducts variable">XFMEA/RCM++</span> and MPC, and it is also available for 
+		 certain text fields in other ReliaSoft desktop applications.</p>
+                                                    <p>There are two ways this utility might be used:</p>
+                                                    <ul style="list-style: disc;">
+                                                        <li><span style="font-weight: bold;">Replace or append text 
+			 in the current field</span> - If you click the <img src="images/icon_select_existing.png" alt="" title="" style="border: none;" border="0" /> icon inside 
+			 a text field, you can select text and either replace the current 
+			 text or append the new text to the end. Many text fields in <span class="mc-variable Primary.XFMEAProducts variable">XFMEA/RCM++</span> allow selection 
+			 of multiple descriptions, which will be concatenated in the 
+			 order in which they were selected using the separator specified 
+			 in the <span style="font-weight: bold;">Separator</span> field. 
+			 Available separators include commas, periods, semicolons, 
+			 dashes and, for multi-line text fields, new lines.<br /><br />			When you are using the utility in this way, the <span style="font-weight: bold;">New 
+			 Text Preview</span> area shows how the selected text will 
+			 appear, and provides information on how many characters out 
+			 of the character limit are being used (e.g., 45 characters 
+			 out of a possible 2000 in the example below). If you exceed 
+			 the text field's character limit, your text will be truncated.</li>
+                                                        <li><span style="font-weight: bold;">Create one or multiple 
+			 new records</span> - If you use one of the ribbon commands 
+			 in an FMEA or P-Diagram (e.g., <span style="font-weight: bold;">Functions 
+			 &gt; Select Existing Text</span>), you can select multiple 
+			 descriptions and the utility will use your selection(s) to 
+			 create new record(s).</li>
+                                                    </ul>
+                                                    <p>The options will vary depending on the record/field type, and 
+		 whether you are updating a single description or adding new records. 
+		 </p>
+                                                </div>
+                                                <p>The following example shows how the tool may be used to populate 
+		 the function description in an FMEA.</p>
+                                                <p style="text-align: center;"><a class="MCPopupThumbnailLink MCPopupThumbnailHover" href="images/select_existing_window.png" data-mc-popup-alt=""><img class="MCPopupThumbnail img" data-mc-width="999" data-mc-height="411" src="images/select_existing_window_thumb_900_0.png" style="border: none;mc-thumbnail: hover;mc-thumbnail-max-width: 900px;mc-thumbnail-max-height: auto;" alt="" tabindex="" /></a>
+                                                </p>
+                                                <p class="Note"><span style="font-weight: bold;font-style: italic;">Tip:</span> 
+		 The descriptions are sorted alphabetically under each heading. 
+		 When the table has focus, you can type a letter to move to the 
+		 next description that begins with the letter.</p>
+                                                <h2>Project and Item Filters</h2>
+                                                <p>This window utilizes the same <a href="project_and_item_filters.htm">project 
+		 and item filters</a> that are available in many other locations 
+		 throughout ReliaSoft desktop applications. For example, when searching 
+		 for text for an item in the system hierarchy, you could use a 
+		 Project Filter to search for analyses performed by Department 
+		 A and then use an Item Filter to show only those analyses that 
+		 were modified in the last month.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/select_existing_project_and_item_filter.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <p>In addition, when applicable:</p>
+                                                <ul style="list-style: disc;">
+                                                    <li><b>Project Filters</b>:
+                   <ul style="list-style: disc;"><li><span style="font-weight: bold;">Phrase Sets Only</span>  
+				 limits the results to data in the selected phrase set(s), 
+				 with no data from any projects.</li><li><span style="font-weight: bold;">Current Project</span> 
+				 limits the results to data in the current project.</li></ul></li>
+                                                    <li><b>Item Filters</b>:
+                   <ul style="list-style: disc;"><li><span style="font-weight: bold;">Current Item</span>&#160;limits 
+				 the results to those found in the currently selected system 
+				 hierarchy item.</li><li><span style="font-weight: bold;">Parent Item</span>&#160;limits 
+				 the results to those found in the&#160;immediate parent 
+				 of the currently selected system hierarchy item.</li><li><span style="font-weight: bold;">Next Lower Level 
+				 Items</span>&#160;limits the results to those found in 
+				 the immediate dependents of the currently selected system 
+				 hierarchy item.</li><li><span style="font-weight: bold;">Current Item Branch</span> 
+				 limits the results to those found in the current branch 
+				 of the system hierarchy.</li><li>If the currently selected system hierarchy item 
+				 has a category assigned, <span style="font-weight: bold;">Match 
+				 Category</span> limits the results to those found in system 
+				 hierarchy items that have the same category assigned. 
+				 The scope of this search is limited by your project filter, 
+				 if any.</li><li>If the currently selected system hierarchy item 
+				 has a part number assigned, <span style="font-weight: bold;">Match 
+				 Part Number</span> limits the results to those found in 
+				 system hierarchy items that have the same part number 
+				 assigned.&#160;The scope of this search is limited by 
+				 your project filter, if any.</li></ul></li>
+                                                </ul>
+                                                <h2>Record Filter</h2>
+                                                <p>When applicable, the <span style="font-weight: bold;">Record 
+		 Filter</span> shows the possible sources for the current record 
+		 type and field that you can choose to include or exclude. The 
+		 specific <a href="#Record_Filter_Options">record types</a> vary 
+		 depending on the field.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/select_existing_window_record_types.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <h2>Phrase Sets</h2>
+                                                <p>FMEA records in <span class="mc-variable Primary.XFMEAProducts variable">XFMEA/RCM++</span> also have the option to 
+		 include text from selected phrase sets.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/select_existing_window_phrase_sets.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <h2><a name="Filtering_the_Text_Descriptions" id="Filtering_the_Text_Descriptions"></a>Field 
+		 Text</h2>
+                                                <p>Use the drop-down list in the <span style="font-weight: bold;">Field 
+		 Text</span> area to specify how to match the specified keywords, 
+		 then type the keywords into the input box.</p>
+                                                <ul style="list-style: disc;">
+                                                    <li><span style="font-weight: bold;">Contains</span> 
+			 returns descriptions that contain the exact string entered.</li>
+                                                    <li><span style="font-weight: bold;">Contains 
+			 Any</span> and <span style="font-weight: bold;">Contains All</span> 
+			 allow you to enter multiple keywords (separated by commas) 
+			 and returns descriptions that contain at least one (any) or 
+			 all of the keywords entered.</li>
+                                                    <li><span style="font-weight: bold;">Begins With</span> 
+			 returns descriptions where the exact string entered appears 
+			 at the start of the field.</li>
+                                                    <li><span style="font-weight: bold;">is</span> 
+			 returns descriptions where the exact string entered matches 
+			 the whole field.</li>
+                                                </ul>
+                                                <h2><a name="Record_Filter_Options" id="Record_Filter_Options"></a>Record 
+		 Filter Options</h2>
+                                                <p>When the descriptions can be obtained from more than one type 
+		 of analysis (e.g., when PFMEA failures can be copied from FMEA 
+		 causes, or when control plan operations can be copied from PFD 
+		 Worksheet operations), the headings in the table identify the 
+		 source. You can use the Record Filter to specify which source(s) 
+		 to include.</p>
+                                                <h3>FMEAs</h3>
+                                                <table class="NoHeading" cellspacing="0" width="750" align="center">
+                                                    <col width="280" />
+                                                    <col width="470" />
+                                                    <tr class="t1Row">
+                                                        <td class="t1Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">FMEA 
+				 Functions</p>
+                                                        </td>
+                                                        <td class="t2Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">FMEA 
+				 Functions<br />Next Higher Level Functions<br />Next Lower Level Functions<br />	FMEA Function Requirements<br />	System Hierarchy Items<br />	PFD Worksheet Operations<br />	P-Diagram Functions<br />	P-Diagram Functional Requirements<br />	P-Diagram Ideal Responses<br />	P-Diagram Piece-to-Piece<br />	P-Diagram Change Over Time<br />	P-Diagram Usage<br />	P-Diagram Environment<br />	P-Diagram System Interaction<br />DRBFM Functions</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="t2Row">
+                                                        <td class="t1Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">FMEA 
+				 Functions: Requirements</p>
+                                                        </td>
+                                                        <td class="t2Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">FMEA 
+				 Function Requirements<br />		FMEA Functions<br />Next Higher Level Functions<br />Next Lower Level Functions<br />P-Diagram Functions<br />P-Diagram Functional Requirements<br />P-Diagram Non-Functional Requirements<br />P-Diagram Input Signals<br />DRBFM Functions</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="t1Row">
+                                                        <td class="t1Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">FMEA Functions: Next Higher 
+				 Level Functions and Next Lower Level Functions</p>
+                                                        </td>
+                                                        <td class="t2Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">FMEA 
+				 Functions<br />Next Higher Level Functions<br />Next Lower Level Functions<br />FMEA Function Requirements<br />P-Diagram Functions<br />P-Diagram Functional Requirements<br />P-Diagram Ideal Responses<br />P-Diagram Piece-to-Piece<br />P-Diagram Change Over Time<br />P-Diagram Usage<br />P-Diagram Environment<br />P-Diagram System Interaction<br />DRBFM Functions</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="t2Row">
+                                                        <td class="t1Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">FMEA Functions: Next Lower 
+				 Level Item</p>
+                                                        </td>
+                                                        <td class="t2Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">FMEA 
+				 Function: Next Lower Level Items<br />	System Hierarchy Items</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="t1Row">
+                                                        <td class="t1Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">FMEA 
+				 Failures</p>
+                                                        </td>
+                                                        <td class="t2Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">FMEA 
+				 Failures<br />	P-Diagram Error States<br />	FMEA Causes<br />	FMEA Function Requirements<br />	PFD Worksheet Product Characteristics<br />DRBFM Concerns Related to Change<br />DRBFM Other Concerns</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="t2Row">
+                                                        <td class="t1Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">FMEA 
+				 Effects</p>
+                                                        </td>
+                                                        <td class="t2Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">FMEA 
+				 Effects<br />	FMEA Failures<br />	P-Diagram Error States<br />DRBFM Potential Effects of Concerns</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="t1Row">
+                                                        <td class="t1Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">FMEA 
+				 Causes</p>
+                                                        </td>
+                                                        <td class="t2Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">FMEA 
+				 Causes<br />	P-Diagram Piece-to-Piece<br />	P-Diagram Change Over Time<br />	P-Diagram Usage<br />	P-Diagram Environment<br />	P-Diagram System Interaction<br />	P-Diagram Control Factors<br />	PFD Worksheet Process Characteristics<br />DRBFM Potential Causes of Concerns<br />DRBFM Other Causes</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="t2Row">
+                                                        <td class="t1Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">FMEA 
+				 Controls</p>
+                                                        </td>
+                                                        <td class="t2Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">FMEA 
+				 Controls<br />	P-Diagram Control Factors<br />	Control Plan Methods<br />	DVP&amp;R Test/Specification Methods<br />DRBFM Current Design Controls - Detection<br />DRBFM Current Design Controls - Prevention</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="t1Row">
+                                                        <td class="t1Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">FMEA 
+				 Actions</p>
+                                                        </td>
+                                                        <td class="t2Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">FMEA 
+				 Actions<br />	DVP&amp;R Test/Specification Methods<br />DRBFM Recommended Actions - Design<br />DRBFM Recommended Actions - Validation/Test<br />DRBFM Recommended Actions - Manufacturing/Supplier<br />DRBFM Actions Taken</p>
+                                                        </td>
+                                                    </tr>
+                                                </table>
+                                                <p style="text-align: center;">&#160;</p>
+                                                <h3>P-Diagrams</h3>
+                                                <table class="NoHeading" cellspacing="0" width="750" align="center">
+                                                    <col width="280" />
+                                                    <col width="470" />
+                                                    <tr class="t1Row">
+                                                        <td class="t1Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">P-Diagram 
+				 Input Signal</p>
+                                                        </td>
+                                                        <td class="t2Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">P-Diagram 
+				 Input Signal<br />			System Hierarchy Items</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="t2Row">
+                                                        <td class="t1Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">P-Diagram 
+				 Control Factors</p>
+                                                        </td>
+                                                        <td class="t2Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">P-Diagram 
+				 Control Factors<br />			FMEA Causes</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="t1Row">
+                                                        <td class="t1Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">P-Diagram 
+				 Error States</p>
+                                                        </td>
+                                                        <td class="t2Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">P-Diagram 
+				 Error States<br />			FMEA Failures</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="t2Row">
+                                                        <td class="t1Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">P-Diagram 
+				 Ideal Response</p>
+                                                        </td>
+                                                        <td class="t2Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">P-Diagram 
+				 Ideal Response<br />			FMEA Functions</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="t1Row">
+                                                        <td class="t1Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">P-Diagram 
+				 Piece-to-Piece</p>
+                                                        </td>
+                                                        <td class="t2Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">P-Diagram 
+				 Piece-to-Piece<br />			FMEA Causes<br />			PFD Worksheet Product Characteristics<br />			Analysis Plan Assumptions</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="t2Row">
+                                                        <td class="t1Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">P-Diagram 
+				 Usage</p>
+                                                        </td>
+                                                        <td class="t2Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">P-Diagram 
+				 Usage<br />			Analysis Plan Conditions of Use</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="t1Row">
+                                                        <td class="t1Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">P-Diagram 
+				 Environment</p>
+                                                        </td>
+                                                        <td class="t2Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">P-Diagram 
+				 Environment<br />			Analysis Plan Conditions of Use</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="t2Row">
+                                                        <td class="t1Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">P-Diagram 
+				 Change Over Time</p>
+                                                        </td>
+                                                        <td class="t2Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">P-Diagram 
+				 Change Over Time<br />			FMEA Causes<br />			Analysis Plan Conditions of Use</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="t1Row">
+                                                        <td class="t1Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">P-Diagram 
+				 Functions</p>
+                                                        </td>
+                                                        <td class="t2Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">P-Diagram 
+				 Functions<br />			FMEA Functions<br />			FMEA Function Requirements</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="t2Row">
+                                                        <td class="t1Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">P-Diagram 
+				 Functional Requirements</p>
+                                                        </td>
+                                                        <td class="t2Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">P-Diagram 
+				 Functional Requirements<br />			FMEA Functions<br />			FMEA Function Requirements</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="t1Row">
+                                                        <td class="t1Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">P-Diagram 
+				 Non-Functional Requirements</p>
+                                                        </td>
+                                                        <td class="t2Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">P-Diagram 
+				 Non-Functional Requirements<br />			FMEA Function Requirements</p>
+                                                        </td>
+                                                    </tr>
+                                                </table>
+                                                <p>&#160;</p>
+                                                <h3>Control Plans</h3>
+                                                <table class="NoHeading" cellspacing="0" width="750" align="center">
+                                                    <col width="280" />
+                                                    <col width="470" />
+                                                    <tr class="t1Row">
+                                                        <td class="t1Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">Control 
+				 Plan Part/Process Numbers</p>
+                                                        </td>
+                                                        <td class="t2Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">Control 
+				 Plan Part/Process Numbers<br />		FMEA Function Op Seq Numbers<br />		PFD Worksheet Op Seq Numbers</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="t2Row">
+                                                        <td class="t1Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">Control 
+				 Plan Process Name/Operation Descriptions</p>
+                                                        </td>
+                                                        <td class="t2Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">Control 
+				 Plan Process Name/Operation Description<br />		FMEA Functions<br />		PFD Worksheet Operations</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="t1Row">
+                                                        <td class="t1Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">Control 
+				 Plan Product Characteristics</p>
+                                                        </td>
+                                                        <td class="t2Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">Control 
+				 Plan Product Characteristics<br />		PFD Worksheet Product Characteristics<br />		FMEA Causes<br />		FMEA Failures</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="t2Row">
+                                                        <td class="t1Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">Control 
+				 Plan Process Characteristics</p>
+                                                        </td>
+                                                        <td class="t2Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">Control 
+				 Plan Process Characteristics<br />		PFD Worksheet Process Characteristics<br />		FMEA Causes</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="t1Row">
+                                                        <td class="t1Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">Control 
+				 Plan Methods</p>
+                                                        </td>
+                                                        <td class="t2Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">Control 
+				 Plan Methods<br />		FMEA Controls</p>
+                                                        </td>
+                                                    </tr>
+                                                </table>
+                                                <h3>PFD Worksheets</h3>
+                                                <table class="NoHeading" cellspacing="0" width="750" align="center">
+                                                    <col width="280" />
+                                                    <col width="470" />
+                                                    <tr class="t2Row">
+                                                        <td class="t1Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">PFD 
+				 Worksheet Operation Descriptions</p>
+                                                        </td>
+                                                        <td class="t2Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">PFD 
+				 Worksheet Operation Description<br />			System Hierarchy Items</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="t1Row">
+                                                        <td class="t1Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">PFD 
+				 Worksheet Op Seq Numbers</p>
+                                                        </td>
+                                                        <td class="t2Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">PFD 
+				 Worksheet Op Seq Numbers<br />			System Hierarchy Item Reference Numbers</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="t2Row">
+                                                        <td class="t1Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">PFD 
+				 Worksheet Product Characteristics</p>
+                                                        </td>
+                                                        <td class="t2Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">PFD 
+				 Worksheet Product Characteristics<br />			P-Diagram Piece-to-Piece</p>
+                                                        </td>
+                                                    </tr>
+                                                </table>
+                                                <h3>DVP&amp;Rs</h3>
+                                                <table class="NoHeading" cellspacing="0" width="750" align="center">
+                                                    <col width="280" />
+                                                    <col width="470" />
+                                                    <tr class="t1Row">
+                                                        <td class="t1Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">DVP&amp;R 
+				 Test/Specification Methods</p>
+                                                        </td>
+                                                        <td class="t2Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">DVP&amp;R 
+				 Test/Specification Methods<br />			FMEA Controls<br />			FMEA Actions</p>
+                                                        </td>
+                                                    </tr>
+                                                </table>
+                                                <h3>DRBFMs</h3>
+                                                <table class="NoHeading" cellspacing="0" width="750" align="center">
+                                                    <col width="280" />
+                                                    <col width="470" />
+                                                    <tr class="t1Row">
+                                                        <td class="t1Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">DRBFM Functions</p>
+                                                        </td>
+                                                        <td class="t2Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">DRBFM Functions<br />FMEA Functions</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="t2Row">
+                                                        <td class="t1Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">DRBFM Concerns Related to Change</p>
+                                                        </td>
+                                                        <td class="t2Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">DRBFM Concerns Related to Change<br />FMEA Failures</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="t1Row">
+                                                        <td class="t1Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">DRBFM Other Concerns</p>
+                                                        </td>
+                                                        <td class="t2Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">DRBFM Other Concerns<br />FMEA Failures</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="t2Row">
+                                                        <td class="t1Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">DRBFM Potential Effects of Concerns</p>
+                                                        </td>
+                                                        <td class="t2Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">DRBFM Potential Effects of Concerns<br />FMEA Effects</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="t1Row">
+                                                        <td class="t1Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">DRBFM Potential Causes of Concerns</p>
+                                                        </td>
+                                                        <td class="t2Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">DRBFM Potential Causes of Concerns<br />FMEA Causes</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="t2Row">
+                                                        <td class="t1Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">DRBFM Other Causes</p>
+                                                        </td>
+                                                        <td class="t2Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">DRBFM Other Causes<br />FMEA Causes</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="t1Row">
+                                                        <td class="t1Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">DRBFM Current Design Controls - Detection</p>
+                                                        </td>
+                                                        <td class="t2Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">DRBFM Current Design Controls - Detection<br />FMEA Controls</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="t1Row">
+                                                        <td class="t1Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">DRBFM Current Design Controls - Prevention</p>
+                                                        </td>
+                                                        <td class="t2Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">DRBFM Current Design Controls - Prevention<br />FMEA Controls</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="t2Row">
+                                                        <td class="t1Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">DRBFM Recommended Actions - Design</p>
+                                                        </td>
+                                                        <td class="t2Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">DRBFM Recommended Actions - Design<br />FMEA Actions</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="t1Row">
+                                                        <td class="t1Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">DRBFM Recommended Actions - Validation/Test</p>
+                                                        </td>
+                                                        <td class="t2Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">DRBFM Recommended Actions - Validation/Test<br />FMEA Actions</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="t1Row">
+                                                        <td class="t1Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">DRBFM Recommended Actions - Manufacturing/Supplier</p>
+                                                        </td>
+                                                        <td class="t2Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">DRBFM Recommended Actions - Manufacturing/Supplier<br />FMEA Actions</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="t1Row">
+                                                        <td class="t1Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">DRBFM Actions Taken</p>
+                                                        </td>
+                                                        <td class="t2Col" style="vertical-align: Top;">
+                                                            <p style="text-align: left;">DRBFM Actions Taken<br />FMEA Actions</p>
+                                                        </td>
+                                                    </tr>
+                                                </table>
+                                                <!-- closing leftCol div -->
+                                            </div>
+                                            <div class="rightCol" data-mc-conditions="Primary.online_only">
+                                                <p>&#160;</p>
+                                                <!-- closing rightCol div -->
+                                            </div>
+                                            <!-- closing wrapper div -->
+                                        </div>
+                                    </div>
+                                    <p class="footer-text"><a href="copyright.htm"><span style="text-decoration: none;">© </span><span class="mc-variable Primary.Year variable">2023</span><span style="text-decoration: none;"> </span><span class="mc-variable Primary.Company variable">Hottinger Bruel &amp; Kjaer Inc.</span><span style="text-decoration: none;"> All rights reserved.</span></a>
+                                    </p>
+                                    <script type="text/javascript">/*<![CDATA[*/$('a[target="_blank"]').attr("rel", "noopener");/*]]>*/</script>
+                                </div>
+                            </div>
+                        </div>
+                    </div><a data-close="true"></a>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>

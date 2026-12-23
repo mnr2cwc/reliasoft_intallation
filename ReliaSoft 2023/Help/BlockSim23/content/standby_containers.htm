@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" class="_Skins_HTML5___Side_Navigation" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../" data-mc-has-content-body="True" data-mc-toc-path="RBDs and Fault Trees|Reliability Block Diagrams (RBDs)|Standby Configurations" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic;Default" data-mc-preload-images="false" data-mc-in-preview-mode="false">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><title>Standby Containers</title>
+        <script type="text/javascript" async="async" src="" data-consent-src="https://www.googletagmanager.com/gtag/js?id=UA-73405023-4" data-category-consent="cookie_cat_statistic">
+        </script>
+        <link href="../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/foundation.6.2.3.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <style>/*&lt;meta /&gt;*/
+
+.button.previous-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.next-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.separator-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.print-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.needs-pie
+{
+	behavior: url('../Resources/Scripts/PIE-no-motw.htc');
+}
+
+</style>
+        <link href="resources/stylesheets/styles.css" rel="stylesheet" type="text/css" />
+        <script src="../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../Resources/Scripts/purify.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.config.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/foundation.6.2.3_custom.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/plugins.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/MadCapAll.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="https://code.jquery.com/jquery-2.2.4.min.js">
+        </script>
+        <script>/*<![CDATA[*/
+			if (window.location.hostname == 'help.reliasoft.com') {
+			const head = document.getElementsByTagName('head')[0];
+			const script = document.createElement('script');
+			script.type = 'text/javascript';
+			script.src = 'https://policy.app.cookieinformation.com/uc.js';
+			head.appendChild(script);
+			}/*]]>*/
+		</script>
+        <script type="text/javascript">/* <![CDATA[ */
+			window.dataLayer = window.dataLayer || [];
+			function gtag(){dataLayer.push(arguments);}
+			gtag('js', new Date());
+
+			gtag('config', 'UA-73405023-4');
+		/* ]]> */</script>
+        <script type="text/javascript" data-category-consent="cookie_cat_statistic">/* <![CDATA[ */	
+			$(document).ready(function(){
+			/* ----- record search terms with no results ------ */      
+			if($(".total-results").length == 0) {
+			/* not search results page */
+			} else {
+			/* check for any DOM changes in results number */
+			$(".total-results").on('DOMSubtreeModified', function () {
+			var totalResults = $(this).text();
+			/* strip quotes from term string */
+			var searchTerm = $(".query").text().replace(/\"/g, "");
+			/* if results number equals zero, send analytics event */
+			if (totalResults == "0") {
+			gtag('event', 'No results', {
+			'event_category': 'search',
+			'event_label': searchTerm,
+			});
+			}
+			});
+			}
+			});
+		/* ]]> */</script>
+    </head>
+    <body>
+        <div class="foundation-wrap off-canvas-wrapper">
+            <div class="off-canvas-wrapper-inner" data-off-canvas-wrapper="">
+                <aside class="off-canvas position-left" role="navigation" id="offCanvas" data-off-canvas="" data-position="left" data-mc-ignore="true">
+                    <ul class="off-canvas-accordion vertical menu off-canvas-list" data-accordion-menu="" data-mc-back-link="Back" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="True" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True">
+                    </ul>
+                </aside>
+                <div class="off-canvas-content inner-wrap" data-off-canvas-content="">
+                    <div data-sticky-container="" class="title-bar-container">
+                        <nav class="title-bar tab-bar sticky" role="banner" data-sticky="" data-options="marginTop:0" style="width:100%" data-sticky-on="only screen and (max-width: 1279px)" data-mc-ignore="true"><a class="skip-to-content fluid-skip showOnFocus" href="#">Skip To Main Content</a>
+                            <div class="middle title-bar-section outer-row clearfix">
+                                <div class="menu-icon-container relative clearfix">
+                                    <div class="central-account-wrapper">
+                                        <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                            <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                                <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <button class="menu-icon" aria-label="Show Navigation Panel" data-toggle="offCanvas"><span></span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="title-bar-layout outer-row">
+                                <div class="logo-wrapper"><a class="logo" href="current_application_intro.htm" alt="Logo"></a>
+                                </div>
+                                <div class="navigation-wrapper nocontent">
+                                    <ul class="navigation clearfix" role="navigation" data-mc-css-tree-node-has-children="has-children" data-mc-css-sub-menu="sub-menu" data-mc-expand-event="mouseenter" data-mc-top-nav-menu="True" data-mc-max-depth="3" data-mc-include-icon="False" data-mc-include-indicator="False" data-mc-include-children="True" data-mc-include-siblings="True" data-mc-include-parent="True" data-mc-toc="True">
+                                        <li class="placeholder" style="visibility:hidden"><a>placeholder</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="central-account-wrapper">
+                                    <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                        <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                            <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="nav-search-wrapper">
+                                    <div class="nav-search row">
+                                        <form class="search" action="#">
+                                            <div class="search-bar search-bar-container needs-pie">
+                                                <input class="search-field needs-pie" type="search" aria-label="Search Field" placeholder="Search" />
+                                                <div class="search-filter-wrapper"><span class="invisible-label" id="search-filters-label">Filter: </span>
+                                                    <div class="search-filter" aria-haspopup="true" aria-controls="sf-content" aria-expanded="false" aria-label="Search Filter" title="All Files" role="button" tabindex="0">
+                                                    </div>
+                                                    <div class="search-filter-content" id="sf-content">
+                                                        <ul>
+                                                            <li>
+                                                                <button class="mc-dropdown-item" aria-labelledby="search-filters-label filterSelectorLabel-00001"><span id="filterSelectorLabel-00001">All Files</span>
+                                                                </button>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                                <div class="search-submit-wrapper" dir="ltr">
+                                                    <div class="search-submit" title="Search" role="button" tabindex="0"><span class="invisible-label">Submit Search</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </nav>
+                    </div>
+                    <div class="main-section">
+                        <div class="row outer-row sidenav-layout">
+                            <nav class="sidenav-wrapper">
+                                <div class="sidenav-container">
+                                    <ul class="off-canvas-accordion vertical menu sidenav" data-accordion-menu="" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu accordion-menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="False" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True" data-mc-side-nav-menu="True">
+                                    </ul>
+                                </div>
+                            </nav>
+                            <div class="body-container">
+                                <div data-mc-content-body="True">
+                                    <p class="page-title"> <span class="mc-variable Primary.Product variable">BlockSim</span> Version <span class="mc-variable Primary.Version4digit variable">2023</span> <span class="mc-variable Primary.Publication variable">Online Help</span></p>
+                                    <div class="nocontent">
+                                        <div class="MCBreadcrumbsBox_0 breadcrumbs" role="navigation" aria-label="Breadcrumbs" data-mc-breadcrumbs-divider=" / " data-mc-breadcrumbs-count="3" data-mc-toc="True"><span class="MCBreadcrumbsPrefix"> </span>
+                                        </div>
+                                    </div>
+                                    <div class="buttons popup-container clearfix topicToolbarProxy mc-component nocontent" style="mc-topic-toolbar-items: Home PreviousTopic NextTopic Back Forward Separator Print;">
+                                        <div class="button-group-container-left">
+                                            <button class="button needs-pie previous-topic-button" title="Navigate previous" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate previous">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <button class="button needs-pie next-topic-button" title="Navigate next" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate next">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <div class="button-separator">
+                                            </div>
+                                            <button class="button needs-pie print-button" title="Print">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Print">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div role="main" id="mc-main-content">
+                                        <div class="wrapper">
+                                            <div class="leftCol">
+                                                <h1><span class="mc-variable System.Title variable">Standby Containers</span>
+                                                </h1>
+                                                <div id="microcontent1">
+                                                    <p>Standby containers allow you to identify blocks or paths that 
+		 operate in a standby redundancy configuration. Each path in the 
+		 container consists of one or more blocks (connected in series 
+		 if there is more than one block in the path); one or more of the 
+		 paths in the container are active while one or more paths are 
+		 dormant (i.e., standby or quiescent). The dormant paths are available 
+		 to become active under specified circumstances. In BlockSim, the 
+		 standby container can also be configured to represent a switch 
+		 that must be triggered in order to transfer the activity to the 
+		 standby path (and then back to the original active path, if the 
+		 standby path later fails or if the original active path is set 
+		 to be reactivated after repair). Therefore, the standby container 
+		 can also have an assigned switch that describes the reliability 
+		 characteristics for the switch (i.e., the probability that the 
+		 switch will function properly when it is needed) and any maintenance 
+		 activities that apply to the switch.</p>
+                                                    <p>For example, suppose that a system contains two batteries but 
+		 requires only one functioning battery in order for the system 
+		 to succeed. At any given time, one battery operates while the 
+		 other waits in a standby state. In addition, the success of the 
+		 system depends on the successful switch from the active battery 
+		 to the standby battery, when required. If the active battery fails 
+		 and there is a successful switch from one battery to the other, 
+		 then the standby battery becomes active and the system continues 
+		 to operate. If the switch fails, then the system fails. The system 
+		 will also fail if the switch is successful but the standby battery 
+		 has failed while in a standby state.</p>
+                                                </div>
+                                                <p class="Note"><span style="font-style: italic;font-weight: bold;">Note:</span> 
+		 When analyzing diagrams with containers, the analysis and throughput 
+		 results are presented at the container level. In addition, optimization 
+		 via <a href="allocation_analysis.htm">allocation analysis</a> 
+		 is performed at the container level.</p>
+                                                <p>The figure shown next includes a standby container with three 
+		 items in standby redundancy configuration where one component 
+		 is active and the other two components are on standby. In this 
+		 configuration, one block in the container must be operating or, 
+		 because the container is part of a series configuration, the system 
+		 will fail.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/configuration_standby.png" alt="" title="" style="border: none;" border="0" />
+                                                </p>
+                                                <p>The container has properties that describe the way the container 
+		 behaves. A block inside a container, a <a href="contained_standby_blocks.htm">contained 
+		 block</a>, also has its own block properties.</p>
+                                                <p>To configure a standby container, in addition to the <a href="block_properties.htm">common 
+		 block properties</a>, you will need to specify the <span style="font-weight: bold;">Number 
+		 of active paths required</span>, which is the number of active 
+		 paths within the container that must succeed in order for the 
+		 container to succeed. If the required number of paths does not 
+		 succeed, then the container is considered to be failed.</p>
+                                                <p>Additional options are available for the standby container, 
+		 including:</p>
+                                                <ul style="list-style: disc;">
+                                                    <li><span style="font-weight: bold;">Set block as failed</span> 
+			 if selected, indicates that the container is failed (i.e., 
+			 the block is "off" or absent from the system). An 
+			 X will be displayed on the container to indicate that it is 
+			 failed. The block will be considered to be failed throughout 
+			 the entire analysis/simulation and no maintenance actions 
+			 will be performed (i.e., any failure and maintenance properties 
+			 will be ignored). This option can be used for "what-if" 
+			 analyses to investigate the impact of a block on system metrics 
+			 such as reliability, availability, throughput, etc. You can 
+			 also set this option by selecting the block in the diagram 
+			 and choosing <span style="font-weight: bold;">Diagram &gt; 
+			 Settings &gt; Set Block as Failed</span>.</li>
+                                                </ul>
+                                                <p style="text-align: center;">
+                                                    <img src="images/icon_set_block_as_failed.png" alt="" title="" style="border: none;" border="0" />
+                                                </p>
+                                                <p class="indent-level1">When this option is selected, no other 
+		 properties will be available for the block; note, however, that 
+		 any properties you have already specified are simply hidden because 
+		 they are not relevant. The settings will reappear if you clear 
+		 the <span style="font-weight: bold;">Set block as failed</span> 
+		 option.</p>
+                                                <ul style="list-style: disc;">
+                                                    <li><span style="font-weight: bold;">Adjust Numerical Convergence 
+			 Settings</span> opens the <a href="container_algorithm_setup.htm">Algorithm 
+			 Setup window</a>, which allows you to modify the parameters 
+			 of the numerical integration that is used in analyzing the 
+			 container, as well as to specify a level of accuracy that 
+			 should be reached during calculations. This option is available 
+			 only for analytical diagrams.</li>
+                                                    <li>The <span style="font-weight: bold;">Switch</span> field 
+			 allows you to create or select a <a href="switches.htm">switch</a> 
+			 resource, which defines the standby container as a switch 
+			 that is necessary to transfer the activity from active to 
+			 standby blocks. The switch resource includes information on 
+			 the reliability of the switch itself and of the switch action, 
+			 any restarts and any maintenance tasks that apply to the switch.</li>
+                                                </ul>
+                                                <p>For standby containers in simulation diagrams, you can also 
+		 specify <a href="block_throughput_properties.htm">throughput properties</a>, 
+		 which define the amount of output that can be processed by the 
+		 block in a given period of time.</p>
+                                                <p><a name="standby_order"></a>If a standby container has more than one contained block in 
+		 a standby state, you can specify the order in which the standby 
+		 blocks are used. To do this, select the standby container and 
+		 choose <span style="font-weight: bold;">Diagram &gt; Properties 
+		 &gt; Standby Settings &gt; Set Standby Orders</span> or click 
+		 the <span style="font-weight: bold;">Set Standby Orders</span> 
+		 icon in the Block Properties window for the standby container.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/icon_standby_orders.png" alt="" title="" style="border: none;" border="0" />
+                                                </p>
+                                                <p>In the Standby Blocks Order window that appears, the standby 
+		 blocks are displayed in the order in which they will be used. 
+		 Select a block and use the up and down arrows that appear in its 
+		 order number cell to move the block up and down the list. For 
+		 example, in the window shown next, you would click the down arrow 
+		 once to move Block 5 down one position; the result would be that 
+		 Block 4 would be used first, then Block 5, then Block 3.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/standby_blocks_order.png" alt="" title="" style="border: none;" border="0" />
+                                                </p>
+                                                <!-- closing leftCol div -->
+                                            </div>
+                                            <div class="rightCol" data-mc-conditions="Primary.online_only">
+                                                <h4>Related Topics and Links</h4>
+                                                <ul>
+                                                    <li style="text-align: left;"><a href="contained_standby_blocks.htm">Contained 
+			 Standby Blocks</a>
+                                                    </li>
+                                                    <li style="text-align: left;"><a href="switches.htm">Switches</a>
+                                                    </li>
+                                                    <li style="text-align: left;"><a href="standby_configurations_without_containers.htm">Standby 
+			 Configurations without Containers</a>
+                                                    </li>
+                                                    <li style="text-align: left;"><a href="reliability_block_diagrams__rbds_.htm">Reliability 
+			 Block Diagrams (RBDs)</a>
+                                                    </li>
+                                                    <li style="text-align: left;"><a href="block_properties.htm">Block 
+			 Properties</a>
+                                                    </li>
+                                                    <li style="text-align: left;">
+                                                        <img src="images/icon_external_reference_book.png" alt="" style="border: none;" border="0" /> &#160;<a href="http://www.reliawiki.org/index.php/Time-Dependent_System_Reliability_(Analytical)#Standby_Components" target="_blank">ReliaWiki: Standby Configurations (Analytical)</a></li>
+                                                    <li style="text-align: left;">
+                                                        <img src="images/icon_external_reference_book.png" alt="" style="border: none;" border="0" /> &#160;<a href="http://www.reliawiki.org/index.php/Repairable_Systems_Analysis_Through_Simulation#Standby_Containers" target="_blank">ReliaWiki: Standby Configurations (Simulation)</a></li>
+                                                    <li style="text-align: left;">
+                                                        <img src="images/icon_external_example.png" alt="" style="border: none;" border="0" /> &#160;<a href="http://www.reliawiki.org/index.php/Standby_Configuration_Example" target="_blank">Standby Configuration Example</a></li>
+                                                </ul>
+                                                <!-- closing rightCol div -->
+                                            </div>
+                                            <!-- closing wrapper div -->
+                                        </div>
+                                    </div>
+                                    <p class="footer-text"><a href="copyright.htm"><span style="text-decoration: none;">© </span><span class="mc-variable Primary.Year variable">2023</span><span style="text-decoration: none;"> </span><span class="mc-variable Primary.Company variable">Hottinger Bruel &amp; Kjaer Inc.</span><span style="text-decoration: none;"> All rights reserved.</span></a>
+                                    </p>
+                                    <script type="text/javascript">/*<![CDATA[*/$('a[target="_blank"]').attr("rel", "noopener");/*]]>*/</script>
+                                </div>
+                            </div>
+                        </div>
+                    </div><a data-close="true"></a>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>

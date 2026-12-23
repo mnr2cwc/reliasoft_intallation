@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" class="_Skins_HTML5___Side_Navigation" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../" data-mc-has-content-body="True" data-mc-toc-path="Simulation Diagrams|Maintainability/Availability Simulation" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic;Default" data-mc-preload-images="false" data-mc-in-preview-mode="false">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><title>Maintainability/Availability Simulation Window</title>
+        <script type="text/javascript" async="async" src="" data-consent-src="https://www.googletagmanager.com/gtag/js?id=UA-73405023-4" data-category-consent="cookie_cat_statistic">
+        </script>
+        <link href="../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/foundation.6.2.3.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <style>/*&lt;meta /&gt;*/
+
+.button.previous-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.next-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.separator-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.print-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.needs-pie
+{
+	behavior: url('../Resources/Scripts/PIE-no-motw.htc');
+}
+
+</style>
+        <link href="resources/stylesheets/styles.css" rel="stylesheet" type="text/css" />
+        <script src="../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../Resources/Scripts/purify.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.config.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/foundation.6.2.3_custom.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/plugins.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/MadCapAll.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="https://code.jquery.com/jquery-2.2.4.min.js">
+        </script>
+        <script>/*<![CDATA[*/
+			if (window.location.hostname == 'help.reliasoft.com') {
+			const head = document.getElementsByTagName('head')[0];
+			const script = document.createElement('script');
+			script.type = 'text/javascript';
+			script.src = 'https://policy.app.cookieinformation.com/uc.js';
+			head.appendChild(script);
+			}/*]]>*/
+		</script>
+        <script type="text/javascript">/* <![CDATA[ */
+			window.dataLayer = window.dataLayer || [];
+			function gtag(){dataLayer.push(arguments);}
+			gtag('js', new Date());
+
+			gtag('config', 'UA-73405023-4');
+		/* ]]> */</script>
+        <script type="text/javascript" data-category-consent="cookie_cat_statistic">/* <![CDATA[ */	
+			$(document).ready(function(){
+			/* ----- record search terms with no results ------ */      
+			if($(".total-results").length == 0) {
+			/* not search results page */
+			} else {
+			/* check for any DOM changes in results number */
+			$(".total-results").on('DOMSubtreeModified', function () {
+			var totalResults = $(this).text();
+			/* strip quotes from term string */
+			var searchTerm = $(".query").text().replace(/\"/g, "");
+			/* if results number equals zero, send analytics event */
+			if (totalResults == "0") {
+			gtag('event', 'No results', {
+			'event_category': 'search',
+			'event_label': searchTerm,
+			});
+			}
+			});
+			}
+			});
+		/* ]]> */</script>
+    </head>
+    <body>
+        <div class="foundation-wrap off-canvas-wrapper">
+            <div class="off-canvas-wrapper-inner" data-off-canvas-wrapper="">
+                <aside class="off-canvas position-left" role="navigation" id="offCanvas" data-off-canvas="" data-position="left" data-mc-ignore="true">
+                    <ul class="off-canvas-accordion vertical menu off-canvas-list" data-accordion-menu="" data-mc-back-link="Back" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="True" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True">
+                    </ul>
+                </aside>
+                <div class="off-canvas-content inner-wrap" data-off-canvas-content="">
+                    <div data-sticky-container="" class="title-bar-container">
+                        <nav class="title-bar tab-bar sticky" role="banner" data-sticky="" data-options="marginTop:0" style="width:100%" data-sticky-on="only screen and (max-width: 1279px)" data-mc-ignore="true"><a class="skip-to-content fluid-skip showOnFocus" href="#">Skip To Main Content</a>
+                            <div class="middle title-bar-section outer-row clearfix">
+                                <div class="menu-icon-container relative clearfix">
+                                    <div class="central-account-wrapper">
+                                        <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                            <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                                <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <button class="menu-icon" aria-label="Show Navigation Panel" data-toggle="offCanvas"><span></span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="title-bar-layout outer-row">
+                                <div class="logo-wrapper"><a class="logo" href="current_application_intro.htm" alt="Logo"></a>
+                                </div>
+                                <div class="navigation-wrapper nocontent">
+                                    <ul class="navigation clearfix" role="navigation" data-mc-css-tree-node-has-children="has-children" data-mc-css-sub-menu="sub-menu" data-mc-expand-event="mouseenter" data-mc-top-nav-menu="True" data-mc-max-depth="3" data-mc-include-icon="False" data-mc-include-indicator="False" data-mc-include-children="True" data-mc-include-siblings="True" data-mc-include-parent="True" data-mc-toc="True">
+                                        <li class="placeholder" style="visibility:hidden"><a>placeholder</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="central-account-wrapper">
+                                    <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                        <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                            <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="nav-search-wrapper">
+                                    <div class="nav-search row">
+                                        <form class="search" action="#">
+                                            <div class="search-bar search-bar-container needs-pie">
+                                                <input class="search-field needs-pie" type="search" aria-label="Search Field" placeholder="Search" />
+                                                <div class="search-filter-wrapper"><span class="invisible-label" id="search-filters-label">Filter: </span>
+                                                    <div class="search-filter" aria-haspopup="true" aria-controls="sf-content" aria-expanded="false" aria-label="Search Filter" title="All Files" role="button" tabindex="0">
+                                                    </div>
+                                                    <div class="search-filter-content" id="sf-content">
+                                                        <ul>
+                                                            <li>
+                                                                <button class="mc-dropdown-item" aria-labelledby="search-filters-label filterSelectorLabel-00001"><span id="filterSelectorLabel-00001">All Files</span>
+                                                                </button>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                                <div class="search-submit-wrapper" dir="ltr">
+                                                    <div class="search-submit" title="Search" role="button" tabindex="0"><span class="invisible-label">Submit Search</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </nav>
+                    </div>
+                    <div class="main-section">
+                        <div class="row outer-row sidenav-layout">
+                            <nav class="sidenav-wrapper">
+                                <div class="sidenav-container">
+                                    <ul class="off-canvas-accordion vertical menu sidenav" data-accordion-menu="" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu accordion-menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="False" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True" data-mc-side-nav-menu="True">
+                                    </ul>
+                                </div>
+                            </nav>
+                            <div class="body-container">
+                                <div data-mc-content-body="True">
+                                    <p class="page-title"> <span class="mc-variable Primary.Product variable">BlockSim</span> Version <span class="mc-variable Primary.Version4digit variable">2023</span> <span class="mc-variable Primary.Publication variable">Online Help</span></p>
+                                    <div class="nocontent">
+                                        <div class="MCBreadcrumbsBox_0 breadcrumbs" role="navigation" aria-label="Breadcrumbs" data-mc-breadcrumbs-divider=" / " data-mc-breadcrumbs-count="3" data-mc-toc="True"><span class="MCBreadcrumbsPrefix"> </span>
+                                        </div>
+                                    </div>
+                                    <div class="buttons popup-container clearfix topicToolbarProxy mc-component nocontent" style="mc-topic-toolbar-items: Home PreviousTopic NextTopic Back Forward Separator Print;">
+                                        <div class="button-group-container-left">
+                                            <button class="button needs-pie previous-topic-button" title="Navigate previous" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate previous">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <button class="button needs-pie next-topic-button" title="Navigate next" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate next">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <div class="button-separator">
+                                            </div>
+                                            <button class="button needs-pie print-button" title="Print">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Print">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div role="main" id="mc-main-content">
+                                        <div class="wrapper">
+                                            <div class="leftCol">
+                                                <h1><span class="mc-variable System.Title variable">Maintainability/Availability Simulation Window</span>
+                                                </h1>
+                                                <p>BlockSim's simulations are based on the component characteristics 
+		 and the reliability-wise system configuration of the diagram. 
+		 To simulate a diagram, choose <span style="font-weight: bold;">Simulation 
+		 &gt; Simulation &gt; Simulate</span> or click the <span style="font-weight: bold;">Simulate</span> 
+		 icon.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/icon_simulate.png" alt="" title="" style="border: none;" border="0" />
+                                                </p>
+                                                <p>The Maintainability/Availability Simulation window will open. 
+		 This window allows you to specify the settings to be used in simulating 
+		 an RBD or fault tree.</p>
+                                                <p>The <span style="font-weight: bold;">Analysis Settings</span> 
+		 link at the bottom of the Maintainability/Availability Simulation 
+		 window displays a message that shows the settings you have specified 
+		 on the <a href="simulation_diagram_control_panel.htm#Control_Panel_Analysis_Settings_Page">Analysis 
+		 Settings page</a> of the diagram's control panel. These settings 
+		 determine whether subdiagram results will be included in the results; 
+		 whether a throughput simulation will be performed and, if so, 
+		 whether point results will be reported; and whether a system downtime 
+		 threshold has been specified. You can edit these settings via 
+		 the diagram's control panel.</p>
+                                                <p>The area at the top of the Maintainability/Availability Simulation 
+		 window displays the <a href="simulation_status_display.htm">status 
+		 of the simulation</a>.</p>
+                                                <p>During simulation, you can click <span style="font-weight: bold;">Cancel</span> 
+		 to stop the simulation at the current point. The results will 
+		 be provided for the simulations (if any) that were completed before 
+		 you stopped the process. When simulation is complete, you can 
+		 click the <span style="font-weight: bold;">Details</span> button 
+		 to view the results of the simulation in the Results Explorer. 
+		 Click the <span style="font-weight: bold;">Simulate</span> button 
+		 to re-run the simulation.</p>
+                                                <p class="Note"><span style="font-weight: bold;font-style: italic;">Note:</span> 
+		 Once you have simulated a diagram, the settings you have specified 
+		 in the Maintainability/Availability Simulation window are saved 
+		 along with the diagram so that you or another user can easily 
+		 simulate the diagram again using the same settings. The first 
+		 time you simulate a diagram, the settings default to the settings 
+		 used for the last simulation that was performed on your computer.</p>
+                                                <h2><a name="choosing_a_simulation_type" id="choosing_a_simulation_type"></a>Choosing 
+		 a Simulation Type</h2>
+                                                <p>There are two basic types of simulation that you can perform: 
+		 <span style="font-weight: bold;">standard simulations</span> and 
+		 <span style="font-weight: bold;">log of simulations</span>.</p>
+                                                <ul style="list-style: disc;">
+                                                    <li>When you perform standard simulations, the metrics in 
+			 the <a href="results_explorer.htm">Results Explorer</a> are 
+			 obtained by calculating the average of the results from all 
+			 of the simulation runs.</li>
+                                                    <li>Saving a log of simulations, on the other hand, provides 
+			 a set of individual simulation results that can be used to 
+			 analyze variability within the simulation results and a set 
+			 of average results in the Results Explorer.</li>
+                                                </ul>
+                                                <p class="indent-level1">For more information about how you might 
+		 use the log of simulations, please read "An Application of 
+		 BlockSim's Log of Simulations" at: <a href="http://www.weibull.com/hotwire/issue97/relbasics97.htm" target="_blank">http://www.weibull.com/hotwire/issue97/relbasics97.htm</a>. 
+		 (Note that this article uses BlockSim 7, but the theory remains 
+		 the same.)</p>
+                                                <p>In addition to having different purposes, the simulations are 
+		 based on different randomly generated numbers. To understand this, 
+		 suppose you are interested in the reliability/maintainability 
+		 performance for a system and you want to use simulation to estimate 
+		 useful metrics, such as the mean availability and the total expected 
+		 downtime after 1,000 hours of operation.</p>
+                                                <p>Assume that you run 100 simulations for the 1,000 hour mission 
+		 time using standard simulations and a seed of 1. In this case, 
+		 the simulation routine will draw from a single stream of randomly 
+		 generated numbers, generated using the seed of 1, for the series 
+		 of 100 simulations. Therefore, the results will be <a href="a_note_about_repeatability_of_results_under_simulation.htm">reproducible</a> 
+		 if you perform the exact same set of simulations again, using 
+		 the same seed, for the exact same diagram.</p>
+                                                <p>Now suppose that you want to perform a more in-depth exploration 
+		 that will help you to analyze the variability within the simulation 
+		 results. For that purpose, let's assume that you select to save 
+		 a log of simulations using 100 seeds with a starting seed of 1. 
+		 BlockSim will perform one simulation using the seed of 1, then 
+		 will increment the seed by 1 and perform a second simulation using 
+		 a seed of 2 (1 + 1 = 2), and so on until the utility has performed 
+		 100 separate simulations. In this case, each simulation draws 
+		 from a separate stream of randomly generated numbers. The first 
+		 simulation will utilize a stream with seed = 1, the second simulation 
+		 will utilize a stream with seed = 2, and so on. Because of this, 
+		 the average results that are shown in the Results Explorer when 
+		 you have selected to save a log of simulations will not be the 
+		 same as those that are shown when you have performed basic simulation.</p>
+                                                <p>To perform each of these types of simulation, select the simulation 
+		 type in the <span style="font-weight: bold;">Advanced Options</span> 
+		 drop-down menu and then specify the simulation settings.</p>
+                                                <h2><a name="specifying_the_simulation_settings" id="specifying_the_simulation_settings"></a>Specifying 
+		 the Simulation Settings</h2>
+                                                <p>For all simulation types, you will do the following:</p>
+                                                <ul style="list-style: disc;">
+                                                    <li>Enter the <span style="font-weight: bold;">Simulation 
+			 End Time</span>. Specify the time and the units of time used. 
+			 Unless you have selected the <span style="font-weight: bold;">Standard 
+			 Simulations - Interval</span> simulation type, simulations 
+			 begin at time = 0. In these cases, the simulation end time 
+			 is equivalent to the duration of the simulation.</li>
+                                                    <li>In the <span style="font-weight: bold;">Point Results 
+			 Every</span> field, specify the frequency at which the simulation 
+			 will return results. For example, if you have entered <span style="font-weight: bold;">100 hours</span> in the <span style="font-weight: bold;">Simulation 
+			 End Time</span> field and you enter <span style="font-weight: bold;">10 
+			 hours</span> in the <span style="font-weight: bold;">Point 
+			 Results Every</span> field, the simulation will run from 0 
+			 to 100 hours and point results will be available at 10 hours, 
+			 20 hours, 30 hours and so on.</li>
+                                                    <li>If you need your results to be repeatable, you will 
+			 use a seed to specify a starting point from which the random 
+			 numbers used in simulation will be generated. The same random 
+			 numbers and, therefore, the same simulation results will be 
+			 generated when the same seed value is used.
+                   <ul style="list-style: disc;"><li>
+				For standard simulations, select the 
+				<span style="font-weight: bold;">Use 
+				 a Seed</span> check box in the <span style="font-weight: bold;">Advanced 
+				 Options</span> drop-down menu and enter a seed.</li><li>
+				For a log of simulations, select the 
+				<span style="font-weight: bold;">Use 
+				 Starting Seed</span> check box in the 
+				<span style="font-weight: bold;">Advanced 
+				 Options</span> drop-down menu and enter the seed to be 
+				 used for the first simulation. BlockSim will perform one 
+				 simulation using the starting seed, then will increment 
+				 the seed by 1 and perform a second simulation using that 
+				 seed and so on until the utility has performed the number 
+				 of simulations specified in the 
+				<span style="font-weight: bold;">Number 
+				 of Seeds</span> field.</li></ul></li>
+                                                    <li><a name="excluded_tasks" id="excluded_tasks"></a>You can specify task types to exclude from 
+			 the simulation, allowing you to create results and plots for 
+			 a certain set of conditions. For example, you might exclude 
+			 all preventive tasks to get a sense of how a corrective-only 
+			 maintenance strategy differs from one incorporating preventive 
+			 maintenance. To exclude task types, simply select the relevant 
+			 check box(es) in the <span style="font-weight: bold;">Comparative 
+			 Options</span> drop-down menu. You can exclude all corrective 
+			 tasks, inspection tasks (not including the inspection portion 
+			 of on condition tasks), preventive tasks and/or on condition 
+			 tasks. If any task type is selected for exclusion, a warning 
+			 light will be displayed on the <span style="font-weight: bold;">Comparative 
+			 Options</span> menu in this window. Additionally, the exclusion will be indicated in the <a href="simulation_plots.htm">simulation plots</a>, the <a href="system_overview.htm">System Overview results worksheet</a> and the <a href="simulation_results_in_an_fmra.htm">FMRA</a> (if applicable).</li>
+                                                </ul>
+                                                <p>The remaining settings depend on the type of simulation you 
+		 are running.</p>
+                                                <h3>Standard Simulations</h3>
+                                                <p>For standard simulations with a fixed number of simulations:</p>
+                                                <ul style="list-style: disc;">
+                                                    <li>Enter the <span style="font-weight: bold;">Number of 
+			 Simulations</span> to be performed.</li>
+                                                </ul>
+                                                <p>For standard simulations with a variable number of simulations:</p>
+                                                <ul style="list-style: disc;">
+                                                    <li>Specify the <span style="font-weight: bold;">Maximum 
+			 Number of Simulations</span> to be performed.</li>
+                                                    <li>In the <span style="font-weight: bold;">Convergence 
+			 Criteria</span> field, specify the standard deviation for 
+			 a key simulation result. The simulation will continue until 
+			 this standard deviation target is reached in the simulation 
+			 results or until the maximum number of simulations have been 
+			 performed, whichever comes first.</li>
+                                                </ul>
+                                                <p>For standard simulations over a specified interval of time:</p>
+                                                <ul style="list-style: disc;">
+                                                    <li>Enter the <span style="font-weight: bold;">Simulation 
+			 Start Time</span>. Specify the time and the units of time 
+			 used. The simulation duration will be equal to <span style="font-weight: bold;">Simulation 
+			 End Time</span> - <span style="font-weight: bold;">Simulation 
+			 Start Time</span>.</li>
+                                                    <li>Enter the <span style="font-weight: bold;">Number of 
+			 Simulations</span> to be performed.</li>
+                                                </ul>
+                                                <h3>Log of Simulations</h3>
+                                                <ul style="list-style: disc;">
+                                                    <li>Specify the <span style="font-weight: bold;">Number 
+			 of Seeds</span> to be used (i.e., the number of simulations).</li>
+                                                    <li>Click the <span style="font-weight: bold;">Select Results</span> 
+			 link to open the Select Results window, which allows you to 
+			 select the items you want to log individual simulation results 
+			 for and select which results for those items you want to save 
+			 in the log.</li>
+                                                </ul>
+                                                <p style="text-align: center;">
+                                                    <img src="images/select_results_window.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <p class="indent-level1">In the <span style="font-weight: bold;">Options</span> 
+		 area, you can select or clear individual results or select/clear 
+		 the check box for a result category to select/clear all of the 
+		 results in that category. You also can select or clear all results 
+		 by selecting/clearing the Options check box.</p>
+                                                <p class="indent-level1">In the lower left corner of the window, 
+		 click the button corresponding to the desired item type to open 
+		 a window that allows you to select the items of that type for 
+		 which results will be saved in the log. For example, click <span style="font-weight: bold;">Select Blocks</span> to open the Select 
+		 Blocks window. To select a block so that results for it will be 
+		 saved in the log, select the box next to the block's name and 
+		 click <span style="font-weight: bold;">OK</span>. Selecting or 
+		 clearing the check box beside the category name will select or 
+		 clear all of the items.</p>
+                                                <p class="indent-level1">If you have selected to save a block result, 
+		 crew result or pool result, you must specify at least one item 
+		 of the corresponding type to save results for. For example, if 
+		 you have selected to save block downtime results but have not 
+		 selected any blocks to save results for, a warning message will 
+		 appear telling you that there are no results to be displayed. 
+		 Click <span style="font-weight: bold;">OK</span> and select a 
+		 block.</p>
+                                                <ul style="list-style: disc;">
+                                                    <li>In the <span style="font-weight: bold;">Log of Simulations 
+			 Results</span> area, select whether you want the log sent 
+			 to Excel or saved as a tab-delimited text file. If you save 
+			 the log as a tab-delimited text file, you can choose to save 
+			 it as an embedded attachment within the project or you can 
+			 click <span style="font-weight: bold;">Browse</span> to specify 
+			 an external location and filename for the file.</li>
+                                                </ul>
+                                                <h2><a name="about_threads" id="about_threads"></a>About Threads</h2>
+                                                <p>For any simulation type, you can run simulations in multiple 
+		 threads, which may improve performance and save time when simulating 
+		 complex diagrams. The <span style="font-weight: bold;">Number 
+		 of Threads</span> field in the <span style="font-weight: bold;">Advanced 
+		 Options</span> drop-down menu allows you to specify the number 
+		 of threads to use for simulation. In general, using twice as many 
+		 threads as the number of cores in your computer is appropriate; 
+		 a ratio of threads to cores greater than this 2:1 ratio is likely 
+		 to degrade performance. To have the application automatically 
+		 determine the number of cores in your system and set the number 
+		 of threads accordingly, click the <span style="font-weight: bold;">Calculate</span> 
+		 icon beside the <span style="font-weight: bold;">Number of Threads</span> 
+		 field.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/icon_calculate.png" alt="" title="" style="border: none;" border="0" />
+                                                </p>
+                                                <p>The number of threads you use affects repeatability of results. 
+		 In order for your results to be repeatable, you must use the same 
+		 number of threads and the same seed each time you simulate the 
+		 diagram. When you are using multithreading, the seed that you 
+		 specify in the <span style="font-weight: bold;">Advanced Options</span> 
+		 drop-down menu is the seed for the first thread; seeds for additional 
+		 threads are sequential (e.g., if you are using 3 threads and your 
+		 starting seed is 7, the threads will use 7, 8 and 9 as the starting 
+		 points for random number generation).</p>
+                                                <!-- closing leftCol div -->
+                                            </div>
+                                            <div class="rightCol" data-mc-conditions="Primary.online_only">
+                                                <h4>Related Topics and Links</h4>
+                                                <ul>
+                                                    <li style="text-align: left;"><a href="simulation_status_display.htm">Simulation 
+			 Status Display</a>
+                                                    </li>
+                                                    <li style="text-align: left;"><a href="a_note_about_repeatability_of_results_under_simulation.htm">A 
+			 Note About Repeatability of Results</a>
+                                                    </li>
+                                                    <li style="text-align: left;"><a href="simulation_diagram_control_panel.htm#Control_Panel_Analysis_Settings_Page">Analysis 
+			 Settings Page</a>
+                                                    </li>
+                                                    <li style="text-align: left;"><a href="simulation_batch_mode.htm">Simulation 
+			 Batch Mode</a>
+                                                    </li>
+                                                    <li style="text-align: left;"><a href="simulation_diagrams.htm">Simulation 
+			 Diagrams</a>
+                                                    </li>
+                                                    <h4>In This Topic</h4>
+                                                    <ul>
+                                                        <li style="text-align: left;"><a href="#choosing_a_simulation_type">Choosing 
+			 a Simulation Type</a>
+                                                        </li>
+                                                        <li style="text-align: left;"><a href="#specifying_the_simulation_settings">Specifying 
+			 the Simulation Settings</a>
+                                                        </li>
+                                                        <li style="text-align: left;"><a href="#about_threads">About 
+			 Threads</a>
+                                                        </li>
+                                                    </ul>
+                                                    <!-- closing rightCol div -->
+                                                </ul>
+                                            </div>
+                                            <!-- closing wrapper div -->
+                                        </div>
+                                    </div>
+                                    <p class="footer-text"><a href="copyright.htm"><span style="text-decoration: none;">© </span><span class="mc-variable Primary.Year variable">2023</span><span style="text-decoration: none;"> </span><span class="mc-variable Primary.Company variable">Hottinger Bruel &amp; Kjaer Inc.</span><span style="text-decoration: none;"> All rights reserved.</span></a>
+                                    </p>
+                                    <script type="text/javascript">/*<![CDATA[*/$('a[target="_blank"]').attr("rel", "noopener");/*]]>*/</script>
+                                </div>
+                            </div>
+                        </div>
+                    </div><a data-close="true"></a>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>
