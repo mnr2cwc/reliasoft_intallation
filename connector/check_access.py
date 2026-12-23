@@ -52,20 +52,24 @@ def read_effect(ole, provider, path):
             return command.ExecuteScalar() == "Effect 1"
 
 
-def test_windows_helper(data):
+def test_windows_helper(data, *, rsdb=False):
     """Only pass temporary copies of the known demo to the 32-bit process."""
     root = os.environ.get("SystemRoot")
     if not root:
         print("Cannot find the Windows installation.")
         return 2
     shell = Path(root) / "SysWOW64" / "WindowsPowerShell" / "v1.0" / "powershell.exe"
-    script = Path(__file__).resolve().with_name("check_access32.ps1")
+    script = Path(__file__).resolve().with_name(
+        "check_rsdb32.ps1" if rsdb else "check_access32.ps1")
     if not shell.is_file() or not script.is_file():
-        print("Need 32-bit Windows PowerShell and connector/check_access32.ps1.")
+        print(f"Need 32-bit Windows PowerShell and connector/{script.name}.")
         return 2
     with TemporaryDirectory() as folder:
-        for i in range(len(ACE) + 1):
-            (Path(folder) / f"sample{i}.mdb").write_bytes(data)
+        if rsdb:
+            (Path(folder) / SAMPLE).write_bytes(data)
+        else:
+            for i in range(len(ACE) + 1):
+                (Path(folder) / f"sample{i}.mdb").write_bytes(data)
         print("Testing 32-bit providers on temporary copies only.", flush=True)
         try:
             result = subprocess.run(
@@ -82,8 +86,11 @@ def test_windows_helper(data):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--test-32", action="store_true",
-                        help="Use 32-bit Windows PowerShell to read, edit and reopen temporary demo copies.")
+    tests = parser.add_mutually_exclusive_group()
+    tests.add_argument("--test-32", action="store_true",
+                       help="Use 32-bit Windows PowerShell to read, edit and reopen temporary demo copies.")
+    tests.add_argument("--test-rsdb", action="store_true",
+                       help="Try the installed ReliaSoft 2023 database component on a temporary demo copy.")
     args = parser.parse_args()
     if sys.platform != "win32":
         print("Run this check on the Windows laptop.")
@@ -104,8 +111,8 @@ def main():
     if hashlib.sha256(data).hexdigest() != SHA256:
         print("Read test skipped. The file does not match the original demo.")
         return 2
-    if args.test_32:
-        return test_windows_helper(data)
+    if args.test_32 or args.test_rsdb:
+        return test_windows_helper(data, rsdb=args.test_rsdb)
     try:
         from pythonnet import load
         load("netfx")

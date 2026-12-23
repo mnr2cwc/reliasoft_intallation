@@ -116,6 +116,18 @@ fmAnalysis  (ProjectID, AnalysisID)
       fmEffectGrouped (EffectID, GroupedEffectID, Indx, Dsc, severity fields)
 ```
 
+## Windows RSDB experiment for the supplied demo
+
+The public members of `ReliaSoftAPI23.Repository` in 23.0.1.1383 do not expose the live connection or a SQL command factory. The separate `RSDB.DLL` 23.0.1.0 exposes a public `RSConnection` constructor taking a filename, and `CreateCommand` returns a .NET database command. This is an experimental use of an installed component. Vendor support and Windows behavior are unverified.
+
+From the repo root, run the following with the usual 64-bit Windows Python and a licensed 32-bit ReliaSoft 2023 installation. This test needs no pip install or Java. For a custom installation, set `XFMEA_API_DIR` to the trusted installed folder containing `RSDB.DLL` and `RSOfficeDataStructures.DLL`.
+
+```powershell
+python .\connector\check_access.py --test-rsdb
+```
+
+The 32-bit Windows PowerShell helper opens a separate session using the default login on a disposable copy of the exact original demo. It checks access to project 1, reads effect 1, checks edit rights, changes only the description inside a transaction, reads it back, rolls back and checks the original value. It never commits. A pass demonstrates temporary SQL access only. It does not test persistence, history, locks, linked effects, recalculation or production use. A failed permission check stops the test. Avoid sharing credentials or personal paths in logs.
+
 ## Alternative Windows ODBC path (untested)
 
 From the `connector` directory, use a 64-bit Python environment with pyodbc and a matching ODBC driver. The commands below use example paths and IDs. No ReliaSoft DLLs are loaded by this reader.
