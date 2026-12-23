@@ -4,6 +4,8 @@ Python 64-bit
 32-bit Microsoft.ACE.OLEDB.16.0 registered
 32-bit Microsoft.ACE.OLEDB.12.0 registered
 32-bit Microsoft.Jet.OLEDB.4.0 registered
-Microsoft.ACE.OLEDB.16.0 InvalidOperationException 0x80131509
-Microsoft.ACE.OLEDB.12.0 InvalidOperationException 0x80131509
-No successful sample read in 64-bit Python.
+Testing 32-bit providers on temporary copies only.
+Microsoft.ACE.OLEDB.16.0 failed during open (OleDbException 0x80004005)
+Microsoft.ACE.OLEDB.12.0 failed during open (OleDbException 0x80004005)
+Microsoft.Jet.OLEDB.4.0 failed during open (OleDbException 0x80004005)
+32-bit check did not pass. PowerShell exit code 1
