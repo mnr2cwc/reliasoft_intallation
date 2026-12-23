@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" class="_Skins_HTML5___Side_Navigation" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../" data-mc-has-content-body="True" data-mc-toc-path="Prediction Folios" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic;Default" data-mc-preload-images="false" data-mc-in-preview-mode="false">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><title>Building a System Configuration</title>
+        <script type="text/javascript" async="async" src="" data-consent-src="https://www.googletagmanager.com/gtag/js?id=UA-73405023-4" data-category-consent="cookie_cat_statistic">
+        </script>
+        <link href="../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/foundation.6.2.3.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <style>/*&lt;meta /&gt;*/
+
+.button.previous-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.next-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.separator-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.print-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.needs-pie
+{
+	behavior: url('../Resources/Scripts/PIE-no-motw.htc');
+}
+
+</style>
+        <link href="resources/stylesheets/styles.css" rel="stylesheet" type="text/css" />
+        <script src="../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../Resources/Scripts/purify.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.config.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/foundation.6.2.3_custom.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/plugins.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/MadCapAll.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="https://code.jquery.com/jquery-2.2.4.min.js">
+        </script>
+        <script>/*<![CDATA[*/
+			if (window.location.hostname == 'help.reliasoft.com') {
+			const head = document.getElementsByTagName('head')[0];
+			const script = document.createElement('script');
+			script.type = 'text/javascript';
+			script.src = 'https://policy.app.cookieinformation.com/uc.js';
+			head.appendChild(script);
+			}/*]]>*/
+		</script>
+        <script type="text/javascript">/* <![CDATA[ */
+			window.dataLayer = window.dataLayer || [];
+			function gtag(){dataLayer.push(arguments);}
+			gtag('js', new Date());
+
+			gtag('config', 'UA-73405023-4');
+		/* ]]> */</script>
+        <script type="text/javascript" data-category-consent="cookie_cat_statistic">/* <![CDATA[ */	
+			$(document).ready(function(){
+			/* ----- record search terms with no results ------ */      
+			if($(".total-results").length == 0) {
+			/* not search results page */
+			} else {
+			/* check for any DOM changes in results number */
+			$(".total-results").on('DOMSubtreeModified', function () {
+			var totalResults = $(this).text();
+			/* strip quotes from term string */
+			var searchTerm = $(".query").text().replace(/\"/g, "");
+			/* if results number equals zero, send analytics event */
+			if (totalResults == "0") {
+			gtag('event', 'No results', {
+			'event_category': 'search',
+			'event_label': searchTerm,
+			});
+			}
+			});
+			}
+			});
+		/* ]]> */</script>
+    </head>
+    <body>
+        <div class="foundation-wrap off-canvas-wrapper">
+            <div class="off-canvas-wrapper-inner" data-off-canvas-wrapper="">
+                <aside class="off-canvas position-left" role="navigation" id="offCanvas" data-off-canvas="" data-position="left" data-mc-ignore="true">
+                    <ul class="off-canvas-accordion vertical menu off-canvas-list" data-accordion-menu="" data-mc-back-link="Back" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="True" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True">
+                    </ul>
+                </aside>
+                <div class="off-canvas-content inner-wrap" data-off-canvas-content="">
+                    <div data-sticky-container="" class="title-bar-container">
+                        <nav class="title-bar tab-bar sticky" role="banner" data-sticky="" data-options="marginTop:0" style="width:100%" data-sticky-on="only screen and (max-width: 1279px)" data-mc-ignore="true"><a class="skip-to-content fluid-skip showOnFocus" href="#">Skip To Main Content</a>
+                            <div class="middle title-bar-section outer-row clearfix">
+                                <div class="menu-icon-container relative clearfix">
+                                    <div class="central-account-wrapper">
+                                        <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                            <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                                <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <button class="menu-icon" aria-label="Show Navigation Panel" data-toggle="offCanvas"><span></span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="title-bar-layout outer-row">
+                                <div class="logo-wrapper"><a class="logo" href="current_application_intro.htm" alt="Logo"></a>
+                                </div>
+                                <div class="navigation-wrapper nocontent">
+                                    <ul class="navigation clearfix" role="navigation" data-mc-css-tree-node-has-children="has-children" data-mc-css-sub-menu="sub-menu" data-mc-expand-event="mouseenter" data-mc-top-nav-menu="True" data-mc-max-depth="3" data-mc-include-icon="False" data-mc-include-indicator="False" data-mc-include-children="True" data-mc-include-siblings="True" data-mc-include-parent="True" data-mc-toc="True">
+                                        <li class="placeholder" style="visibility:hidden"><a>placeholder</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="central-account-wrapper">
+                                    <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                        <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                            <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="nav-search-wrapper">
+                                    <div class="nav-search row">
+                                        <form class="search" action="#">
+                                            <div class="search-bar search-bar-container needs-pie">
+                                                <input class="search-field needs-pie" type="search" aria-label="Search Field" placeholder="Search" />
+                                                <div class="search-filter-wrapper"><span class="invisible-label" id="search-filters-label">Filter: </span>
+                                                    <div class="search-filter" aria-haspopup="true" aria-controls="sf-content" aria-expanded="false" aria-label="Search Filter" title="All Files" role="button" tabindex="0">
+                                                    </div>
+                                                    <div class="search-filter-content" id="sf-content">
+                                                        <ul>
+                                                            <li>
+                                                                <button class="mc-dropdown-item" aria-labelledby="search-filters-label filterSelectorLabel-00001"><span id="filterSelectorLabel-00001">All Files</span>
+                                                                </button>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                                <div class="search-submit-wrapper" dir="ltr">
+                                                    <div class="search-submit" title="Search" role="button" tabindex="0"><span class="invisible-label">Submit Search</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </nav>
+                    </div>
+                    <div class="main-section">
+                        <div class="row outer-row sidenav-layout">
+                            <nav class="sidenav-wrapper">
+                                <div class="sidenav-container">
+                                    <ul class="off-canvas-accordion vertical menu sidenav" data-accordion-menu="" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu accordion-menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="False" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True" data-mc-side-nav-menu="True">
+                                    </ul>
+                                </div>
+                            </nav>
+                            <div class="body-container">
+                                <div data-mc-content-body="True">
+                                    <p class="page-title"> <span class="mc-variable Primary.Product variable">Lambda Predict</span> Version <span class="mc-variable Primary.Version4digit variable">2023</span> <span class="mc-variable Primary.Publication variable">Online Help</span></p>
+                                    <div class="nocontent">
+                                        <div class="MCBreadcrumbsBox_0 breadcrumbs" role="navigation" aria-label="Breadcrumbs" data-mc-breadcrumbs-divider=" / " data-mc-breadcrumbs-count="3" data-mc-toc="True"><span class="MCBreadcrumbsPrefix"> </span>
+                                        </div>
+                                    </div>
+                                    <div class="buttons popup-container clearfix topicToolbarProxy mc-component nocontent" style="mc-topic-toolbar-items: Home PreviousTopic NextTopic Back Forward Separator Print;">
+                                        <div class="button-group-container-left">
+                                            <button class="button needs-pie previous-topic-button" title="Navigate previous" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate previous">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <button class="button needs-pie next-topic-button" title="Navigate next" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate next">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <div class="button-separator">
+                                            </div>
+                                            <button class="button needs-pie print-button" title="Print">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Print">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div role="main" id="mc-main-content">
+                                        <div class="wrapper">
+                                            <div class="leftCol">
+                                                <h1><span class="mc-variable System.Title variable">Building a System Configuration</span>
+                                                </h1>
+                                                <div id="microcontent1">
+                                                    <p>The System Hierarchy panel of the prediction folio is where you define the assemblies and components that you wish to analyze. It uses a tree-based structure of blocks and components to represent the system configuration. To build a system configuration, you can either manually define all the blocks and components, or you can import some or all of the data.</p>
+                                                    <p>This topic focuses on the tools available to build and manage the system configuration manually. For information on importing component/assembly data from another analysis or from a part library, see <a href="import_predefined_components.htm">Import Predefined Components</a>. For information on importing an existing system configuration from an Excel file or delimited text file, see <a href="import_bom_wizard.htm">Import Bill of Materials</a>.</p>
+                                                    <h2 class="topic-only"><a name="Adding_Standard_Items" id="Adding_Standard_Items"></a>Adding Standard Items</h2>
+                                                    <p>In Lambda Predict, a <span style="font-style: italic;">standard item</span> represents a system or assembly that is analyzed using a particular reliability prediction standard (except in the case of generic items, which are discussed below). The most common way to add a standard item to a prediction folio is to choose <span style="font-weight: bold;">System Hierarchy &gt; Add Item &gt; Add Top Level Item</span>, and then select the prediction standard you wish to use. (For MIL-217 parts count analysis, see <a href="using_the_parts_count_method.htm">Using the Parts Count Method</a>.)</p>
+                                                    <p style="text-align: center;">
+                                                        <img src="images/standard_items.png" alt="" style="border: none;" border="0" />
+                                                    </p>
+                                                    <p class="topic-only">Similar commands will also be available when you have selected another standard item and choose <span style="font-weight: bold;">Add Same Level Item</span>, or when you have selected a generic standard item and choose <span style="font-weight: bold;">Add Next Level Item</span>.</p>
+                                                    <p class="Note"><span style="font-weight: bold;font-style: italic;">Note:</span> Only the items for the prediction standards that are included in your Lambda Predict license will be displayed. To expand your license, please contact ReliaSoft. (To view the contact information in Lambda Predict, choose <span style="font-weight: bold;">File &gt; Help</span>, and then select the <span style="font-weight: bold;">Contact Global Support Center</span> link.)</p>
+                                                    <p class="topic-only">The generic standard item <img src="images/icon_generic16.png" alt="" style="border: none;" border="0" /> provides a way to combine the results from different prediction standards. For example, you can use a generic item to analyze an electromechanical system, where the mechanical components are analyzed with the NSWC standard and the electronic components are analyzed with the Telcordia standard.</p>
+                                                    <p class="topic-only" style="text-align: center;">
+                                                        <img src="images/generic_system_example.png" alt="" style="border: none;" border="0" />
+                                                    </p>
+                                                    <p class="topic-only">In such cases, the failure rates calculated by each prediction standard will be displayed in the units that are typical for that standard, while the combined results for the generic item are automatically converted to the units you specify. You can make this units selection on the <a href="application_setup_other_page.htm">Other Settings page</a> of the Application Setup.</p>
+                                                    <p class="topic-only">For example, in the picture above, the NSWC failure rate is shown in FPMH and the Telcordia failure rate is shown in FITS. Since the user has selected to show generic item results in FPMH, Lambda Predict automatically converts the FITS result (~342.1 failures per million hours = ~0.3421 failures per billion hours) in order to calculate the combined results for both types of components (~32.5025 + ~0.3421 = ~32.8446 FPMH).</p>
+                                                    <h2 class="topic-only"><a name="Adding_Blocks_and_Components" id="Adding_Blocks_and_Components"></a>Adding Blocks and Components</h2>
+                                                    <p>A component represents an individual device at the lowest level in the system configuration, such as a fuse, capacitor, spring, etc., while a block can represent any type of assembly. Each block or component has properties that are based on the prediction standard you are working with.</p>
+                                                </div>
+                                                <p>To add a block or component in the next level under a selected item, choose <span style="font-weight: bold;">System Hierarchy &gt; Add Item &gt; Add Next Level Item</span>.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/icon_add_next_level_item.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <p>To add a block or component to the same level as the selected item, choose <span style="font-weight: bold;">System Hierarchy &gt; Add Item &gt; Add Same Level Item</span>.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/icon_add_same_level_item.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <p>There are four choices of items you can add:</p>
+                                                <p style="margin-left: 40px;">
+                                                    <img src="images/icon_blueblock.png" alt="" style="border: none;" border="0" /> &#160;<span style="font-weight: bold;">Block</span> adds a generic block that can be used to group components and/or other blocks into any type of assembly.</p>
+                                                <p style="margin-left: 40px;">
+                                                    <img src="images/icon_component.png" alt="" style="border: none;" border="0" /> &#160;<span style="font-weight: bold;">Component/Block</span> opens the <a href="select_a_component.htm">Select a Component window</a>, which displays a list of all the components and blocks that apply to the prediction standard you are working with.</p>
+                                                <p style="margin-left: 40px;">
+                                                    <img src="images/icon_searchlibrary.png" alt="" style="border: none;" border="0" /> &#160;<span style="font-weight: bold;">Import from PartLibraries.org</span> allows you to search for and import components from the web-based PartLibraries.org database. This library provides access to the integrated circuit (IC) component definitions published in <span style="font-weight: bold;">MIL-M-38510</span>, the electronic component failure rates published in <span style="font-weight: bold;">EPRD-97</span> (Electronic Parts Reliability Data) and the mechanical, electrical and electromechanical component failure rates published in <span style="font-weight: bold;">NPRD-95</span> (Nonelectronic Parts Reliability Data), as well as access to <span style="font-weight: bold;">more than 300,000 commercial components</span> with reliability prediction parameters predefined based on the published manufacturer spec sheets. (See <a href="importing_from_partlibraries_org.htm">Importing from PartLibraries.org</a>.)</p>
+                                                <p style="margin-left: 40px;">
+                                                    <img src="images/icon_add_next_level_item.png" alt="" style="border: none;" border="0" /> &#160;<span style="font-weight: bold;">Import Local Components</span> allows you to import any component saved in the current folio, current database, another database or custom library file. (See <a href="importing_local_components.htm">Importing Local Components</a>.)</p>
+                                                <h2><a name="Changing_the_Component_Type" id="Changing_the_Component_Type"></a>Changing the Component Type</h2>
+                                                <p>You can replace any existing component in the system hierarchy with a different component. Doing so retains all the general properties, such as name, part number, description, etc., that you may have already defined for the component. To replace a component, select the component in the system hierarchy and choose <span style="font-weight: bold;">Prediction &gt; Component &gt; Change Type</span>.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/icon_change_component_type.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <p>In the <a href="select_a_component.htm">Select a Component window</a>, select the component you wish to use and click <span style="font-weight: bold;">OK</span>. The new component replaces the currently selected item, and the prediction results are updated to account for the failure rate of the new item.</p>
+                                                <h2><a name="Deleting_Items" id="Deleting_Items"></a>Deleting Items</h2>
+                                                <p>To delete an item from the system hierarchy, select the item and press <span style="font-weight: bold;">DELETE</span>. The item will be deleted, along with all its sub-items and associated attachments. <span style="font-weight: bold;font-style: italic;">There is no undo for deleting an item in the system hierarchy</span>.</p>
+                                                <p>You can also delete an item by selecting it in the system hierarchy and choosing <span style="font-weight: bold;">Home &gt; Hierarchy &gt; Delete</span>, or by right-clicking the item and choosing <span style="font-weight: bold;">Delete</span> on the shortcut menu.</p>
+                                                <h2><a name="Moving_Items" id="Moving_Items"></a>Moving Items</h2>
+                                                <p>You can move items within the system hierarchy by dragging them to the desired location. When you move a block that has sub-items, all its sub-items will also be moved.</p>
+                                                <p>You can also move an item up or down its current position by selecting the item and choosing <span style="font-weight: bold;">Home &gt; Hierarchy &gt; Move Up</span> or <span style="font-weight: bold;">Move Down</span>, or by right-clicking the item and choosing those options on the shortcut menu.</p>
+                                                <h2><a name="Cutting_Copying_and_Pasting_Items" id="Cutting_Copying_and_Pasting_Items"></a>Cutting/Copying and Pasting Items</h2>
+                                                <p>You can cut or copy items in the system hierarchy and paste them to the same project or to another project within the same database. (Please note that if you want to share items between different databases, you must use the Import or Export Wizard. See <a href="import_export_and_data_conversion.htm">Import, Export and Data Conversion</a>)</p>
+                                                <p>You can use the standard keyboard shortcuts for cut/copy (<span style="font-weight: bold;">CTRL+X</span> or <span style="font-weight: bold;">CTRL+C</span>) or you can choose <span style="font-weight: bold;">Home &gt; Clipboard &gt; Cut</span> or <span style="font-weight: bold;">Copy</span>. When an item is cut or copied, all its sub-items will also be cut or copied. You can then paste the item to the desired level in the hierarchy:</p>
+                                                <ul style="list-style: disc;">
+                                                    <li>
+Choose <span style="font-weight: bold;">Home &gt; Clipboard &gt; Paste &gt; Paste as Same Level Item</span> or press <span style="font-weight: bold;">CTRL+V</span>.</li>
+                                                    <li>
+Choose <span style="font-weight: bold;">Home &gt; Clipboard &gt; Paste &gt; Paste as Next Level Item</span> or press <span style="font-weight: bold;">CTRL+SHIFT+V</span>.</li>
+                                                </ul>
+                                                <p>Note that you will not be able to cut or copy an item in a project that is <a href="status_indicators.htm">locked by another user</a>.</p>
+                                                <!-- closing leftCol div -->
+                                            </div>
+                                            <div class="rightCol" data-mc-conditions="Primary.online_only">
+                                                <h4>Related Topics and Links</h4>
+                                                <ul>
+                                                    <li style="text-align: left;"><a href="prediction_folios.htm">Prediction Folios</a>
+                                                    </li>
+                                                    <li style="text-align: left;"><a href="system_panel_and_analysis_panel.htm">System Panel and Analysis Panel</a>
+                                                    </li>
+                                                    <li style="text-align: left;"><a href="select_a_component.htm">Select a Component Window</a>
+                                                    </li>
+                                                </ul>
+                                                <h4>In This Topic</h4>
+                                                <ul>
+                                                    <li><a href="#Adding_Standard_Items">Adding Standard Items</a>
+                                                    </li>
+                                                    <li><a href="#Adding_Blocks_and_Components">Adding Blocks and Components</a>
+                                                    </li>
+                                                    <li><a href="#Changing_the_Component_Type">Changing the Component Type</a>
+                                                    </li>
+                                                    <li><a href="#Deleting_Items">Deleting Items</a>
+                                                    </li>
+                                                    <li><a href="#Moving_Items">Moving Items</a>
+                                                    </li>
+                                                    <li><a href="#Cutting_Copying_and_Pasting_Items">Cutting/Copying and Pasting Items</a>
+                                                    </li>
+                                                </ul>
+                                                <!-- closing rightCol div -->
+                                            </div>
+                                            <!-- closing wrapper div -->
+                                        </div>
+                                    </div>
+                                    <p class="footer-text"><a href="copyright.htm"><span style="text-decoration: none;">© </span><span class="mc-variable Primary.Year variable">2023</span><span style="text-decoration: none;"> </span><span class="mc-variable Primary.Company variable">Hottinger Bruel &amp; Kjaer Inc.</span><span style="text-decoration: none;"> All rights reserved.</span></a>
+                                    </p>
+                                    <script type="text/javascript">/*<![CDATA[*/$('a[target="_blank"]').attr("rel", "noopener");/*]]>*/</script>
+                                </div>
+                            </div>
+                        </div>
+                    </div><a data-close="true"></a>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>

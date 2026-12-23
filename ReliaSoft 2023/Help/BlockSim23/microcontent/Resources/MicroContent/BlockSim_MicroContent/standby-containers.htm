@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <link href="../../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Components/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Components/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Components/Print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Fluid/stylesheets/foundation.6.2.3.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Fluid/stylesheets/styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Fluid/stylesheets/tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Fluid/stylesheets/mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Fluid/stylesheets/print.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>standby containers</title>
+        <meta name="phrase" value="standby containers" />
+        <meta name="feedback" value="true" />
+        <meta name="source-type" value="micro-content" />
+        <meta name="truncated" value="false" />
+        <meta name="linked" value="True" />
+        <meta name="linkto" value="../../../../content/standby_containers.htm#microcontent1" />
+        <meta name="scopes" value="AllFiles" />
+        <link href="../../../../content/resources/stylesheets/styles.css" rel="stylesheet" type="text/css" />
+        <script src="../../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../../Resources/Scripts/purify.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../../Resources/Scripts/require.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../../Resources/Scripts/require.config.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../../Resources/Scripts/foundation.6.2.3_custom.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../../Resources/Scripts/plugins.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../../Resources/Scripts/MadCapAll.js" type="text/javascript" defer="defer">
+        </script>
+    </head>
+    <body>
+        <p>Standby containers allow you to identify blocks or paths that 
+		 operate in a standby redundancy configuration. Each path in the 
+		 container consists of one or more blocks (connected in series 
+		 if there is more than one block in the path); one or more of the 
+		 paths in the container are active while one or more paths are 
+		 dormant (i.e., standby or quiescent). The dormant paths are available 
+		 to become active under specified circumstances. In BlockSim, the 
+		 standby container can also be configured to represent a switch 
+		 that must be triggered in order to transfer the activity to the 
+		 standby path (and then back to the original active path, if the 
+		 standby path later fails or if the original active path is set 
+		 to be reactivated after repair). Therefore, the standby container 
+		 can also have an assigned switch that describes the reliability 
+		 characteristics for the switch (i.e., the probability that the 
+		 switch will function properly when it is needed) and any maintenance 
+		 activities that apply to the switch.</p>
+        <p>For example, suppose that a system contains two batteries but 
+		 requires only one functioning battery in order for the system 
+		 to succeed. At any given time, one battery operates while the 
+		 other waits in a standby state. In addition, the success of the 
+		 system depends on the successful switch from the active battery 
+		 to the standby battery, when required. If the active battery fails 
+		 and there is a successful switch from one battery to the other, 
+		 then the standby battery becomes active and the system continues 
+		 to operate. If the switch fails, then the system fails. The system 
+		 will also fail if the switch is successful but the standby battery 
+		 has failed while in a standby state.</p>
+    </body>
+</html>

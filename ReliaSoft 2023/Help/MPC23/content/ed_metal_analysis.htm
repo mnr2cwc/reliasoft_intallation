@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" class="_Skins_HTML5___Side_Navigation" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../" data-mc-has-content-body="True" data-mc-toc-path="Structural Analysis|Performing Structural Analysis" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic;Default" data-mc-preload-images="false" data-mc-in-preview-mode="false">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><title>Environmental Deterioration (ED) Analysis</title>
+        <script type="text/javascript" async="async" src="" data-consent-src="https://www.googletagmanager.com/gtag/js?id=UA-73405023-4" data-category-consent="cookie_cat_statistic">
+        </script>
+        <link href="../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/foundation.6.2.3.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <style>/*&lt;meta /&gt;*/
+
+.button.previous-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.next-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.separator-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.print-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.needs-pie
+{
+	behavior: url('../Resources/Scripts/PIE-no-motw.htc');
+}
+
+</style>
+        <link href="resources/stylesheets/styles.css" rel="stylesheet" type="text/css" />
+        <script src="../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../Resources/Scripts/purify.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.config.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/foundation.6.2.3_custom.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/plugins.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/MadCapAll.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="https://code.jquery.com/jquery-2.2.4.min.js">
+        </script>
+        <script>/*<![CDATA[*/
+			if (window.location.hostname == 'help.reliasoft.com') {
+			const head = document.getElementsByTagName('head')[0];
+			const script = document.createElement('script');
+			script.type = 'text/javascript';
+			script.src = 'https://policy.app.cookieinformation.com/uc.js';
+			head.appendChild(script);
+			}/*]]>*/
+		</script>
+        <script type="text/javascript">/* <![CDATA[ */
+			window.dataLayer = window.dataLayer || [];
+			function gtag(){dataLayer.push(arguments);}
+			gtag('js', new Date());
+
+			gtag('config', 'UA-73405023-4');
+		/* ]]> */</script>
+        <script type="text/javascript" data-category-consent="cookie_cat_statistic">/* <![CDATA[ */	
+			$(document).ready(function(){
+			/* ----- record search terms with no results ------ */      
+			if($(".total-results").length == 0) {
+			/* not search results page */
+			} else {
+			/* check for any DOM changes in results number */
+			$(".total-results").on('DOMSubtreeModified', function () {
+			var totalResults = $(this).text();
+			/* strip quotes from term string */
+			var searchTerm = $(".query").text().replace(/\"/g, "");
+			/* if results number equals zero, send analytics event */
+			if (totalResults == "0") {
+			gtag('event', 'No results', {
+			'event_category': 'search',
+			'event_label': searchTerm,
+			});
+			}
+			});
+			}
+			});
+		/* ]]> */</script>
+    </head>
+    <body>
+        <div class="foundation-wrap off-canvas-wrapper">
+            <div class="off-canvas-wrapper-inner" data-off-canvas-wrapper="">
+                <aside class="off-canvas position-left" role="navigation" id="offCanvas" data-off-canvas="" data-position="left" data-mc-ignore="true">
+                    <ul class="off-canvas-accordion vertical menu off-canvas-list" data-accordion-menu="" data-mc-back-link="Back" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="True" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True">
+                    </ul>
+                </aside>
+                <div class="off-canvas-content inner-wrap" data-off-canvas-content="">
+                    <div data-sticky-container="" class="title-bar-container">
+                        <nav class="title-bar tab-bar sticky" role="banner" data-sticky="" data-options="marginTop:0" style="width:100%" data-sticky-on="only screen and (max-width: 1279px)" data-mc-ignore="true"><a class="skip-to-content fluid-skip showOnFocus" href="#">Skip To Main Content</a>
+                            <div class="middle title-bar-section outer-row clearfix">
+                                <div class="menu-icon-container relative clearfix">
+                                    <div class="central-account-wrapper">
+                                        <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                            <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                                <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <button class="menu-icon" aria-label="Show Navigation Panel" data-toggle="offCanvas"><span></span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="title-bar-layout outer-row">
+                                <div class="logo-wrapper"><a class="logo" href="current_application_intro.htm" alt="Logo"></a>
+                                </div>
+                                <div class="navigation-wrapper nocontent">
+                                    <ul class="navigation clearfix" role="navigation" data-mc-css-tree-node-has-children="has-children" data-mc-css-sub-menu="sub-menu" data-mc-expand-event="mouseenter" data-mc-top-nav-menu="True" data-mc-max-depth="3" data-mc-include-icon="False" data-mc-include-indicator="False" data-mc-include-children="True" data-mc-include-siblings="True" data-mc-include-parent="True" data-mc-toc="True">
+                                        <li class="placeholder" style="visibility:hidden"><a>placeholder</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="central-account-wrapper">
+                                    <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                        <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                            <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="nav-search-wrapper">
+                                    <div class="nav-search row">
+                                        <form class="search" action="#">
+                                            <div class="search-bar search-bar-container needs-pie">
+                                                <input class="search-field needs-pie" type="search" aria-label="Search Field" placeholder="Search" />
+                                                <div class="search-filter-wrapper"><span class="invisible-label" id="search-filters-label">Filter: </span>
+                                                    <div class="search-filter" aria-haspopup="true" aria-controls="sf-content" aria-expanded="false" aria-label="Search Filter" title="All Files" role="button" tabindex="0">
+                                                    </div>
+                                                    <div class="search-filter-content" id="sf-content">
+                                                        <ul>
+                                                            <li>
+                                                                <button class="mc-dropdown-item" aria-labelledby="search-filters-label filterSelectorLabel-00001"><span id="filterSelectorLabel-00001">All Files</span>
+                                                                </button>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                                <div class="search-submit-wrapper" dir="ltr">
+                                                    <div class="search-submit" title="Search" role="button" tabindex="0"><span class="invisible-label">Submit Search</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </nav>
+                    </div>
+                    <div class="main-section">
+                        <div class="row outer-row sidenav-layout">
+                            <nav class="sidenav-wrapper">
+                                <div class="sidenav-container">
+                                    <ul class="off-canvas-accordion vertical menu sidenav" data-accordion-menu="" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu accordion-menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="False" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True" data-mc-side-nav-menu="True">
+                                    </ul>
+                                </div>
+                            </nav>
+                            <div class="body-container">
+                                <div data-mc-content-body="True">
+                                    <p class="page-title"> <span class="mc-variable Primary.Product variable">MPC</span> Version <span class="mc-variable Primary.Version4digit variable">2023</span> <span class="mc-variable Primary.Publication variable">Online Help</span></p>
+                                    <div class="nocontent">
+                                        <div class="MCBreadcrumbsBox_0 breadcrumbs" role="navigation" aria-label="Breadcrumbs" data-mc-breadcrumbs-divider=" / " data-mc-breadcrumbs-count="3" data-mc-toc="True"><span class="MCBreadcrumbsPrefix"> </span>
+                                        </div>
+                                    </div>
+                                    <div class="buttons popup-container clearfix topicToolbarProxy mc-component nocontent" style="mc-topic-toolbar-items: Home PreviousTopic NextTopic Back Forward Separator Print;">
+                                        <div class="button-group-container-left">
+                                            <button class="button needs-pie previous-topic-button" title="Navigate previous" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate previous">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <button class="button needs-pie next-topic-button" title="Navigate next" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate next">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <div class="button-separator">
+                                            </div>
+                                            <button class="button needs-pie print-button" title="Print">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Print">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div role="main" id="mc-main-content">
+                                        <div class="wrapper">
+                                            <div class="leftCol">
+                                                <h1><span class="mc-variable System.Title variable">Environmental Deterioration (ED) Analysis</span>
+                                                </h1>
+                                                <p>
+                                                    <img src="images/mpcpluslabel_help.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <p>You can perform environmental deterioration (ED) analysis for any structural item that has been marked as a structural significant item (SSI). The rating system varies depending on whether the materials are metallic or non-metallic, but both ED analyses tabs function in a similar manner. This topic describes how to use either tab. <MadCap:conditionalText data-mc-conditions="Primary.online_only">This includes:</MadCap:conditionalText></p>
+                                                <MadCap:conditionalText data-mc-conditions="Primary.online_only">
+                                                    <ul style="list-style: disc;">
+                                                        <li>
+                                                            <MadCap:conditionalText data-mc-conditions="Primary.online_only">
+How to <MadCap:conditionalText data-mc-conditions="Primary.online_only"><a href="#Adding_or_Deleting_an_Analysis">add or delete an ED analysis</a></MadCap:conditionalText> for an SSI.</MadCap:conditionalText>
+                                                        </li>
+                                                        <li>
+                                                            <MadCap:conditionalText data-mc-conditions="Primary.online_only">
+How to <MadCap:conditionalText data-mc-conditions="Primary.online_only"><a href="#Using_the_ED_Analysis_Tab">use the ED analysis tab</a></MadCap:conditionalText> to evaluate materials and assign necessary structural analysis inspections.</MadCap:conditionalText>
+                                                        </li>
+                                                        <li>
+                                                            <MadCap:conditionalText data-mc-conditions="Primary.online_only">
+A discussion of the rating systems used for <MadCap:conditionalText data-mc-conditions="Primary.online_only"><a href="#Rating_System_for_Metallic_Materials">metallic materials</a></MadCap:conditionalText> and <MadCap:conditionalText data-mc-conditions="Primary.online_only"><a href="#Rating_System_for_Non-Metallic_Materials">non-metallic materials</a></MadCap:conditionalText>.</MadCap:conditionalText>
+                                                        </li>
+                                                    </ul>
+                                                </MadCap:conditionalText>
+                                                <p>Note that these rating systems are configurable at the database level. (See <a href="structural_analysis_configurable_ratings.htm">Configurable Options for Structural Analysis</a>.)</p>
+                                                <h2><a name="Adding_or_Deleting_an_Analysis" id="Adding_or_Deleting_an_Analysis"></a>Adding or Deleting an Analysis</h2>
+                                                <p>To add a new ED analysis tab, select an SSI in the structural hierarchy and choose <span style="font-weight: bold;">Structures &gt; Analyses &gt; [Add ED (Metals)/Add ED (Non-Metals)]</span>.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/icon_add_ed_metals.png" alt="" style="border: none;" border="0" /> &#160;&#160;<img src="images/icon_add_ed_non_metals.png" alt="" style="border: none;" border="0" /></p>
+                                                <p>To delete an analysis, select a tab in the Analysis panel and then choose <span style="font-weight: bold;">Structures &gt; Analyses &gt; Delete Analysis</span>. (Remember there is no undo for delete.)</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/icon_delete_analysis.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <h2><a name="Using_the_ED_Analysis_Tab" id="Using_the_ED_Analysis_Tab"></a>Using the ED Analysis Tab</h2>
+                                                <h3>Top Section: Materials</h3>
+                                                <p>The top section of the ED analysis tab allows you to perform a separate evaluation for each material that the structural item is composed of.</p>
+                                                <p>To add a <a href="environmental_deterioriation_materials.htm">new material evaluation,</a> choose <span style="font-weight: bold;">Structures &gt; Materials &gt; Add New Material</span>.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/icon_add_new_material.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <p>To view or edit the complete evaluation for one of the materials in the list, select the row and double-click or choose <span style="font-weight: bold;">Structures &gt; Materials &gt; Edit Material</span>.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/icon_edit_material.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <p class="Note"><span style="font-weight: bold;font-style: italic;">Tip:</span> If want to copy or link to a material evaluation that has already been performed for another SSI, choose <span style="font-weight: bold;">Structures &gt; Materials &gt; Add Existing Materials</span>. (See <a href="select_existing_materials.htm">Select Existing Materials</a>.)</p>
+                                                <p>The evaluation criteria displayed in the Materials Properties window will vary depending on whether the material is <a href="#Rating_System_for_Metallic_Materials">metallic</a> or <a href="#Rating_System_for_Non-Metallic_Materials">non-metallic</a>. Furthermore, these rating systems are configurable at the database level. (See <a href="structural_analysis_configurable_ratings.htm">Configurable Options for Structural Analysis</a>.)</p>
+                                                <h3>Middle Section: Calculated Ratings/Properties</h3>
+                                                <p>The middle section of the ED analysis tab displays the combined results from all of the materials that were analyzed.</p>
+                                                <p>Each combined rating will be the worst rating that has been assigned to any of the materials. For example, if there are two materials and one has a Protection rating of 3 - Special but the other has a rating of 1 - Limited, the worst rating (limited protection) will be used for the combined analysis.</p>
+                                                <p>For each overall rating, you can click the <img src="images/icon_view_matrix16.png" alt="" style="border: none;" border="0" /> icon to see the matrix that was used to determine the score. For example, the Environmental/Protection score reflects the adversity (or corrosiveness) of the environment balanced against the degree to which the structural item is protected from that environment. The following picture shows the default matrix used to obtain this score. In this case, the item is exposed to an adverse (or corrosive) environment (Environmental Rating = 1) and has limited protection from the environment (Protection Rating = 1), resulting in the worst possible overall score of 1.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/ed_analysis_matrix_example.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <h3>Bottom Section: Tasks</h3>
+                                                <p>The bottom section of the ED analysis tab allows you to define any maintenance tasks that are recommended based on the environmental deterioration analysis.</p>
+                                                <p>To add a new task, choose <span style="font-weight: bold;">Structures &gt; Tasks &gt; Add Task</span>.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/icon_add_task.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <p>To view or edit the properties of an existing task, select the task and choose <span style="font-weight: bold;">Structures &gt; Tasks &gt; Edit Task</span>.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/icon_edit_task.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <p>For information about the task properties, see <a href="structural_analysis_tasks.htm">Structural Analysis Tasks</a>.</p>
+                                                <h2><a name="Rating_System_for_Metallic_Materials" id="Rating_System_for_Metallic_Materials"></a>Rating System for Metallic Materials</h2>
+                                                <p>For metallic materials, the evaluation considers:</p>
+                                                <ul style="list-style: disc;">
+                                                    <li><span style="font-weight: bold;">Corrosion</span>
+                                                        <ul style="list-style: disc;">
+                                                            <li><span style="font-weight: bold;">Potential Corrosion</span>: A set of ratings are used to classify the material's sensitivity to a list of potential corrosion types (e.g., pitting, erosion, etc.). The 
+		<span style="font-weight: bold;">PCT Rating</span> for the material will be the worst rating that has been assigned to any of the corrosion types.</li>
+                                                            <li><span style="font-weight: bold;">Stress Corrosion Cracking</span>: A single 
+		<span style="font-weight: bold;">SCC Rating</span> classifies the material's sensitivity to stress corrosion cracking.</li>
+                                                        </ul>
+                                                    </li>
+                                                </ul>
+                                                <p class="indent-level1">The <span style="font-weight: bold;">Overall Corrosion</span> score is assigned based on a scoring matrix that considers the PCT Rating and the SCC Rating.</p>
+                                                <p class="Note-indent1"><span style="font-weight: bold;font-style: italic;">Note:</span> If the material does not have an SCC rating defined, then its <span style="font-weight: bold;">Overall Corrosion</span> score is the same as its PCT Rating.</p>
+                                                <p class="indent-level1">The following rating is displayed only if the <span style="font-weight: bold;">"Require 'Detectability Rating' when performing ED analysis for metal materials"</span> option is selected on the <a href="structural_analysis_configurable_ratings.htm">Configurable Options for Structural Analysis window</a>.</p>
+                                                <ol style="list-style: disc;">
+                                                    <ul style="list-style: disc;">
+                                                        <li style="font-weight: normal;"><span style="font-weight: bold;">Detectability Rating</span>: A single 
+		<span style="font-weight: bold;">Detectability Rating</span> classifies how easy it is to detect the damage to the material.</li>
+                                                    </ul>
+                                                </ol>
+                                                <p class="indent-level1">The <span style="font-weight: bold;">Corrosion/Detectability</span> score is assigned based on a scoring matrix that considers the Overall Corrosion Rating and the Detectability Rating.</p>
+                                                <ul style="list-style: disc;">
+                                                    <li><![CDATA[
+]]><b>Environmental and Protection</b><![CDATA[
+                   ]]><ul style="list-style: disc;"><li><span style="font-weight: bold;">Environmental</span>: A single rating classifies the materials potential exposure to corrosive substances.</li><li><span style="font-weight: bold;">Protection</span>: A single rating classifies the degree to which the material might be protected from damage due to exposure to corrosive substances.</li></ul></li>
+                                                </ul>
+                                                <p class="indent-level1">The <span style="font-weight: bold;">Environmental/Protection</span> rating is based on a scoring matrix that considers the Environmental rating and Protection rating.</p>
+                                                <p>The <span style="font-weight: bold;">Overall</span> score is assigned based on a scoring matrix that considers the Overall Corrosion score (or the Corrosion/Detectability score) and the Environmental/Protection score.</p>
+                                                <h2><a name="Rating_System_for_Non-Metallic_Materials" id="Rating_System_for_Non-Metallic_Materials"></a>Rating System for Non-Metallic Materials</h2>
+                                                <p>For non-metallic materials, the evaluation considers:</p>
+                                                <ul style="list-style: disc;">
+                                                    <li><span style="font-weight: bold;">Damage</span>
+                                                        <ul style="list-style: disc;">
+                                                            <li><span style="font-weight: bold;">Potential Damage</span>: A set of ratings are used to classify the material's sensitivity to a list of potential sources of environmental damage (e.g., humidity, lightning, etc.). The overall 
+		<span style="font-weight: bold;">PD Rating</span> for the material will be the worst rating that has been assigned to any of the sources.</li>
+                                                            <li><span style="font-weight: bold;">Damage Detectability</span>: A single 
+		<span style="font-weight: bold;">DDR Rating</span> classifies the likelihood that environmental damage will be detected.</li>
+                                                        </ul>
+                                                    </li>
+                                                </ul>
+                                                <p class="indent-level1">The <span style="font-weight: bold;">Overall Damage</span> score is assigned based on a scoring matrix that considers the PD Rating and the DDR Rating.</p>
+                                                <p class="indent-level1">The following rating is displayed only if the <span style="font-weight: bold;">"Require 'Composition Rating' when performing ED analysis for composite materials"</span> option is selected on the <a href="structural_analysis_configurable_ratings.htm">Configurable Options for Structural Analysis window</a>.</p>
+                                                <ol style="list-style: disc;">
+                                                    <ul style="list-style: disc;">
+                                                        <li style="font-weight: normal;"><span style="font-weight: bold;">Composition Rating</span>: A single 
+		<span style="font-weight: bold;">Composition Rating</span> classifies the skin of the material.</li>
+                                                    </ul>
+                                                </ol>
+                                                <p class="indent-level1">The <span style="font-weight: bold;">Damage/Composition</span> score is assigned based on a scoring matrix that considers the Overall Damage Rating and the Composition Rating.</p>
+                                                <ul style="list-style: disc;">
+                                                    <li><![CDATA[
+]]><b>Environmental and Protection</b><![CDATA[
+                   ]]><ul style="list-style: disc;"><li><span style="font-weight: bold;">Environmental</span>: A single rating classifies the materials' potential exposure to an adverse environment.</li><li><span style="font-weight: bold;">Protection</span>: A single rating classifies the degree to which the materials might be protected from damage due to exposure to an adverse environment.</li></ul></li>
+                                                </ul>
+                                                <p class="indent-level1">The overall <span style="font-weight: bold;">Environmental/Protection</span> rating is assigned based on a scoring matrix that considers the Environmental rating and Protection rating.</p>
+                                                <p>The <span style="font-weight: bold;">Overall</span> score is assigned based on a scoring matrix that considers the Overall Damage score (or the Damage/Composition score) and the Environmental/Protection score.</p>
+                                                <!-- closing leftCol div -->
+                                            </div>
+                                            <br />
+                                            <div class="rightCol" data-mc-conditions="Primary.online_only">
+                                                <h4>Related Topics and Links</h4>
+                                                <ul class="related_topics_internal">
+                                                    <li style="text-align: left;"><a href="structural_analysis_and_selecting_ssis.htm">Structural Analysis</a>
+                                                    </li>
+                                                    <li style="text-align: left;"><a href="ssi_selection_questions.htm">SSI Selection Questions</a>
+                                                    </li>
+                                                    <li style="text-align: left;"><a href="structural_analysis_configurable_ratings.htm">Configurable Options for Structural Analysis</a>
+                                                    </li>
+                                                </ul>
+                                                <!-- closing rightCol div -->
+                                            </div>
+                                            <!-- closing wrapper div -->
+                                        </div>
+                                    </div>
+                                    <p class="footer-text"><a href="copyright.htm"><span style="text-decoration: none;">© </span><span class="mc-variable Primary.Year variable">2023</span><span style="text-decoration: none;"> </span><span class="mc-variable Primary.Company variable">Hottinger Bruel &amp; Kjaer Inc.</span><span style="text-decoration: none;"> All rights reserved.</span></a>
+                                    </p>
+                                    <script type="text/javascript">/*<![CDATA[*/$('a[target="_blank"]').attr("rel", "noopener");/*]]>*/</script>
+                                </div>
+                            </div>
+                        </div>
+                    </div><a data-close="true"></a>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>

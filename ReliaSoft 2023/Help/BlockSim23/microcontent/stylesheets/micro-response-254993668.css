@@ -1,0 +1,753 @@
+/*<meta />*/
+
+@namespace MadCap url(http://www.madcapsoftware.com/Schemas/MadCap.xsd);
+
+/*ReliaSoft blues:
+   Dark blue - #002d6d
+   Medium blue - #1a5192
+   Light blue - #78a9d4
+   Light gray for backgrounds - #D6E0E7
+*/
+
+/*Browser reset styles, modified from http://meyerweb.com/eric/tools/css/reset/ 
+   v2.0 | 20110126
+   License: none (public domain)
+*/
+
+.micro-response-254993668 html,
+.micro-response-254993668,
+.micro-response-254993668 div,
+.micro-response-254993668 span,
+.micro-response-254993668 h1,
+.micro-response-254993668 h2,
+.micro-response-254993668 h3,
+.micro-response-254993668 h4,
+.micro-response-254993668 h5,
+.micro-response-254993668 h6,
+.micro-response-254993668 p,
+.micro-response-254993668 blockquote,
+.micro-response-254993668 pre,
+.micro-response-254993668 a,
+.micro-response-254993668 big,
+.micro-response-254993668 cite,
+.micro-response-254993668 code,
+.micro-response-254993668 em,
+.micro-response-254993668 img,
+.micro-response-254993668 small,
+.micro-response-254993668 strong,
+.micro-response-254993668 sub,
+.micro-response-254993668 sup,
+.micro-response-254993668 u,
+.micro-response-254993668 ol,
+.micro-response-254993668 ul,
+.micro-response-254993668 li,
+.micro-response-254993668 table,
+.micro-response-254993668 caption,
+.micro-response-254993668 tbody,
+.micro-response-254993668 tfoot,
+.micro-response-254993668 thead,
+.micro-response-254993668 tr,
+.micro-response-254993668 th,
+.micro-response-254993668 td,
+.micro-response-254993668 footer,
+.micro-response-254993668 header,
+.micro-response-254993668 hgroup,
+.micro-response-254993668 audio,
+.micro-response-254993668 video
+{
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+}
+
+.micro-response-254993668
+{
+	font-family: Calibri, "sans serif";
+	line-height: 1.2;
+	font-size: 16px;
+}
+
+.micro-response-254993668 table
+{
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+
+/* end of browser reset styles */
+
+.micro-response-254993668 h1,
+.micro-response-254993668 h2,
+.micro-response-254993668 h3,
+.micro-response-254993668 h4
+{
+	margin-bottom: 16px;
+}
+
+.micro-response-254993668 h1
+{
+	font-family: "Calibri Light", "sans serif";
+	font-size: 220%;
+	color: #002d6d;
+	margin-top: 20px;
+}
+
+.micro-response-254993668 .leftCol h2
+{
+	font-size: 140%;
+	font-weight: bold;
+	margin-top: 30px;
+}
+
+.micro-response-254993668 h2 a
+{
+	color: #000000;
+}
+
+.micro-response-254993668 .leftCol h3
+{
+	color: #1a5192;
+	font-size: 120%;
+	font-weight: bold;
+}
+
+.micro-response-254993668 h3 a
+{
+	color: #1a5192;
+}
+
+.micro-response-254993668 h2.hide-toc,
+.micro-response-254993668 h3.hide-toc
+{
+	
+}
+
+.micro-response-254993668 .leftCol h4
+{
+	color: #78a9d4;
+	font-size: 110%;
+	font-weight: bold;
+}
+
+.micro-response-254993668 p
+{
+	line-height: 1.25;
+	margin-bottom: 18px;
+}
+
+/* start of list styles ======================================================== */
+
+.micro-response-254993668 ul,
+.micro-response-254993668 ol
+{
+	margin: 0 0 14px 16px;
+}
+
+.micro-response-254993668 ul ol,
+.micro-response-254993668 ul ul,
+.micro-response-254993668 ol ol,
+.micro-response-254993668 ol ul
+{
+	margin-top: 14px;
+	margin-left: 16px;
+}
+
+.micro-response-254993668 ul li,
+.micro-response-254993668 ol li
+{
+	margin-bottom: 14px;
+	margin-left: 8px;
+	padding-left: 2px;
+	line-height: 1.25;
+}
+
+/*Hacky thing for RoboHelp nested bullets*/
+
+.micro-response-254993668 ul ul li,
+.micro-response-254993668 ol ul li
+{
+	margin-left: 12px;
+}
+
+/*Properly nested bullets*/
+
+.micro-response-254993668 ul li li,
+.micro-response-254993668 ol li li
+{
+	margin-left: 0px;
+}
+
+/*Bullet types*/
+
+.micro-response-254993668 ul
+{
+	list-style-type: disc;
+}
+
+.micro-response-254993668 ol ol li
+{
+	list-style-type: lower-alpha;
+}
+
+.micro-response-254993668 ol ol ol li
+{
+	list-style-type: lower-roman;
+}
+
+.micro-response-254993668 ol ol ul li
+{
+	list-style-type: disc;
+}
+
+/* end o' list styles ===================================== */
+
+.micro-response-254993668 a
+{
+	color: #1a5192;
+}
+
+.micro-response-254993668 a:hover
+{
+	color: #78a9d4;
+}
+
+.micro-response-254993668 .rightCol li a:hover
+{
+	text-decoration: underline;
+}
+
+.micro-response-254993668 .Note,
+.micro-response-254993668 .Note-indent1,
+.micro-response-254993668 .Note-indent2,
+.micro-response-254993668 .Note-indent3,
+.micro-response-254993668 .note-topic-only
+{
+	background: #D6E0E7;
+	border-radius: 3px;
+	padding: 14px;
+}
+
+.micro-response-254993668 .Note-indent1
+{
+	margin-left: 26px;
+}
+
+.micro-response-254993668 .Note-indent2
+{
+	margin-left: 44px;
+}
+
+.micro-response-254993668 .Note-indent3
+{
+	margin-left: 62px;
+}
+
+.micro-response-254993668 .QS_Info
+{
+	background: #C0C0C0;
+	border-radius: 3px;
+	padding: 14px;
+}
+
+.micro-response-254993668 .leftCol
+{
+	padding: 0 5% 2% 5%;
+	width: 100%;
+}
+
+.micro-response-254993668 .rightCol
+{
+	padding: 0 5% 2% 5%;
+	width: 100%;
+	margin-bottom: 40px;
+}
+
+.micro-response-254993668 .rightCol h4
+{
+	background: #1a5192;
+	padding: 5px 8px 7px 8px;
+	color: #ffffff;
+	border-radius: 3px;
+	margin: 24px 0 0 0;
+	font-weight: normal;
+}
+
+.micro-response-254993668 .rightCol ul,
+.micro-response-254993668 .rightCol ol
+{
+	margin-left: 0;
+	padding-left: 0;
+	margin-top: 10px;
+}
+
+/* quick tour styles */
+
+.micro-response-254993668 .rightCol h4.quick-tour
+{
+	background: #78a9d4;
+}
+
+.micro-response-254993668 .rightCol ul.quick-tour li,
+.micro-response-254993668 .rightCol ol.quick-tour li
+{
+	color: #002d6d;
+	font-weight: bold;
+}
+
+.micro-response-254993668 .bottom-nav
+{
+	padding: 8px;
+	margin-top: 40px;
+	border-top: 2px solid #78a9d4;
+}
+
+.micro-response-254993668 .bottom-nav-left
+{
+	float: left;
+	color: #C0C0C0;
+}
+
+.micro-response-254993668 .bottom-nav-right
+{
+	float: right;
+}
+
+.micro-response-254993668 .bottom-nav-left a,
+.micro-response-254993668 .bottom-nav-right a
+{
+	text-decoration: none;
+	color: #1a5192;
+	font-weight: bold;
+}
+
+/* related topics and links */
+
+.micro-response-254993668 .rightCol ul li,
+.micro-response-254993668 .rightCol ol li
+{
+	list-style: none;
+	line-height: 1.2;
+	margin-bottom: 8px;
+	padding-left: 0;
+	margin-left: 8px;
+}
+
+.micro-response-254993668 .rightCol li a
+{
+	color: #002d6d;
+	text-decoration: none;
+	font-weight: normal;
+}
+
+/* title and copyright for master page */
+
+.micro-response-254993668 .page-title
+{
+	font-size: 18px;
+	font-weight: bold;
+	border-bottom: solid 1px #1a5192;
+	padding-bottom: 10px;
+	text-transform: uppercase;
+	margin: 0 5%;
+}
+
+.micro-response-254993668 .footer-text
+{
+	font-size: 85%;
+	font-weight: bold;
+	clear: both;
+	padding-top: 20px;
+	margin-left: 5%;
+}
+
+.micro-response-254993668 .footer-text a
+{
+	color: #002d6d;
+	text-decoration: none;
+}
+
+/* common inherited table styles */
+
+.micro-response-254993668 table
+{
+	margin-left: auto;
+	margin-right: auto;
+	margin-bottom: 14px;
+}
+
+.micro-response-254993668 table caption
+{
+	font-weight: bold;
+	color: #1a5192;
+	margin-bottom: 8px;
+}
+
+.micro-response-254993668 td,
+.micro-response-254993668 th
+{
+	vertical-align: top;
+}
+
+.micro-response-254993668 td p
+{
+	padding: 5px 10px 5px 10px;
+	margin-bottom: 0;
+	line-height: 1.1;
+}
+
+.micro-response-254993668 table.ColumnsOnly td,
+.micro-response-254993668 table.AllBorders td,
+.micro-response-254993668 table.NoHeading td
+{
+	padding: 4px;
+}
+
+.micro-response-254993668 table.AllBorders td,
+.micro-response-254993668 table.NoHeading td
+{
+	text-align: center;
+}
+
+/* table with borders on columns */
+
+.micro-response-254993668 table.ColumnsOnly td.t1Col,
+.micro-response-254993668 table.ColumnsOnly td.t2Col
+{
+	background-color: #ffffff;
+	border-left: 1px solid #d0d0d0;
+}
+
+.micro-response-254993668 table.ColumnsOnly td.last
+{
+	background-color: #ffffff;
+	border-left: 1px solid #d0d0d0;
+	border-right: 1px solid #d0d0d0;
+}
+
+/* table with borders on all rows and columns */
+
+.micro-response-254993668 table.AllBorders
+{
+	border-left: 1px solid #bfbfbf;
+	border-top: 1px solid #bfbfbf;
+}
+
+.micro-response-254993668 table.AllBorders tr.t1Row td,
+.micro-response-254993668 table.AllBorders tr.t2Row td
+{
+	border-bottom: 1px solid #bfbfbf;
+}
+
+.micro-response-254993668 table.AllBorders td.t1Col
+{
+	border-right: 1px solid #bfbfbf;
+}
+
+.micro-response-254993668 table.AllBorders td.t2Col
+{
+	border-right: 1px solid #bfbfbf;
+}
+
+.micro-response-254993668 table.AllBorders tr.t1st td
+{
+	background-color: #d0d0d0;
+	border-right: 1px solid #bfbfbf;
+	border-bottom: 1px solid #bfbfbf;
+	font-weight: bold;
+}
+
+/* headerless table with borders on rows and columns */
+
+.micro-response-254993668 table.NoHeading
+{
+	border-left: 1px solid #bfbfbf;
+	border-top: 1px solid #bfbfbf;
+}
+
+.micro-response-254993668 table.NoHeading tr.t1Row td,
+.micro-response-254993668 table.NoHeading tr.t2Row td
+{
+	border-bottom: 1px solid #bfbfbf;
+}
+
+.micro-response-254993668 table.NoHeading td.t1Col,
+.micro-response-254993668 table.NoHeading td.t2Col
+{
+	border-right: 1px solid #bfbfbf;
+}
+
+/* table for svg icon layout */
+
+.micro-response-254993668 table.icons
+{
+	margin-bottom: 24px;
+}
+
+.micro-response-254993668 table.icons td
+{
+	padding: 10px 0;
+}
+
+.micro-response-254993668 table.iconssnippet
+{
+	margin-bottom: -10px;
+	margin-top: -10px;
+}
+
+.micro-response-254993668 table.iconssnippet td
+{
+	padding: 10px 0;
+}
+
+/* clean table with subhead option and borders on rows only */
+
+.micro-response-254993668 table.simple
+{
+	margin: 0 auto 22px auto;
+}
+
+.micro-response-254993668 table.simple td
+{
+	padding: 4px 8px 4px 8px;
+	border-bottom: 1px solid #cccccc;
+}
+
+.micro-response-254993668 table.simple th
+{
+	font-weight: bold;
+	color: #1a5192;
+	text-transform: uppercase;
+	padding: 6px 8px 6px 8px;
+	border-bottom: 2px solid #000000;
+}
+
+.micro-response-254993668 table.simple tr.subhead1
+{
+	font-weight: bold;
+	background: #D6E0E7;
+	border-top: 2px solid #000000;
+}
+
+.micro-response-254993668 table.simple tr.subhead2
+{
+	font-weight: bold;
+	border-top: 2px solid #000000;
+}
+
+/* special indent and spacing classes */
+
+.micro-response-254993668 .add-top-margin
+{
+	margin-top: 18px;
+}
+
+.micro-response-254993668 .indent-level1
+{
+	margin-left: 26px;
+}
+
+.micro-response-254993668 .indent-level2
+{
+	margin-left: 44px;
+}
+
+.micro-response-254993668 .indent-level3
+{
+	margin-left: 62px;
+}
+
+/* code styles; see also xml-code-styles.css */
+
+.micro-response-254993668 p.code
+{
+	font-family: "Courier New", Courier, monospace;
+	line-height: 1.1;
+	margin-left: 20px;
+	mc-hyphenate: never;
+}
+
+.micro-response-254993668 span.code
+{
+	font-family: "Courier New", Courier, monospace;
+}
+
+.micro-response-254993668 img
+{
+	max-width: 100%;
+}
+
+.micro-response-254993668 tr
+{
+	page-break-inside: avoid;
+}
+
+/*Media queries for column layout at 800px break point*/
+
+@media only screen and (min-width: 800px)
+{
+	.micro-response-254993668 .leftCol
+	{
+		float: left;
+		padding: 0 5% 2% 5%;
+		width: 70%;
+	}
+}
+
+@media only screen and (min-width: 800px)
+{
+	.micro-response-254993668 .rightCol
+	{
+		float: left;
+		padding: 0 0 0 2%;
+		width: 25%;
+	}
+}
+
+/*Proxies and built-in components */
+
+.micro-response-254993668 MadCap|dropDownHead
+{
+	margin-bottom: 14px;
+}
+
+.micro-response-254993668 MadCap|topicToolbarProxy
+{
+	margin: -2% 0px 0px 5%;
+}
+
+.micro-response-254993668 MadCap|expanding
+{
+	mc-open-image: url('../../../../program_files/madcap_software/madcap_flare_18/flare.app/resources/images/webhelp/minus.png');
+	mc-closed-image: url('../../../../program_files/madcap_software/madcap_flare_18/flare.app/resources/images/webhelp/plus.png');
+	mc-image-position: left;
+}
+
+.micro-response-254993668 MadCap|dropDown
+{
+	mc-open-image: url('../../../../program_files/madcap_software/madcap_flare_18/flare.app/resources/images/webhelp/minus.png');
+	mc-closed-image: url('../../../../program_files/madcap_software/madcap_flare_18/flare.app/resources/images/webhelp/plus.png');
+}
+
+.micro-response-254993668 MadCap|toggler
+{
+	mc-open-image: url('../../../../program_files/madcap_software/madcap_flare_18/flare.app/resources/images/webhelp/minus.png');
+	mc-closed-image: url('../../../../program_files/madcap_software/madcap_flare_18/flare.app/resources/images/webhelp/plus.png');
+	color: inherit;
+}
+
+.micro-response-254993668 MadCap|popupHead
+{
+	color: #5B8EC1;
+}
+
+.micro-response-254993668 MadCap|popupBody
+{
+	color: #EBEBEB;
+	border: none;
+	background-color: rgba(0, 0, 0, .85);
+	padding: 11px 15px;
+}
+
+.micro-response-254993668 MadCap|conceptLink
+{
+	color: #000000;
+}
+
+.micro-response-254993668 MadCap|keywordLink
+{
+	color: #000000;
+}
+
+.micro-response-254993668 MadCap|relatedTopics
+{
+	color: #000000;
+}
+
+.micro-response-254993668 MadCap|helpControlMenu
+{
+	color: #707070;
+	background-color: #FFFFFF;
+	border: none;
+}
+
+.micro-response-254993668 MadCap|helpControlMenuItem
+{
+	color: inherit;
+	font-size: inherit;
+	font-family: inherit;
+}
+
+.micro-response-254993668 MadCap|helpControlMenuItem.Highlighted
+{
+	color: #000000;
+	background-color: #E5EFF7;
+}
+
+.micro-response-254993668 MadCap|breadcrumbsProxy
+{
+	font-family: Calibri;
+	color: #777777;
+	font-size: 90%;
+	font-style: italic;
+	text-align: right;
+	margin: 1% 5% 0 0;
+	border: none;
+	mc-breadcrumbs-prefix: ' ';
+	mc-breadcrumbs-divider: ' / ';
+}
+
+.micro-response-254993668 a.MCBreadcrumbsLink
+{
+	text-decoration: none;
+	font-weight: normal;
+}
+
+.micro-response-254993668 a.MCBreadcrumbsLink:hover
+{
+	text-decoration: underline;
+	color: #1a5192;
+}
+
+.micro-response-254993668 MadCap|bodyProxy
+{
+	mc-page-type: all;
+}
+
+.micro-response-254993668 MadCap|ListOfProxy
+{
+	border-top: none;
+	padding-left: 0;
+	margin-left: 0;
+}
+
+/*Search highlight*/
+
+.micro-response-254993668 .SearchHighlight
+{
+	background-color: #FFFF99;
+}
+
+/* micro content styles */
+
+.micro-response-254993668 .micro-content-only
+{
+	display: none;
+}
+
+.micro-response-254993668 .micro-content-container .micro-response .topic-only
+{
+	display: none;
+}
+
+.micro-response-254993668 .micro-content-container .micro-response .note-topic-only
+{
+	display: none;
+}
+
+.micro-response-254993668 .micro-content-container .micro-response .micro-content-only
+{
+	display: block;
+}
+

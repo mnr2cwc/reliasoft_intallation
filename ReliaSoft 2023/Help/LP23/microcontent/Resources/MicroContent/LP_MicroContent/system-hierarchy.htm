@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <link href="../../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Components/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Components/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Components/Print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Fluid/stylesheets/foundation.6.2.3.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Fluid/stylesheets/styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Fluid/stylesheets/tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Fluid/stylesheets/mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Fluid/stylesheets/print.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>system hierarchy</title>
+        <meta name="phrase" value="system hierarchy" />
+        <meta name="phrase" value="system configuration" />
+        <meta name="feedback" value="true" />
+        <meta name="source-type" value="micro-content" />
+        <meta name="truncated" value="false" />
+        <meta name="linked" value="True" />
+        <meta name="linkto" value="../../../../content/building_a_system_configuration.htm#microcontent1" />
+        <meta name="scopes" value="AllFiles" />
+        <link href="../../../../content/resources/stylesheets/styles.css" rel="stylesheet" type="text/css" />
+        <script src="../../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../../Resources/Scripts/purify.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../../Resources/Scripts/require.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../../Resources/Scripts/require.config.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../../Resources/Scripts/foundation.6.2.3_custom.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../../Resources/Scripts/plugins.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../../Resources/Scripts/MadCapAll.js" type="text/javascript" defer="defer">
+        </script>
+    </head>
+    <body>
+        <p>The System Hierarchy panel of the prediction folio is where you define the assemblies and components that you wish to analyze. It uses a tree-based structure of blocks and components to represent the system configuration. To build a system configuration, you can either manually define all the blocks and components, or you can import some or all of the data.</p>
+        <p>This topic focuses on the tools available to build and manage the system configuration manually. For information on importing component/assembly data from another analysis or from a part library, see <a href="../../../../content/import_predefined_components.htm">Import Predefined Components</a>. For information on importing an existing system configuration from an Excel file or delimited text file, see <a href="../../../../content/import_bom_wizard.htm">Import Bill of Materials</a>.</p>
+        <h2 class="topic-only"><a name="Adding_Standard_Items" id="Adding_Standard_Items"></a>Adding Standard Items</h2>
+        <p>In Lambda Predict, a <span style="font-style: italic;">standard item</span> represents a system or assembly that is analyzed using a particular reliability prediction standard (except in the case of generic items, which are discussed below). The most common way to add a standard item to a prediction folio is to choose <span style="font-weight: bold;">System Hierarchy &gt; Add Item &gt; Add Top Level Item</span>, and then select the prediction standard you wish to use. (For MIL-217 parts count analysis, see <a href="../../../../content/using_the_parts_count_method.htm">Using the Parts Count Method</a>.)</p>
+        <p style="text-align: center;">
+            <img src="../../../../content/images/standard_items.png" alt="" style="border: none;" border="0" />
+        </p>
+        <p class="topic-only">Similar commands will also be available when you have selected another standard item and choose <span style="font-weight: bold;">Add Same Level Item</span>, or when you have selected a generic standard item and choose <span style="font-weight: bold;">Add Next Level Item</span>.</p>
+        <p class="Note"><span style="font-weight: bold;font-style: italic;">Note:</span> Only the items for the prediction standards that are included in your Lambda Predict license will be displayed. To expand your license, please contact ReliaSoft. (To view the contact information in Lambda Predict, choose <span style="font-weight: bold;">File &gt; Help</span>, and then select the <span style="font-weight: bold;">Contact Global Support Center</span> link.)</p>
+        <p class="topic-only">The generic standard item <img src="../../../../content/images/icon_generic16.png" alt="" style="border: none;" border="0" /> provides a way to combine the results from different prediction standards. For example, you can use a generic item to analyze an electromechanical system, where the mechanical components are analyzed with the NSWC standard and the electronic components are analyzed with the Telcordia standard.</p>
+        <p class="topic-only" style="text-align: center;">
+            <img src="../../../../content/images/generic_system_example.png" alt="" style="border: none;" border="0" />
+        </p>
+        <p class="topic-only">In such cases, the failure rates calculated by each prediction standard will be displayed in the units that are typical for that standard, while the combined results for the generic item are automatically converted to the units you specify. You can make this units selection on the <a href="../../../../content/application_setup_other_page.htm">Other Settings page</a> of the Application Setup.</p>
+        <p class="topic-only">For example, in the picture above, the NSWC failure rate is shown in FPMH and the Telcordia failure rate is shown in FITS. Since the user has selected to show generic item results in FPMH, Lambda Predict automatically converts the FITS result (~342.1 failures per million hours = ~0.3421 failures per billion hours) in order to calculate the combined results for both types of components (~32.5025 + ~0.3421 = ~32.8446 FPMH).</p>
+        <h2 class="topic-only"><a name="Adding_Blocks_and_Components" id="Adding_Blocks_and_Components"></a>Adding Blocks and Components</h2>
+        <p>A component represents an individual device at the lowest level in the system configuration, such as a fuse, capacitor, spring, etc., while a block can represent any type of assembly. Each block or component has properties that are based on the prediction standard you are working with.</p>
+    </body>
+</html>

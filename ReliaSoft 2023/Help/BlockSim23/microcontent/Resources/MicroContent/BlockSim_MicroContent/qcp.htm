@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <link href="../../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Components/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Components/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Components/Print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Fluid/stylesheets/foundation.6.2.3.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Fluid/stylesheets/styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Fluid/stylesheets/tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Fluid/stylesheets/mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Fluid/stylesheets/print.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>QCP</title>
+        <meta name="phrase" value="QCP" />
+        <meta name="phrase" value="quick calculation pad" />
+        <meta name="feedback" value="true" />
+        <meta name="source-type" value="micro-content" />
+        <meta name="truncated" value="false" />
+        <meta name="scopes" value="AllFiles" />
+        <link href="../../../../content/resources/stylesheets/styles.css" rel="stylesheet" type="text/css" />
+        <script src="../../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../../Resources/Scripts/purify.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../../Resources/Scripts/require.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../../Resources/Scripts/require.config.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../../Resources/Scripts/foundation.6.2.3_custom.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../../Resources/Scripts/plugins.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../../Resources/Scripts/MadCapAll.js" type="text/javascript" defer="defer">
+        </script>
+    </head>
+    <body>
+        <p>The Quick Calculation Pad (QCP) provides a convenient way of 
+		 calculating a variety of useful metrics. You can access the tool 
+		 by clicking the <span style="font-weight: bold;">QCP</span> icon 
+		 on the Analytical or Simulation page of the diagram control panel.</p>
+        <p style="text-align: center;">
+            <img src="../../../../content/images/icon_qcp.png" alt="" style="border: none;" border="0" /> 
+		 &#160;&#160;or &#160;&#160;<img src="../../../../content/images/icon_qcp_simulation.png" alt="" style="border: none;" border="0" /></p>
+        <p>To use the QCP, do the following:</p>
+        <ul style="list-style: disc;">
+            <li>Choose a metric in the <span style="font-weight: bold;">Calculate</span> 
+			 area.</li>
+            <li>If applicable, use the <span style="font-weight: bold;">Units</span> 
+			 drop-down list to specify the <a href="../../../../content/time_units.htm">units 
+			 for time values</a> that are entered as inputs and/or displayed 
+			 as results. The units in the QCP can be different from the 
+			 units that were used for the diagram. For example, you could 
+			 enter the age of the block in hours but then calculate the 
+			 reliability for 1 year of operation — the application will 
+			 convert the times automatically based on the conversion factors 
+			 specified for the database.</li>
+            <li>For analytical diagrams, use the <span style="font-weight: bold;">Bounds</span> 
+			 drop-down list to specify what type of confidence bounds to 
+			 calculate. The following graphics illustrate the types. The 
+			 ReliaWiki resource portal provides more information on the 
+			 background theory of confidence bounds at:&#160;<a href="http://www.ReliaWiki.org/index.php/Confidence_Bounds" target="_blank">http://www.reliawiki.org/index.php/Confidence 
+			 Bounds</a>.</li>
+        </ul>
+        <p class="Note-indent1"><span style="font-style: italic;font-weight: bold;">Note:</span> 
+		 Confidence bounds are available only in cases where all blocks 
+		 that can fail in the analytical diagram use models that have Fisher 
+		 matrix bounds. To have Fisher matrix bounds, a model must have 
+		 been created by <a href="../../../../content/publishing_models.htm">publishing</a> 
+		 from a data source, such as a Weibull++ data sheet, that was calculated 
+		 using Fisher matrix bounds. Additionally, bounds are not available 
+		 if the diagram has containers, subdiagrams or mirrored blocks, 
+		 or if any block uses the cumulative damage model.</p>
+        <ul style="list-style: disc;">
+            <li>Make any required inputs in the <span style="font-weight: bold;">Input</span> 
+			 area.</li>
+            <li>Click <span style="font-weight: bold;">Calculate</span>. 
+			 The calculated value(s) will always be displayed in the results 
+			 area at the top of the window, and clicking the <span style="font-weight: bold;">Report</span> 
+			 button displays a summary of the current calculation input/output 
+			 in the <a href="../../../../content/results_window.htm">Results window</a>. You 
+			 can also use the <span style="font-weight: bold;">Options</span> 
+			 drop-down list to configure other settings.</li>
+        </ul>
+        <p>For more details about general use of the QCP, see <a href="../../../../content/quick_calculation_pad__qcp_.htm">Quick Calculation Pad (QCP</a>). For more focused information about 
+		 the types of calculations that can be performed for an analytical 
+		 diagram, see <a href="../../../../content/analytical_quick_calculation_pad__qcp_.htm">Analytical 
+		 Quick Calculation Pad</a>. For information about the types of 
+		 calculations available for simulation diagrams and phase diagrams, 
+		 see <a href="../../../../content/simulation_quick_calculation_pad__qcp_.htm">Simulation 
+		 Quick Calculation Pad</a>. For information about the types of 
+		 calculations available for Markov diagrams, see <a href="../../../../content/markov_quick_calculation_pad.htm">Markov 
+		 Quick Calculation Pad</a>.</p>
+    </body>
+</html>

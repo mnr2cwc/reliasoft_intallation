@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <link href="../../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Components/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Components/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Components/Print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Fluid/stylesheets/foundation.6.2.3.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Fluid/stylesheets/styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Fluid/stylesheets/tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Fluid/stylesheets/mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Fluid/stylesheets/print.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>derating</title>
+        <meta name="phrase" value="derating" />
+        <meta name="feedback" value="true" />
+        <meta name="source-type" value="micro-content" />
+        <meta name="truncated" value="false" />
+        <meta name="linked" value="True" />
+        <meta name="linkto" value="../../../../content/derating_analysis.htm#microcontent1" />
+        <meta name="scopes" value="AllFiles" />
+        <link href="../../../../content/resources/stylesheets/styles.css" rel="stylesheet" type="text/css" />
+        <script src="../../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../../Resources/Scripts/purify.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../../Resources/Scripts/require.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../../Resources/Scripts/require.config.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../../Resources/Scripts/foundation.6.2.3_custom.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../../Resources/Scripts/plugins.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../../Resources/Scripts/MadCapAll.js" type="text/javascript" defer="defer">
+        </script>
+    </head>
+    <body>
+        <p>Derating is the selection and application of parts and materials so that the applied stress is less than rated for a specific application. To use derating analysis in Lambda Predict, you will first apply a derating standard to a selected standard item in the system hierarchy (you can select any except the NSWC standard item <img src="../../../../content/images/icon_mswc16.png" alt="" style="border: none;" border="0" />, the Siemens standard item <img src="../../../../content/images/icon_siemens16.png" alt="" style="border: none;" border="0" /> or the MIL-217 Parts Count standard item <img src="../../../../content/images/icon_mil217partscount16.png" alt="" style="border: none;" border="0" />). The selected derating standard will be applied automatically to all the components under that item. You can define your own custom derating standard or select from any of the following published derating standards:</p>
+        <ul style="list-style: disc;">
+            <li><span style="font-weight: bold;">Naval Air System Command AS-4613</span>: <span style="font-style: italic;">General Specification for Application and Derating Requirements for Electronic Components</span>, issued by the U.S. Naval Air Systems Command in 1976. This standard provides derating curves for three classes of electronic and electromechanical parts: AS-4613 Class A, AS-4613 Class B and AS-4613 Class C.</li>
+            <li><span style="font-weight: bold;">MIL-STD-975M</span>: <span style="font-style: italic;">NASA Standard Electrical, Electronic, and Electromechanical (EEE) Parts List</span>, issued by the U.S. National Aeronautics and Space Administration in 1994. This standard provides part selection information and derating curves for electrical, electronic and electromechanical parts used in the design and construction of space flight hardware in space missions, as well as essential ground support equipment (GSE).</li>
+            <li><span style="font-weight: bold;">MIL-STD-1547A</span>: <span style="font-style: italic;">Electronic Parts, Materials, and Processes for Space and Launch Vehicles</span>, issued by the U.S. Department of Defense in November 1998. This standard provides part selection information and derating curves for electronics parts, materials and processes used in the design, development and fabrication of space and launch vehicles.</li>
+            <li><span style="font-weight: bold;">NAVSEA-TE000-AB-GTP-010</span>: <span style="font-style: italic;">Parts Derating Requirements and Application Manual for Navy Electronic Equipment</span> (Rev. 1 with Change A), issued by the Naval Sea Systems Command in March 1991. This standard provides derating curves for the ten most commonly used electrical and electronic parts.</li>
+            <li><span style="font-weight: bold;">ECSS-Q-30-11-A</span>: <span style="font-style: italic;">Space Product Assurance</span>, issued by the European Cooperation for Space Standardization in April, 2006. This standard provides derating requirements for electronic, electrical and electromechanical components used for space projects and applications.</li>
+        </ul>
+        <p>Once a derating standard has been applied, you will need to define the derating properties of each component that will be analyzed. The application will then automatically evaluate each component to determine whether it meets the derating requirements provided by the standard you are working with. Any components of types not specified in the derating standard are not considered in the derating analysis.</p>
+        <MadCap:conditionalText data-mc-conditions="Primary.online_only">
+            <p class="topic-only">The following topics describe how to use the prediction folio for derating analysis:</p>
+        </MadCap:conditionalText>
+        <MadCap:conditionalText data-mc-conditions="Primary.online_only">
+            <ul style="list-style: disc;">
+                <li>
+                    <MadCap:conditionalText data-mc-conditions="Primary.online_only">
+                        <MadCap:conditionalText data-mc-conditions="Primary.online_only"><a href="../../../../content/applying_a_derating_standard.htm">Applying a derating standard</a>
+                        </MadCap:conditionalText>
+                    </MadCap:conditionalText>
+                </li>
+                <li>
+                    <MadCap:conditionalText data-mc-conditions="Primary.online_only">
+                        <MadCap:conditionalText data-mc-conditions="Primary.online_only"><a href="../../../../content/derating_analysis_results.htm">Displaying the results of the analysis and plotting the derating curves</a>
+                        </MadCap:conditionalText>.</MadCap:conditionalText>
+                </li>
+                <li>
+                    <MadCap:conditionalText data-mc-conditions="Primary.online_only">
+                        <MadCap:conditionalText data-mc-conditions="Primary.online_only"><a href="../../../../content/custom_derating_standards.htm">Creating custom derating standards</a>
+                        </MadCap:conditionalText>
+                    </MadCap:conditionalText>
+                </li>
+                <li>
+                    <MadCap:conditionalText data-mc-conditions="Primary.online_only">
+                        <MadCap:conditionalText data-mc-conditions="Primary.online_only"><a href="../../../../content/importing_and_exporting_custom_derating_standards.htm">Importing and exporting custom derating standards</a>
+                        </MadCap:conditionalText>
+                    </MadCap:conditionalText>
+                </li>
+            </ul>
+        </MadCap:conditionalText>
+    </body>
+</html>

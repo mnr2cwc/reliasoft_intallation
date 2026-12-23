@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <link href="../../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Components/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Components/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Components/Print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Fluid/stylesheets/foundation.6.2.3.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Fluid/stylesheets/styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Fluid/stylesheets/tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Fluid/stylesheets/mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Fluid/stylesheets/print.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>fault tree</title>
+        <meta name="phrase" value="fault tree" />
+        <meta name="feedback" value="true" />
+        <meta name="source-type" value="micro-content" />
+        <meta name="truncated" value="false" />
+        <meta name="linked" value="True" />
+        <meta name="linkto" value="../../../../content/fault_trees.htm#microcontent1" />
+        <meta name="scopes" value="AllFiles" />
+        <link href="../../../../content/resources/stylesheets/styles.css" rel="stylesheet" type="text/css" />
+        <script src="../../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../../Resources/Scripts/purify.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../../Resources/Scripts/require.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../../Resources/Scripts/require.config.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../../Resources/Scripts/foundation.6.2.3_custom.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../../Resources/Scripts/plugins.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../../Resources/Scripts/MadCapAll.js" type="text/javascript" defer="defer">
+        </script>
+    </head>
+    <body>
+        <p>A fault tree diagram follows a top-down structure and represents 
+		 a graphical model of the pathways within a system that can lead 
+		 to a foreseeable, undesirable loss event (or a failure). The pathways 
+		 connect contributory events and conditions using standard logic 
+		 symbols.</p>
+        <p>Fault tree diagrams consist of gates and events connected with 
+		 lines. The AND and OR gates are the two most commonly used gates 
+		 in a fault tree. To illustrate the use of these gates, consider 
+		 two events (called <span style="font-style: italic;">input events</span>) 
+		 that can lead to another event (called the <span style="font-style: italic;">output 
+		 event</span>). If the occurrence of either input event causes 
+		 the output event to occur, then these input events are connected 
+		 using an OR gate. Alternatively, if both input events must occur 
+		 in order for the output event to occur, then they are connected 
+		 by an AND gate. The next figure shows a simple fault tree diagram 
+		 in which either A or B must occur in order for the output event 
+		 to occur.</p>
+        <p style="text-align: center;">
+            <img src="../../../../content/images/series_config_in_fault_tree.png" alt="" title="" style="border: none;" border="0" />
+        </p>
+        <p>In this diagram, the two events are connected to an OR gate. 
+		 If the output event is system failure and the two input events 
+		 are component failures, then this fault tree indicates that the 
+		 failure of A or B causes the system to fail. The RBD equivalent 
+		 for this configuration is a simple series system with two blocks, 
+		 as shown next.</p>
+        <p style="text-align: center;">
+            <img src="../../../../content/images/series_config_in_rbd.png" alt="" title="" style="border: none;" border="0" />
+        </p>
+        <p>In fault tree analysis, a fault tree diagram is always drawn 
+		 top-down with the lowest item being an event.</p>
+    </body>
+</html>
