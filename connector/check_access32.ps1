@@ -9,27 +9,43 @@ $demoHash = '82c017208017944f9d5f322f7fee35174f0938459fc4f29284b962e9bd24b071'
 $query = 'SELECT [Dsc] FROM [fmEffect] WHERE [EffectID] = 1'
 $edited = 'Effect 1 - temporary check'
 
+function Format-Diagnostic([string]$Message) {
+    # Avoid publishing the user's temp path, profile or connection details.
+    foreach ($private in @($Folder, $env:TEMP, $env:USERPROFILE, $env:COMPUTERNAME, $env:USERNAME)) {
+        if ($private) { $Message = $Message -replace ([regex]::Escape($private)), '<private>' }
+    }
+    $Message = $Message -replace '(?i)\b(password|pwd|user id)\s*=.*', '<private>'
+    return ($Message -replace '[\r\n]+', ' ').Trim()
+}
+
 function Test-EffectCopy([string]$Provider, [string]$FilePath) {
-    $options = New-Object System.Data.OleDb.OleDbConnectionStringBuilder
-    $options.Provider = $Provider
-    $options.DataSource = $FilePath
-    $options['OLE DB Services'] = -2
-    $stage = 'open'
+    $stage = 'connection setup'
     try {
-        foreach ($expected in @('Effect 1', $edited)) {
+        $options = New-Object System.Data.OleDb.OleDbConnectionStringBuilder
+        $options['Provider'] = $Provider
+        $options['Data Source'] = $FilePath
+        $options['OLE DB Services'] = -2
+        foreach ($phase in @('read', 'edit', 'verify')) {
+            $stage = "$phase open"
+            $options['Mode'] = if ($phase -eq 'edit') { 'ReadWrite' } else { 'Read' }
             $db = New-Object System.Data.OleDb.OleDbConnection
             try {
-                $db.ConnectionString = $options.ConnectionString
+                $db.ConnectionString = $options.get_ConnectionString()
                 $db.Open()
+                $stage = "$phase query"
                 $cmd = $db.CreateCommand()
                 try {
                     $cmd.CommandText = $query
+                    $expected = if ($phase -eq 'verify') { $edited } else { 'Effect 1' }
                     if ($cmd.ExecuteScalar() -cne $expected) {
                         Write-Host "$Provider unexpected effect during $stage"
                         return $false
                     }
-                    if ($expected -ceq $edited) { return $true }
-                    Write-Host "$Provider read Effect 1"
+                    if ($phase -eq 'verify') { return $true }
+                    if ($phase -eq 'read') {
+                        Write-Host "$Provider read Effect 1 in read-only mode"
+                        continue
+                    }
                     $stage = 'update'
                     $cmd.CommandText = 'UPDATE [fmEffect] SET [Dsc] = ? WHERE [EffectID] = 1'
                     $param = $cmd.Parameters.Add('description', [System.Data.OleDb.OleDbType]::VarWChar, 64)
@@ -38,13 +54,19 @@ function Test-EffectCopy([string]$Provider, [string]$FilePath) {
                         Write-Host "$Provider unexpected update count"
                         return $false
                     }
-                    $stage = 'reopen and verify'
                 } finally { $cmd.Dispose() }
             } finally { $db.Dispose() }
         }
     } catch {
         $err = $_.Exception.GetBaseException()
         Write-Host ("{0} failed during {1} ({2} 0x{3:X8})" -f $Provider, $stage, $err.GetType().Name, $err.HResult)
+        if ($err -is [System.Data.OleDb.OleDbException] -and $err.Errors.Count -gt 0) {
+            foreach ($detail in $err.Errors) {
+                Write-Host ("  NativeError={0} SQLState={1} {2}" -f $detail.NativeError, $detail.SQLState, (Format-Diagnostic $detail.Message))
+            }
+        } else {
+            Write-Host (Format-Diagnostic $err.Message)
+        }
         return $false
     }
 }
