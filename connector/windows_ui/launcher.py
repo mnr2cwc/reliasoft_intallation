@@ -1,0 +1,63 @@
+"""Local Windows launcher distributed alongside the wheels, sample and app."""
+import os
+from pathlib import Path
+import subprocess
+import sys
+
+ROOT = Path(__file__).resolve().parent
+
+
+def find_installation():
+    configured = os.environ.get("XFMEA_API_DIR")
+    if configured:
+        folders = [Path(configured.strip('"'))]
+    else:
+        folders = [Path(os.environ[var]) / "ReliaSoft" / "ReliaSoft 2023"
+                   for var in ("ProgramFiles(x86)", "ProgramFiles", "ProgramW6432")
+                   if os.environ.get(var)]
+    while True:
+        for folder in folders:
+            if folder.is_absolute() and all((folder / dll).is_file() for dll in
+                                            ("RSDB.DLL", "RSOfficeDataStructures.DLL")):
+                return folder
+        print("Could not locate RSDB.DLL and RSOfficeDataStructures.DLL.")
+        path = input("Paste your trusted ReliaSoft 2023 installation folder or press Enter to exit\n> ")
+        if not path.strip():
+            raise SystemExit("No installation folder selected.")
+        folders = [Path(path.strip().strip('"'))]
+
+
+def main():
+    if sys.platform != "win32" or sys.version_info[:2] != (3, 12) or sys.maxsize <= 2**32:
+        raise SystemExit("Install 64-bit Python 3.12 on Windows to use the included wheels.")
+    os.chdir(ROOT)
+    if not (ROOT / "app" / "streamlit_app.py").is_file():
+        raise SystemExit("Extract the complete ZIP into a local folder before starting.")
+    folder = find_installation()
+    print("ReliaSoft folder", folder)
+    os.environ["XFMEA_API_DIR"] = str(folder)
+    python = ROOT / ".venv" / "Scripts" / "python.exe"
+    if not python.is_file():
+        print("Creating a private Python environment in the extracted folder...")
+        subprocess.run([sys.executable, "-I", "-m", "venv", ".venv"], check=True)
+    print("Checking local packages...")
+    pip = [str(python), "-I", "-m", "pip", "--isolated", "--disable-pip-version-check"]
+    subprocess.run([*pip, "install", "--no-index", "--no-cache-dir", "--only-binary=:all:",
+                    "--find-links=wheels", "-r", "app/requirements-ui.txt",
+                    "xfmea-connector==0.3.0", "--quiet"], check=True)
+    subprocess.run([*pip, "check"], check=True)
+    print("Keep this window open. Press Ctrl+C to stop the app.")
+    return subprocess.call([str(python), "-I", "-m", "streamlit", "run", "app/streamlit_app.py",
+                            "--server.address=127.0.0.1", "--browser.serverAddress=127.0.0.1",
+                            "--server.headless=false", "--server.showEmailPrompt=false",
+                            "--browser.gatherUsageStats=false", "--theme.base=light",
+                            "--server.fileWatcherType=none"])
+
+
+if __name__ == "__main__":
+    try:
+        sys.exit(main())
+    except KeyboardInterrupt:
+        print("Stopped.")
+    except (OSError, subprocess.CalledProcessError) as error:
+        sys.exit(str(error))
