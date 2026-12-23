@@ -12,14 +12,17 @@ from threading import Thread
 
 class Bridge:
     def __init__(self, command):
-        self._messages = Queue()
+        self._messages: Queue[bytes | None] = Queue()
         self._process = subprocess.Popen(command, stdin=subprocess.PIPE, stdout=subprocess.PIPE)
+        assert self._process.stdin is not None and self._process.stdout is not None
+        self._stdin = self._process.stdin
+        self._stdout = self._process.stdout
         self._reader = Thread(target=self._pump, daemon=True)
         self._reader.start()
 
     def _pump(self):
         try:
-            for line in self._process.stdout:
+            for line in self._stdout:
                 if line.startswith(b"XFMEA "):
                     self._messages.put(line[6:].strip())
         finally:
@@ -40,8 +43,8 @@ class Bridge:
     def request(self, op, **kwargs):
         packet = json.dumps(dict(op=op, **kwargs), allow_nan=False).encode("ascii")
         try:
-            self._process.stdin.write(packet + b"\n")
-            self._process.stdin.flush()
+            self._stdin.write(packet + b"\n")
+            self._stdin.flush()
             return self._receive()
         except BaseException:
             # Never replay a command after a lost response.
@@ -50,10 +53,10 @@ class Bridge:
 
     def stop(self):
         proc = self._process
-        if proc.stdin.closed:
+        if self._stdin.closed:
             return
         try:
-            proc.stdin.close()  # EOF tells the helper to roll back and dispose.
+            self._stdin.close()  # EOF tells the helper to roll back and dispose.
         except BrokenPipeError:
             pass
         try:
@@ -62,7 +65,7 @@ class Bridge:
             proc.kill()
             proc.wait()
         self._reader.join(timeout=5)
-        proc.stdout.close()
+        self._stdout.close()
 
 
 @contextmanager

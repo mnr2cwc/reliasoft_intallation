@@ -6,7 +6,7 @@ The goal is to synchronize an MBSE model with XFMEA repeatedly, preserve the sys
 
 The [current Python API](README.md) uses one persistent Windows connection. It reads items, functions, failure modes, effects and causes. It can create top-level and nested items, add analysis records and edit selected fields. In-place sessions support explicit commit, verification and rollback of pending changes.
 
-Phases 1–3 are implemented for the sample with Windows acceptance pending. Phases 4–5 are proposals. Start with closed, offline Standard FMEA test files using the effects-before-causes structure. Keep the Windows path usable from 64-bit Python without extra pip packages.
+Phases 1–3 are implemented for the sample with Windows acceptance pending. Phase 4 is deferred. Phase 5 is a proposal for the calling application. The [typed Python API](API.md) is available alongside the original dictionary API. Start with closed, offline Standard FMEA test files using the effects-before-causes structure. Keep the Windows path usable from 64-bit Python without extra pip packages.
 
 ## Phase 1 — Build and navigate the hierarchy
 
@@ -51,7 +51,7 @@ See [XFMEA 2023 Interface Styles](https://help.reliasoft.com/xfmea_rcm23/content
 
 **Acceptance test** — Move the pump with its analysis intact, verify the old and new branches, and test rollback. Confirm that an attempted deletion with unresolved dependencies leaves the project unchanged.
 
-## Phase 4 — Expand XFMEA coverage
+## Phase 4 — Expand XFMEA coverage (deferred)
 
 - [ ] Add prevention and detection controls, recommended actions, owners, due dates and completion status.
 - [ ] Investigate requirement associations, attachments, record metadata, grouped effects, linked analyses and additional profiles.

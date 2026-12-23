@@ -6,6 +6,21 @@ Use **closed, offline Standard FMEA test files**. This is an experimental integr
 
 See the [XFMEA development plan](XFMEA_ROADMAP.md) for hierarchy support and planned MBSE synchronization.
 
+## Integrate with a Python application
+
+For new applications, see the [typed API reference](API.md) and [runnable pump import](examples/pump_import.py). From the repository root, install with `python -m pip install .\connector` using Python 3.11 or later.
+
+```python
+import xfmea
+
+with xfmea.open_project("Test.rsr23", 1, output="pump.rsr23") as project:
+    pump = project.items.upsert(key="part_number", part_number="P-100", name="Coolant Pump")
+    fn = pump.functions.upsert(key="requirement", requirement="REQ-100", description="Move coolant")
+    print(pump.id, pump.name, pump.action, fn.id)
+```
+
+Choose an unused output file. A successful copy session publishes only when something changed. The examples below use the original dictionary-based `xfmea_project` interface, which remains available in the same package.
+
 ## Build and inspect a hierarchy
 
 From the folder containing `RSDatabase1.rsr23`, use the Windows tester to list projects before choosing one.

@@ -13,7 +13,7 @@ from xfmea_project import open_project
 from xfmea_tester import main
 
 
-class TesterTests(unittest.TestCase):
+class FileSessionCase(unittest.TestCase):
     def setUp(self):
         folder = TemporaryDirectory()
         self.addCleanup(folder.cleanup)
@@ -38,6 +38,8 @@ class TesterTests(unittest.TestCase):
         mock.start()
         self.addCleanup(mock.stop)
 
+
+class TesterTests(FileSessionCase):
     def menu(self, answers, *args, status=0):
         output = StringIO()
         with patch("builtins.input", side_effect=answers), redirect_stdout(output):

@@ -4,7 +4,7 @@ Start with the [Python guide](README.md) to install the connector in your MBSE e
 
 ## Read, create and edit a Standard FMEA hierarchy
 
-Use [xfmea_project.py](xfmea_project.py) with the Windows environment described in the Python guide. [example_fmea.py](example_fmea.py) demonstrates a complete create, close, reopen and edit cycle. It accepts a source path and a new output path. The original sample and the working test file are distinct.
+For typed records see the [application API](API.md). The examples here use [xfmea_project.py](xfmea_project.py) with the Windows environment described in the Python guide. [example_fmea.py](example_fmea.py) demonstrates a complete create, close, reopen and edit cycle. It accepts a source path and a new output path. The original sample and the working test file are distinct.
 
 ```powershell
 .\.venv\Scripts\python.exe example_fmea.py ../RSDatabase1.rsr23 new-example.rsr23
@@ -49,7 +49,7 @@ All five record tables in the supplied Jet sample have MEMO columns `UT1` throug
 
 The sample uses one-based `Indx` within each sibling group. The connector updates `ParentID` and subtree `Lvl` for items. Functions resolve their parent through `AnalysisID`. A move between analyses updates that ID throughout the moved FMEA branch. A cause also stores `FailureID` alongside `EffectID`. Moving an effect or cause updates both links where needed.
 
-[The structural checks](xfmea_structure.py) cover the incoming Jet relationships on all five supported tables in the supplied sample, including cascading deletes. The offline integration test compares these relationships with the reference list. Additional checks cover analysis ownership, links, generic record IDs and selected external fields. A generic numeric ID match can conservatively block an unrelated record. The checks do not interpret embedded content, custom schema extensions, external databases or every XFMEA business rule. Populated `TLHID` and mirror links are outside the tested sample. Do not enable cascading deletion or infer deletions from partial imports.
+[The structural checks](xfmea/services/hierarchy.py) cover the incoming Jet relationships on all five supported tables in the supplied sample, including cascading deletes. The offline integration test compares these relationships with the reference list. Additional checks cover analysis ownership, links, generic record IDs and selected external fields. A generic numeric ID match can conservatively block an unrelated record. The checks do not interpret embedded content, custom schema extensions, external databases or every XFMEA business rule. Populated `TLHID` and mirror links are outside the tested sample. Do not enable cascading deletion or infer deletions from partial imports.
 
 On a Linux copy, [verify_structure.py](verify_structure.py) checked both branches after moving the pump and reopening. The offline tests also moved records between analyses and removed a leaf. SQLite tests exercise rollback, permission-independent session logic and the tester. The native RSDB permission check, transaction and XFMEA display still need Windows verification.
 

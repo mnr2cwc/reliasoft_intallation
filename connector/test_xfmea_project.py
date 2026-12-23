@@ -63,6 +63,24 @@ class ProjectTests(unittest.TestCase):
             self.assertEqual([r["action"] for r in result], ["skipped"] * 5)
         self.assertFalse(unused.exists())
 
+    def test_typed_import_and_noop(self):
+        import xfmea
+        from examples.pump_import import import_pump
+
+        self.require_writer()
+        with xfmea.edit_project_copy(SAMPLE, self.target, project_id=1, user_id=1) as p:
+            pump = import_pump(p)
+            self.assertEqual(pump.action, "created")
+            self.assertEqual(import_pump(p).action, "skipped")
+        with self.assertRaises(xfmea.SessionError):
+            pump.functions.add(description="No longer open")
+        saved = xfmea.read_project(self.target, 1)
+        self.assertEqual(saved.items.get(pump.id).descendants()[-1].description, "Seized shaft")
+        unchanged = self.target.with_name("unchanged.rsr23")
+        with xfmea.edit_project_copy(self.target, unchanged, project_id=1, user_id=1) as p:
+            self.assertEqual(import_pump(p).action, "skipped")
+        self.assertFalse(unchanged.exists())
+
     def test_round_trip(self):
         self.require_writer()
         interim = self.target.with_name("interim.rsr23")

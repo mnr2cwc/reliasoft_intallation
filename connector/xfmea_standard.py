@@ -59,7 +59,7 @@ def _copy_table(db, source, table):
     if missing:
         raise SchemaError(f"{table} missing {sorted(missing)}")
     # access-parser 0.0.6 returns empty strings in place of arrays for empty tables.
-    values = [([] if data[name] == "" else data[name]) for name in names]
+    values: list[list] = [([] if data[name] == "" else data[name]) for name in names]
     if any(not isinstance(col, list) for col in values) or len(set(map(len, values))) != 1:
         raise SchemaError(f"Inconsistent columns in {table}")
     db.execute(f"CREATE TABLE {table} ({', '.join(names)})")
