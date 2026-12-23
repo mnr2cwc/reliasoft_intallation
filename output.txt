@@ -9,3 +9,16 @@ Starting Repository check (90 second timeout).
 RSDB 23.0.1.0
 STEP loading the installed ReliaSoft API
 STEP opening a copy with Repository.ConnectToAccessRepository
+STEP selecting project 1 through the API
+PASS Official API opened the demo and selected project 1.
+Repository process exit 0 (0x00000000).
+Starting RSDB check (90 second timeout).
+RSDB 23.0.1.0
+STEP preparing Access configuration and temporary backup folder
+STEP opening a separate RSConnection with the default login
+STEP checking connection and project access
+Connected through RSDB.
+PASS Direct read of Effect 1.
+PASS Direct update and read-back in the same transaction.
+PASS Rollback restored Effect 1.
+RSDB process exit 0 (0x00000000).
