@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" class="_Skins_HTML5___Side_Navigation" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../" data-mc-has-content-body="True" data-mc-toc-path="Life Data and Life-Stress Data Analysis Folios|Comparison Folios|Tests of Comparison" data-mc-conditions="Primary.ALTA,Primary.Weibull" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic;Default" data-mc-preload-images="false" data-mc-in-preview-mode="false">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><title>Stress-Strength Test Example</title>
+        <script type="text/javascript" async="async" src="" data-consent-src="https://www.googletagmanager.com/gtag/js?id=UA-73405023-4" data-category-consent="cookie_cat_statistic">
+        </script>
+        <link href="../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/foundation.6.2.3.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <style>/*&lt;meta /&gt;*/
+
+.button.previous-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.next-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.separator-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.print-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.needs-pie
+{
+	behavior: url('../Resources/Scripts/PIE-no-motw.htc');
+}
+
+</style>
+        <link href="resources/stylesheets/styles.css" rel="stylesheet" type="text/css" />
+        <script src="../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../Resources/Scripts/purify.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.config.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/foundation.6.2.3_custom.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/plugins.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/MadCapAll.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="https://code.jquery.com/jquery-2.2.4.min.js">
+        </script>
+        <script>/*<![CDATA[*/
+			if (window.location.hostname == 'help.reliasoft.com') {
+			const head = document.getElementsByTagName('head')[0];
+			const script = document.createElement('script');
+			script.type = 'text/javascript';
+			script.src = 'https://policy.app.cookieinformation.com/uc.js';
+			head.appendChild(script);
+			}/*]]>*/
+		</script>
+        <script type="text/javascript">/* <![CDATA[ */
+			window.dataLayer = window.dataLayer || [];
+			function gtag(){dataLayer.push(arguments);}
+			gtag('js', new Date());
+
+			gtag('config', 'UA-73405023-4');
+		/* ]]> */</script>
+        <script type="text/javascript" data-category-consent="cookie_cat_statistic">/* <![CDATA[ */	
+			$(document).ready(function(){
+			/* ----- record search terms with no results ------ */      
+			if($(".total-results").length == 0) {
+			/* not search results page */
+			} else {
+			/* check for any DOM changes in results number */
+			$(".total-results").on('DOMSubtreeModified', function () {
+			var totalResults = $(this).text();
+			/* strip quotes from term string */
+			var searchTerm = $(".query").text().replace(/\"/g, "");
+			/* if results number equals zero, send analytics event */
+			if (totalResults == "0") {
+			gtag('event', 'No results', {
+			'event_category': 'search',
+			'event_label': searchTerm,
+			});
+			}
+			});
+			}
+			});
+		/* ]]> */</script>
+    </head>
+    <body>
+        <div class="foundation-wrap off-canvas-wrapper">
+            <div class="off-canvas-wrapper-inner" data-off-canvas-wrapper="">
+                <aside class="off-canvas position-left" role="navigation" id="offCanvas" data-off-canvas="" data-position="left" data-mc-ignore="true">
+                    <ul class="off-canvas-accordion vertical menu off-canvas-list" data-accordion-menu="" data-mc-back-link="Back" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="True" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True">
+                    </ul>
+                </aside>
+                <div class="off-canvas-content inner-wrap" data-off-canvas-content="">
+                    <div data-sticky-container="" class="title-bar-container">
+                        <nav class="title-bar tab-bar sticky" role="banner" data-sticky="" data-options="marginTop:0" style="width:100%" data-sticky-on="only screen and (max-width: 1279px)" data-mc-ignore="true"><a class="skip-to-content fluid-skip showOnFocus" href="#">Skip To Main Content</a>
+                            <div class="middle title-bar-section outer-row clearfix">
+                                <div class="menu-icon-container relative clearfix">
+                                    <div class="central-account-wrapper">
+                                        <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                            <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                                <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <button class="menu-icon" aria-label="Show Navigation Panel" data-toggle="offCanvas"><span></span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="title-bar-layout outer-row">
+                                <div class="logo-wrapper"><a class="logo" href="current_application_intro.htm" alt="Logo"></a>
+                                </div>
+                                <div class="navigation-wrapper nocontent">
+                                    <ul class="navigation clearfix" role="navigation" data-mc-css-tree-node-has-children="has-children" data-mc-css-sub-menu="sub-menu" data-mc-expand-event="mouseenter" data-mc-top-nav-menu="True" data-mc-max-depth="3" data-mc-include-icon="False" data-mc-include-indicator="False" data-mc-include-children="True" data-mc-include-siblings="True" data-mc-include-parent="True" data-mc-toc="True">
+                                        <li class="placeholder" style="visibility:hidden"><a>placeholder</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="central-account-wrapper">
+                                    <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                        <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                            <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="nav-search-wrapper">
+                                    <div class="nav-search row">
+                                        <form class="search" action="#">
+                                            <div class="search-bar search-bar-container needs-pie">
+                                                <input class="search-field needs-pie" type="search" aria-label="Search Field" placeholder="Search" />
+                                                <div class="search-filter-wrapper"><span class="invisible-label" id="search-filters-label">Filter: </span>
+                                                    <div class="search-filter" aria-haspopup="true" aria-controls="sf-content" aria-expanded="false" aria-label="Search Filter" title="All Files" role="button" tabindex="0">
+                                                    </div>
+                                                    <div class="search-filter-content" id="sf-content">
+                                                        <ul>
+                                                            <li>
+                                                                <button class="mc-dropdown-item" aria-labelledby="search-filters-label filterSelectorLabel-00001"><span id="filterSelectorLabel-00001">All Files</span>
+                                                                </button>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                                <div class="search-submit-wrapper" dir="ltr">
+                                                    <div class="search-submit" title="Search" role="button" tabindex="0"><span class="invisible-label">Submit Search</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </nav>
+                    </div>
+                    <div class="main-section">
+                        <div class="row outer-row sidenav-layout">
+                            <nav class="sidenav-wrapper">
+                                <div class="sidenav-container">
+                                    <ul class="off-canvas-accordion vertical menu sidenav" data-accordion-menu="" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu accordion-menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="False" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True" data-mc-side-nav-menu="True">
+                                    </ul>
+                                </div>
+                            </nav>
+                            <div class="body-container">
+                                <div data-mc-content-body="True">
+                                    <p class="page-title"> <span class="mc-variable Primary.Product variable">Weibull++</span> Version <span class="mc-variable Primary.Version4digit variable">2023</span> <span class="mc-variable Primary.Publication variable">Online Help</span></p>
+                                    <div class="nocontent">
+                                        <div class="MCBreadcrumbsBox_0 breadcrumbs" role="navigation" aria-label="Breadcrumbs" data-mc-breadcrumbs-divider=" / " data-mc-breadcrumbs-count="3" data-mc-toc="True"><span class="MCBreadcrumbsPrefix"> </span>
+                                        </div>
+                                    </div>
+                                    <div class="buttons popup-container clearfix topicToolbarProxy mc-component nocontent" style="mc-topic-toolbar-items: Home PreviousTopic NextTopic Back Forward Separator Print;">
+                                        <div class="button-group-container-left">
+                                            <button class="button needs-pie previous-topic-button" title="Navigate previous" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate previous">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <button class="button needs-pie next-topic-button" title="Navigate next" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate next">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <div class="button-separator">
+                                            </div>
+                                            <button class="button needs-pie print-button" title="Print">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Print">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div role="main" id="mc-main-content">
+                                        <div class="wrapper">
+                                            <div class="leftCol">
+                                                <h1><span class="mc-variable System.Title variable">Stress-Strength Test Example</span>
+                                                </h1>
+                                                <p>Steel rods with a diameter of 0.5 +/- 0.015 inches are to be 
+		 used in an application where the load is purely tensile. Investigations 
+		 of the application reveal that the load is not constant in magnitude. 
+		 The following tables show the typical load values and the strength 
+		 data for 50 specimens.</p>
+                                                <p>The objective is to estimate the reliability of the steel rods 
+		 against fractures.</p>
+                                                <table class="ColumnsOnly" cellspacing="0" align="center">
+                                                    <caption>Table I: Typical Load Values (lbs)</caption>
+                                                    <col style="width: 77px;" />
+                                                    <col style="width: 75px;" />
+                                                    <col style="width: 74px;" />
+                                                    <col style="width: 79px;" />
+                                                    <tr>
+                                                        <td class="t1Col">
+                                                            <p>10455</p>
+                                                        </td>
+                                                        <td class="t2Col">
+                                                            <p>12372</p>
+                                                        </td>
+                                                        <td class="t1Col">
+                                                            <p>16559</p>
+                                                        </td>
+                                                        <td class="last">
+                                                            <p>19703</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td class="t1Col">
+                                                            <p>16961</p>
+                                                        </td>
+                                                        <td class="t2Col">
+                                                            <p>10595</p>
+                                                        </td>
+                                                        <td class="t1Col">
+                                                            <p>10898</p>
+                                                        </td>
+                                                        <td class="last">
+                                                            <p>5814</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td class="t1Col">
+                                                            <p>17279</p>
+                                                        </td>
+                                                        <td class="t2Col">
+                                                            <p>12849</p>
+                                                        </td>
+                                                        <td class="t1Col">
+                                                            <p>11661</p>
+                                                        </td>
+                                                        <td class="last">
+                                                            <p>6795</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td class="t1Col">
+                                                            <p>7821</p>
+                                                        </td>
+                                                        <td class="t2Col">
+                                                            <p>13017</p>
+                                                        </td>
+                                                        <td class="t1Col">
+                                                            <p>11263</p>
+                                                        </td>
+                                                        <td class="last">
+                                                            <p>17934</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td class="t1Col">
+                                                            <p>6821</p>
+                                                        </td>
+                                                        <td class="t2Col">
+                                                            <p>15426</p>
+                                                        </td>
+                                                        <td class="t1Col">
+                                                            <p>14656</p>
+                                                        </td>
+                                                        <td class="last">
+                                                            <p>17703</p>
+                                                        </td>
+                                                    </tr>
+                                                </table>
+                                                <table class="ColumnsOnly" cellspacing="0" align="center">
+                                                    <caption>Table II: Ultimate Tensile Strength Data of 50 specimens 
+			 (psi)</caption>
+                                                    <col style="width: 81px;" />
+                                                    <col style="width: 88px;" />
+                                                    <col style="width: 91px;" />
+                                                    <col style="width: 83px;" />
+                                                    <col style="width: 92px;" />
+                                                    <tr>
+                                                        <td class="t1Col">
+                                                            <p>103779</p>
+                                                        </td>
+                                                        <td class="t2Col">
+                                                            <p>103633</p>
+                                                        </td>
+                                                        <td class="t1Col">
+                                                            <p>103779</p>
+                                                        </td>
+                                                        <td class="t2Col">
+                                                            <p>103633</p>
+                                                        </td>
+                                                        <td class="last">
+                                                            <p>103799</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td class="t1Col">
+                                                            <p>102906</p>
+                                                        </td>
+                                                        <td class="t2Col">
+                                                            <p>102616</p>
+                                                        </td>
+                                                        <td class="t1Col">
+                                                            <p>101162</p>
+                                                        </td>
+                                                        <td class="t2Col">
+                                                            <p>107848</p>
+                                                        </td>
+                                                        <td class="last">
+                                                            <p>103488</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td class="t1Col">
+                                                            <p>104796</p>
+                                                        </td>
+                                                        <td class="t2Col">
+                                                            <p>106831</p>
+                                                        </td>
+                                                        <td class="t1Col">
+                                                            <p>102470</p>
+                                                        </td>
+                                                        <td class="t2Col">
+                                                            <p>99563</p>
+                                                        </td>
+                                                        <td class="last">
+                                                            <p>102906</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td class="t1Col">
+                                                            <p>103197</p>
+                                                        </td>
+                                                        <td class="t2Col">
+                                                            <p>102325</p>
+                                                        </td>
+                                                        <td class="t1Col">
+                                                            <p>105232</p>
+                                                        </td>
+                                                        <td class="t2Col">
+                                                            <p>105813</p>
+                                                        </td>
+                                                        <td class="last">
+                                                            <p>101017</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td class="t1Col">
+                                                            <p>100872</p>
+                                                        </td>
+                                                        <td class="t2Col">
+                                                            <p>104651</p>
+                                                        </td>
+                                                        <td class="t1Col">
+                                                            <p>103924</p>
+                                                        </td>
+                                                        <td class="t2Col">
+                                                            <p>108430</p>
+                                                        </td>
+                                                        <td class="last">
+                                                            <p>104651</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td class="t1Col">
+                                                            <p>97383</p>
+                                                        </td>
+                                                        <td class="t2Col">
+                                                            <p>105087</p>
+                                                        </td>
+                                                        <td class="t1Col">
+                                                            <p>102325</p>
+                                                        </td>
+                                                        <td class="t2Col">
+                                                            <p>106540</p>
+                                                        </td>
+                                                        <td class="last">
+                                                            <p>103197</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td class="t1Col">
+                                                            <p>101162</p>
+                                                        </td>
+                                                        <td class="t2Col">
+                                                            <p>106399</p>
+                                                        </td>
+                                                        <td class="t1Col">
+                                                            <p>105377</p>
+                                                        </td>
+                                                        <td class="t2Col">
+                                                            <p>101744</p>
+                                                        </td>
+                                                        <td class="last">
+                                                            <p>105337</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td class="t1Col">
+                                                            <p>98110</p>
+                                                        </td>
+                                                        <td class="t2Col">
+                                                            <p>100872</p>
+                                                        </td>
+                                                        <td class="t1Col">
+                                                            <p>104796</p>
+                                                        </td>
+                                                        <td class="t2Col">
+                                                            <p>101598</p>
+                                                        </td>
+                                                        <td class="last">
+                                                            <p>101744</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td class="t1Col">
+                                                            <p>104651</p>
+                                                        </td>
+                                                        <td class="t2Col">
+                                                            <p>104360</p>
+                                                        </td>
+                                                        <td class="t1Col">
+                                                            <p>106831</p>
+                                                        </td>
+                                                        <td class="t2Col">
+                                                            <p>103799</p>
+                                                        </td>
+                                                        <td class="last">
+                                                            <p>106104</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td class="t1Col">
+                                                            <p>102906</p>
+                                                        </td>
+                                                        <td class="t2Col">
+                                                            <p>101453</p>
+                                                        </td>
+                                                        <td class="t1Col">
+                                                            <p>105087</p>
+                                                        </td>
+                                                        <td class="t2Col">
+                                                            <p>100145</p>
+                                                        </td>
+                                                        <td class="last">
+                                                            <p>100726</p>
+                                                        </td>
+                                                    </tr>
+                                                </table>
+                                                <p class="Note"><span style="font-weight: bold;font-style: italic;">Note:</span> 
+		 The data sets in this example use units that are not shipped with 
+		 the software (inches, pounds, and pounds per square inch). If 
+		 you have the &#160;<a href="managing_security_groups.htm#Synthesis_Permissions">"Manage 
+		 other database settings" permission</a>, you could <a href="time_units.htm">add 
+		 these units to the database</a>, define their conversion factors 
+		 and have them available for use for any analysis performed within 
+		 the database. For the purpose of this example, it is not necessary 
+		 for the software to able to convert these units to some other 
+		 units, so we will use the simpler approach of setting up all the 
+		 units to be in hours.</p>
+                                                <h2>Obtain the Stress Distribution</h2>
+                                                <p>In this example, stress is defined as:</p>
+                                                <table cellspacing="0" width="100%">
+                                                    <col style="width: 96.907%;" />
+                                                    <col style="width: 74px;" />
+                                                    <tr>
+                                                        <td>
+                                                            <p style="text-align: center;">
+                                                                <img src="images/comparison_wizard_eqn4.png" alt="" title="" style="border: none;" width="470" height="90" border="0" />
+                                                            </p>
+                                                        </td>
+                                                        <td>
+                                                            <p style="text-align: right;">(S.1)</p>
+                                                            <p>&#160;</p>
+                                                        </td>
+                                                    </tr>
+                                                </table>
+                                                <p>where <span style="font-style: italic;">F</span> is the tensile 
+		 load on the rod and <span style="font-style: italic;">d</span> 
+		 is the rod’s diameter. These variables are distributed; therefore, 
+		 in order to obtain the stress data set, we will first need to 
+		 obtain the distributions for these two variables.</p>
+                                                <ol style="list-style: decimal;">
+                                                    <li value="1">Let us assume that the diameters of the rods are normally 
+			 distributed. The parameters of the distribution can then be 
+			 determined from the given base dimension and tolerance value 
+			 of the rods. Therefore, the mean of the assumed normal distribution, 
+			 which is taken to be the base dimension, is 0.5 inches. The 
+			 standard deviation, which is taken to be a sixth of the total 
+			 tolerance value, is 0.005 inches.<br /><br />			To use this information, create a new Weibull++ life data folio 
+			 in the project. Rename the data sheet to "Diameter." 
+			 On the control panel, choose the <span style="font-weight: bold;">Normal</span> 
+			 distribution and the <span style="font-weight: bold;">RRX</span> 
+			 parameter estimation method. Click the <span style="font-weight: bold;">Calculate</span> 
+			 icon on the Main page of the control panel, then in the input 
+			 window, enter <span style="font-weight: bold;">0.5</span> 
+			 for the mean and <span style="font-weight: bold;">0.005</span> 
+			 for the standard deviation, as shown next.</li>
+                                                </ol>
+                                                <p style="text-align: center;">
+                                                    <img src="images/stress_strength_example_enter_parameters.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <ol start="2" style="list-style: decimal;">
+                                                    <li value="2">Click <span style="font-weight: bold;">OK</span>. The 
+			 data sheet will be empty but the parameters of the distribution 
+			 will be visible in the <span style="font-weight: bold;">Analysis 
+			 Summary</span> area of the control panel.</li>
+                                                    <li value="3">For the distribution of the tensile load, we can use 
+			 the data from Table I. Create a new data sheet in the same 
+			 folio by right clicking the data sheet tab area (the area 
+			 at the bottom of the window that shows the name of the data 
+			 sheets) and choosing <span style="font-weight: bold;">Insert 
+			 Data Sheet</span> on the shortcut menu. Rename the data sheet 
+			 to "Load."</li>
+                                                    <li value="4">Enter the data from Table I and calculate the parameters 
+			 using the <span style="font-weight: bold;">2P-Weibull</span> 
+			 distribution and the <span style="font-weight: bold;">RRX</span> 
+			 parameter estimation method. The parameters of the distribution 
+			 for the tensile load <span style="font-style: italic;">F</span> 
+			 are beta = 3.3435 and eta = 14278.1579 lbs, as shown next.</li>
+                                                </ol>
+                                                <p style="text-align: center;">
+                                                    <img src="images/stress_strength_example_sheet_1.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <ol start="5" style="list-style: decimal;">
+                                                    <li value="5">Now that the distributions of the variables governing 
+			 Eqn. (S.1) are available, we can now obtain the stress data 
+			 set. There are several conventional methods for synthesizing 
+			 distributions. For this example, we will use a Monte Carlo 
+			 simulation:
+                    <ol style="list-style: lower-alpha;"><li value="1">Open the <a href="weibull_monte_carlo_utility.htm">Monte 
+				 Carlo utility</a> by choosing <span style="font-weight: bold;">Home 
+				 &gt; Insert &gt; Monte 
+				 Carlo</span>. (If you have Accelerated Life Testing or 
+				 Reliability Growth activated on your computer, you will 
+				 be given a choice between "Monte Carlo," "Stress-Dependent 
+				 Monte Carlo" or "Repairable Systems Monte Carlo." 
+				 Choose <span style="font-weight: bold;">Monte Carlo</span>.)</li></ol></li>
+                                                </ol>
+                                                <p style="text-align: center;">
+                                                    <img src="images/icon_monte_carlo.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <ol start="5" style="list-style: decimal;">
+                                                    <ol start="2" style="list-style: lower-alpha;">
+                                                        <li value="2">In the distribution drop-down list, choose <span style="font-weight: bold;">User-Defined</span>. Enter 
+				 Eqn. (S.1) in the Equation field and click the <span style="font-weight: bold;">Insert 
+				 Data Source</span> button to insert the distributions 
+				 of the variables in the equation, as shown next.</li>
+                                                    </ol>
+                                                </ol>
+                                                <p style="text-align: center;">
+                                                    <img src="images/stress_strength_example_monte_carlo.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <ol start="6" style="list-style: decimal;">
+                                                    <ol start="3" style="list-style: lower-alpha;">
+                                                        <li value="3">Click the <span style="font-weight: bold;">Settings</span> 
+				 tab. In the <span style="font-weight: bold;">Data Points</span> 
+				 area, enter <span style="font-weight: bold;">1,000</span> 
+				 and then click <span style="font-weight: bold;">Generate</span> 
+				 to generate the stress data set. This creates a new folio 
+				 in the project. Rename the new folio to "Stress Values."</li>
+                                                    </ol>
+                                                    <li value="6">Fit a distribution to the data set in the "Stress 
+			 Values" folio. For this example, the distribution that 
+			 best fits the stress data is a generalized gamma distribution 
+			 with a mu = 11.2127 psi, sigma = 0.2856 psi and lambda = 1.0632 
+			 psi. Note that your results may vary because the data were 
+			 obtained through simulation.</li>
+                                                </ol>
+                                                <h2>Obtain the Strength Distribution</h2>
+                                                <ol start="7" style="list-style: decimal;">
+                                                    <li value="7">To obtain the strength distribution, use the tensile 
+			 strength data from Table II. Create a new Weibull++ life data 
+			 folio and rename it to "Tensile Strength."</li>
+                                                    <li value="8">Enter the data from the table in the data sheet and 
+			 calculate the parameters using the <span style="font-weight: bold;">Normal</span> 
+			 distribution and the <span style="font-weight: bold;">RRX</span> 
+			 parameter estimation method, as shown next (showing only the 
+			 first 19 rows of data). The parameters for the normal distribution 
+			 of the tensile strength are mean = 103421.0800 psi and standard 
+			 deviation = 2395.1061psi.</li>
+                                                </ol>
+                                                <p style="text-align: center;">
+                                                    <img src="images/stress_strength_example_sheet_2.png" alt="" title="" style="border: none;" border="0" />
+                                                </p>
+                                                <h2>Estimate the Reliability</h2>
+                                                <ol start="9" style="list-style: decimal;">
+                                                    <li value="9">Finally, use the stress-strength folio to calculate 
+			 the reliability of the steel rods. Add the folio to the project 
+			 by choosing <span style="font-weight: bold;">Home &gt; Insert 
+			 &gt; Stress-Strength Comparison</span>.</li>
+                                                </ol>
+                                                <p style="text-align: center;">
+                                                    <img src="images/icon_stress_strength_calculator.png" alt="" title="" style="border: none;" border="0" />
+                                                </p>
+                                                <ol start="9" style="list-style: decimal;">
+                                                    <ul style="list-style: disc;">
+                                                        <li>Select the data sheets containing the stress and 
+				 strength data, as shown next. Click <span style="font-weight: bold;">OK</span>.</li>
+                                                    </ul>
+                                                </ol>
+                                                <p style="text-align: center;">
+                                                    <img src="images/stress_strength_example_select_data.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <ol start="9" style="list-style: decimal;">
+                                                    <ul style="list-style: disc;">
+                                                        <li>The stress-strength test shows the following plot 
+				 (with the scaling adjusted and an area of the plot shaded 
+				 to show the region where the strength exceeds the stress).</li>
+                                                    </ul>
+                                                </ol>
+                                                <p style="text-align: center;">
+                                                    <img src="images/stress_strength_example_plot.png" alt="" title="" style="border: Solid 1px #000000;border-width: 1px;border-style: solid;" border="1" />
+                                                </p>
+                                                <ol start="9" style="list-style: decimal;">
+                                                    <ul style="list-style: disc;">
+                                                        <li>The result on the control panel indicates that the 
+				 reliability of the steel rods against fractures is estimated 
+				 to be 96.2171%, as shown next.</li>
+                                                    </ul>
+                                                </ol>
+                                                <p style="text-align: center;">
+                                                    <img src="images/stress_strength_example_results.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <!-- closing leftCol div -->
+                                            </div>
+                                            <div class="rightCol" data-mc-conditions="Primary.online_only">
+                                                <h4>Related Topics and Links</h4>
+                                                <ul class="related_topics_internal">
+                                                    <li style="text-align: left;"><a href="tests_of_comparison.htm">Tests 
+			 of Comparison</a>
+                                                    </li>
+                                                </ul>
+                                                <!-- closing rightCol div -->
+                                            </div>
+                                            <!-- closing wrapper div -->
+                                        </div>
+                                    </div>
+                                    <p class="footer-text"><a href="copyright.htm"><span style="text-decoration: none;">© </span><span class="mc-variable Primary.Year variable">2023</span><span style="text-decoration: none;"> </span><span class="mc-variable Primary.Company variable">Hottinger Bruel &amp; Kjaer Inc.</span><span style="text-decoration: none;"> All rights reserved.</span></a>
+                                    </p>
+                                    <script type="text/javascript">/*<![CDATA[*/$('a[target="_blank"]').attr("rel", "noopener");/*]]>*/</script>
+                                </div>
+                            </div>
+                        </div>
+                    </div><a data-close="true"></a>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>

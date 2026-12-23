@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <link href="../../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Components/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Components/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Components/Print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Fluid/stylesheets/foundation.6.2.3.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Fluid/stylesheets/styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Fluid/stylesheets/tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Fluid/stylesheets/mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Fluid/stylesheets/print.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>failure mode classification</title>
+        <meta name="phrase" value="failure mode classification" />
+        <meta name="phrase" value="bc" />
+        <meta name="phrase" value="bd" />
+        <meta name="feedback" value="true" />
+        <meta name="source-type" value="micro-content" />
+        <meta name="truncated" value="false" />
+        <meta name="linked" value="True" />
+        <meta name="linkto" value="../../../../content/failure_mode_classifications.htm#microcontent1" />
+        <meta name="scopes" value="AllFiles" />
+        <link href="../../../../content/resources/stylesheets/styles.css" rel="stylesheet" type="text/css" />
+        <script src="../../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../../Resources/Scripts/purify.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../../Resources/Scripts/require.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../../Resources/Scripts/require.config.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../../Resources/Scripts/foundation.6.2.3_custom.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../../Resources/Scripts/plugins.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../../Resources/Scripts/MadCapAll.js" type="text/javascript" defer="defer">
+        </script>
+    </head>
+    <body>
+        <p><span style="font-style: italic;">For reliability growth data analysis 
+ only</span>.</p>
+        <p>To use the Crow Extended model, you must classify and identify 
+		 the failure mode responsible for each observed failure. This information 
+		 is entered in the Classification and Mode columns in the data 
+		 sheet. These columns are inserted automatically when you choose 
+		 the <span style="font-weight: bold;">Crow Extended</span> model 
+		 from the <span style="font-weight: bold;">Model</span> drop-down 
+		 list on the growth data folio control panel.</p>
+        <p class="Note"><span style="font-weight: bold;font-style: italic;">Tip:</span>  
+		 If the Crow Extended model is not selected but still available 
+		 for the current <a href="../../../../content/data_types_for_crow_extended_model.htm">data 
+		 type</a>, you can manually add the Classifications and Mode columns 
+		 to the data sheet by choosing  <span style="font-weight: bold;">Growth 
+		 Data &gt; Format and View &gt; Insert Columns &gt; Projections</span>. 
+		 This will allow you to record projections data in case you decide 
+		 to change the model to Crow Extended later. When Crow Extended 
+		 is not selected, the projections data will not affect the calculations.
+                </p>
+        <p>The <span style="font-weight: bold;">Classification</span> column 
+		 records the code that describes how the failure mode is treated. 
+		 The possible codes are described next.</p>
+        <ul style="list-style: disc;">
+            <li><span style="font-weight: bold;">A</span> indicates 
+			 that no fix will be applied (i.e., management chooses not 
+			 to address the failure mode because of technical, financial 
+			 or other reasons).</li>
+            <li><span style="font-weight: bold;">BC</span> indicates 
+			 that a fix was applied during the observation period. The 
+			 analysis assumes that the effect of the design improvement 
+			 was experienced during the observation period and will be 
+			 reflected in the data.</li>
+            <li><span style="font-weight: bold;">BD</span> indicates 
+			 that the fix will be delayed until after the observation period. 
+			 You will be required to define the <a href="../../../../content/effectiveness_factors.htm">effectiveness 
+			 factor</a> for each BD mode to estimate the fractional decrease 
+			 in failure intensity that is expected to occur after the fix 
+			 has been implemented.</li>
+        </ul>
+        <p class="Note"><span style="font-weight: bold;font-style: italic;">Tip:</span> 
+		 BC modes 
+		 are not available for data sheets configured for fielded data 
+		 or Discrete Mixed data because these data types assume that all 
+		 design improvements are delayed (i.e., no reliability growth during 
+		 the observation period). If you are using Discrete Mixed data 
+		 (i.e., success/failure data from a series of trials on one-shot 
+		 devices) and you want to account for fixes that were implemented 
+		 during the test, you can use a data sheet configured for <a href="../../../../content/multi-phase_data.htm#Multi-Phase_Mixed_Data__MP-MX_">Multi-Phase 
+		 Mixed data</a> instead. In this sheet, you can enter a BD failure 
+		 event and its implemented fix event (i.e., "I" event). 
+		 Such a failure will, in effect, be treated as a BC mode.</p>
+        <p>The <span style="font-weight: bold;">Mode</span> column 
+		 records the specific failure mode identification, which 
+		 is optional for A modes but required for all BC and BD modes. 
+		 This can be entered as either a name or a numerical code (e.g. 
+		 "seal leak," "1," "BD1," etc.).</p>
+    </body>
+</html>

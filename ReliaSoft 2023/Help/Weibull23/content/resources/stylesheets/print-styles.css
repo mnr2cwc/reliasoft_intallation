@@ -1,0 +1,367 @@
+/*<meta />*/
+
+@import url('styles.css');
+
+@namespace MadCap url(http://www.madcapsoftware.com/Schemas/MadCap.xsd);
+
+@media print
+{
+	body
+	{
+		font-family: 'Times New Roman', Times, serif;
+		font-size: 12pt;
+	}
+
+	.leftCol
+	{
+		float: none;
+		padding: 0;
+		width: 100%;
+	}
+
+	h1,
+	h2,
+	h3,
+	h4,
+	th
+	{
+		font-family: Calibri;
+		mc-hyphenate: never;
+	}
+
+	h1
+	{
+		color: #78a9d4;
+		margin-top: 0;
+		font-weight: lighter;
+		font-size: 32pt;
+		margin-bottom: 16pt;
+		break-before: always;
+		font-family: "Calibri Light";
+		line-height: 1;
+		mc-heading-level: 1;
+	}
+
+	h2
+	{
+		font-weight: bold;
+		font-size: 28pt;
+		margin-bottom: 12pt;
+		margin-top: 18pt;
+		mc-heading-level: 2;
+	}
+
+	h3
+	{
+		font-size: 24pt;
+		margin-bottom: 12pt;
+		margin-top: 12pt;
+		mc-heading-level: 3;
+	}
+
+	h4
+	{
+		font-size: 18pt;
+		font-weight: bold;
+		margin-bottom: 12pt;
+		margin-top: 12pt;
+		mc-heading-level: 0;
+	}
+
+	h5
+	{
+		margin-top: 12pt;
+		text-transform: uppercase;
+		margin-bottom: 12pt;
+		font-family: Calibri;
+		font-size: 12pt;
+		font-weight: bold;
+		mc-heading-level: 0;
+	}
+
+	h6
+	{
+		font-size: 12pt;
+		font-weight: bold;
+		font-style: italic;
+		margin-bottom: 12pt;
+		margin-top: 12pt;
+		font-family: Calibri;
+		mc-heading-level: 0;
+	}
+
+	h4.quick-tour
+	{
+		mc-heading-level: 0;
+	}
+
+	a:link,
+	a:visited,
+	a:active,
+	a:hover
+	{
+		color: #000000;
+	}
+
+	p.front-matter
+	{
+		font-family: Calibri;
+		mc-hyphenate: never;
+		font-size: 80%;
+		line-height: 1.1;
+	}
+
+	p.front-matter-title,
+	p.toc-title
+	{
+		font-family: Calibri;
+		mc-hyphenate: never;
+		font-size: 100%;
+		line-height: 1.1;
+		text-transform: uppercase;
+		font-weight: bold;
+		color: #1a5192;
+	}
+
+	.Note,
+	.Note-indent1,
+	.Note-indent2,
+	.Note-indent3
+	{
+		font-family: Calibri;
+		color: #1a5192;
+		line-height: 1.05;
+		background: #ffffff;
+		border-radius: 0;
+		padding: 14px 0 15px 0;
+		border-top: 3px solid #D6E0E7;
+		border-bottom: 3px solid #D6E0E7;
+	}
+
+	.Note a,
+	.Note-indent1 a,
+	.Note-indent2 a,
+	.Note-indent3 a
+	{
+		color: #1a5192;
+	}
+
+	.QS_Info
+	{
+		font-family: Calibri;
+		color: #1a5192;
+		line-height: 1.05;
+		background: #ffffff;
+		border-radius: 0;
+		padding: 14px 0 15px 0;
+		border-top: 3px solid #D6E0E7;
+		border-bottom: 3px solid #D6E0E7;
+	}
+
+	/* Formatting for main TOC. Note that levels 4 and 5 are never displayed but CSS is here in case we ever need it. Also, the last line of code in this section hides levels 2 and 3 from main TOC.  */
+
+	MadCap|tocProxy
+	{
+		border-top: none 0px #ffffff;
+		padding-left: 0;
+	}
+
+	p.TOC1
+	{
+		margin-top: 12pt;
+		margin-bottom: 3pt;
+		font-family: Calibri;
+		font-size: 110%;
+		text-transform: uppercase;
+	}
+
+	p.TOC2
+	{
+		margin-bottom: 0;
+		margin-left: 0;
+		margin-top: 2pt;
+	}
+
+	p.TOC3
+	{
+		margin-bottom: 0;
+		margin-left: 12pt;
+		margin-top: 2pt;
+	}
+
+	p.TOC4
+	{
+		margin-bottom: 0;
+		margin-left: 24pt;
+		margin-top: 2pt;
+	}
+
+	p.TOC5
+	{
+		margin-bottom: 0;
+		margin-left: 36pt;
+		margin-top: 2pt;
+	}
+
+	table.GenTOCTable2,
+	table.GenTOCTable3
+	{
+		display: none;
+	}
+
+	/* Formatting for chapter ("mini") TOCs */
+
+	MadCap|miniTOCProxy
+	{
+		border-top: none 0px #ffffff;
+		padding-left: 12px;
+		padding-right: 12px;
+		padding-bottom: 12pt;
+	}
+
+	p.MiniTOC1
+	{
+		font-family: Calibri, "sans serif";
+		color: #1a5192;
+		margin-bottom: 0;
+		margin-left: 0;
+		margin-top: 12pt;
+	}
+
+	p.MiniTOC2
+	{
+		font-family: Calibri, "sans serif";
+		color: #1a5192;
+		margin-bottom: 0;
+		margin-left: 0pt;
+		margin-top: 2;
+	}
+
+	p.MiniTOC3
+	{
+		font-family: Calibri, "sans serif";
+		color: #1a5192;
+		margin-top: 2;
+	}
+
+	.inThisChapter
+	{
+		font-family: Calibri, "sans serif";
+		font-weight: bold;
+		text-transform: uppercase;
+		font-size: 150%;
+		color: #1a5192;
+	}
+
+	.chapterTOC
+	{
+		padding-top: 12pt;
+		padding-bottom: 12pt;
+		margin-bottom: 24pt;
+	}
+
+	.chapterTOC hr
+	{
+		border: 1pt solid #1a5192;
+	}
+
+	/* End of TOC formatting */
+
+	p.guide-cover-title,
+	p.guide-cover-version
+	{
+		font-family: Calibri;
+		font-weight: bold;
+		font-size: 32pt;
+	}
+
+	p.guide-cover-version
+	{
+		font-size: 14pt;
+		font-weight: bold;
+		text-transform: uppercase;
+	}
+
+	p.print-header
+	{
+		font-family: Calibri;
+		text-transform: uppercase;
+		padding-bottom: 6pt;
+		font-size: 95%;
+		font-weight: bold;
+	}
+
+	p.print-footer
+	{
+		font-family: Calibri;
+		text-transform: uppercase;
+		padding-top: 6pt;
+		font-size: 95%;
+		font-weight: bold;
+	}
+
+	img
+	{
+		max-width: 6in;
+	}
+
+	/*
+	ol li
+	{
+		margin-left: 14pt;
+		padding-left: 0;
+	}
+
+	ul li
+	{
+		margin-left: 12pt;
+		padding-left: 0;
+	}
+	
+	*/
+
+	table.AllBorders tr.subhead2
+	{
+		background: #f0efef;
+	}
+
+	/* special xml code styles */
+
+	.xmlCode-level1,
+	.xmlCode-level2,
+	.xmlCode-level3,
+	.xmlCode-level4,
+	.xmlCode-level5,
+	.xmlCode-level6
+	{
+		font-family: "Courier New", Courier, monospace;
+		line-height: 1.1;
+		margin-bottom: 6px;
+	}
+
+	.xmlCode-level2
+	{
+		margin-left: 20px;
+	}
+
+	.xmlCode-level3
+	{
+		margin-left: 40px;
+	}
+
+	.xmlCode-level4
+	{
+		margin-left: 60px;
+	}
+
+	.xmlCode-level5
+	{
+		margin-left: 80px;
+	}
+
+	.xmlCode-level6
+	{
+		margin-left: 100px;
+	}
+}
+

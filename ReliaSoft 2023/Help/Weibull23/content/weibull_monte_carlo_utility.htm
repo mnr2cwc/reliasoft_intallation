@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" class="_Skins_HTML5___Side_Navigation" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../" data-mc-has-content-body="True" data-mc-toc-path="Simulation|Monte Carlo and SimuMatic" data-mc-conditions="Primary.ALTA,Primary.Weibull" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic;Default" data-mc-preload-images="false" data-mc-in-preview-mode="false">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><title>Life Data and Life-Stress Data Monte Carlo Utility</title>
+        <script type="text/javascript" async="async" src="" data-consent-src="https://www.googletagmanager.com/gtag/js?id=UA-73405023-4" data-category-consent="cookie_cat_statistic">
+        </script>
+        <link href="../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/foundation.6.2.3.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <style>/*&lt;meta /&gt;*/
+
+.button.previous-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.next-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.separator-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.print-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.needs-pie
+{
+	behavior: url('../Resources/Scripts/PIE-no-motw.htc');
+}
+
+</style>
+        <link href="resources/stylesheets/styles.css" rel="stylesheet" type="text/css" />
+        <script src="../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../Resources/Scripts/purify.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.config.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/foundation.6.2.3_custom.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/plugins.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/MadCapAll.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="https://code.jquery.com/jquery-2.2.4.min.js">
+        </script>
+        <script>/*<![CDATA[*/
+			if (window.location.hostname == 'help.reliasoft.com') {
+			const head = document.getElementsByTagName('head')[0];
+			const script = document.createElement('script');
+			script.type = 'text/javascript';
+			script.src = 'https://policy.app.cookieinformation.com/uc.js';
+			head.appendChild(script);
+			}/*]]>*/
+		</script>
+        <script type="text/javascript">/* <![CDATA[ */
+			window.dataLayer = window.dataLayer || [];
+			function gtag(){dataLayer.push(arguments);}
+			gtag('js', new Date());
+
+			gtag('config', 'UA-73405023-4');
+		/* ]]> */</script>
+        <script type="text/javascript" data-category-consent="cookie_cat_statistic">/* <![CDATA[ */	
+			$(document).ready(function(){
+			/* ----- record search terms with no results ------ */      
+			if($(".total-results").length == 0) {
+			/* not search results page */
+			} else {
+			/* check for any DOM changes in results number */
+			$(".total-results").on('DOMSubtreeModified', function () {
+			var totalResults = $(this).text();
+			/* strip quotes from term string */
+			var searchTerm = $(".query").text().replace(/\"/g, "");
+			/* if results number equals zero, send analytics event */
+			if (totalResults == "0") {
+			gtag('event', 'No results', {
+			'event_category': 'search',
+			'event_label': searchTerm,
+			});
+			}
+			});
+			}
+			});
+		/* ]]> */</script>
+    </head>
+    <body>
+        <div class="foundation-wrap off-canvas-wrapper">
+            <div class="off-canvas-wrapper-inner" data-off-canvas-wrapper="">
+                <aside class="off-canvas position-left" role="navigation" id="offCanvas" data-off-canvas="" data-position="left" data-mc-ignore="true">
+                    <ul class="off-canvas-accordion vertical menu off-canvas-list" data-accordion-menu="" data-mc-back-link="Back" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="True" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True">
+                    </ul>
+                </aside>
+                <div class="off-canvas-content inner-wrap" data-off-canvas-content="">
+                    <div data-sticky-container="" class="title-bar-container">
+                        <nav class="title-bar tab-bar sticky" role="banner" data-sticky="" data-options="marginTop:0" style="width:100%" data-sticky-on="only screen and (max-width: 1279px)" data-mc-ignore="true"><a class="skip-to-content fluid-skip showOnFocus" href="#">Skip To Main Content</a>
+                            <div class="middle title-bar-section outer-row clearfix">
+                                <div class="menu-icon-container relative clearfix">
+                                    <div class="central-account-wrapper">
+                                        <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                            <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                                <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <button class="menu-icon" aria-label="Show Navigation Panel" data-toggle="offCanvas"><span></span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="title-bar-layout outer-row">
+                                <div class="logo-wrapper"><a class="logo" href="current_application_intro.htm" alt="Logo"></a>
+                                </div>
+                                <div class="navigation-wrapper nocontent">
+                                    <ul class="navigation clearfix" role="navigation" data-mc-css-tree-node-has-children="has-children" data-mc-css-sub-menu="sub-menu" data-mc-expand-event="mouseenter" data-mc-top-nav-menu="True" data-mc-max-depth="3" data-mc-include-icon="False" data-mc-include-indicator="False" data-mc-include-children="True" data-mc-include-siblings="True" data-mc-include-parent="True" data-mc-toc="True">
+                                        <li class="placeholder" style="visibility:hidden"><a>placeholder</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="central-account-wrapper">
+                                    <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                        <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                            <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="nav-search-wrapper">
+                                    <div class="nav-search row">
+                                        <form class="search" action="#">
+                                            <div class="search-bar search-bar-container needs-pie">
+                                                <input class="search-field needs-pie" type="search" aria-label="Search Field" placeholder="Search" />
+                                                <div class="search-filter-wrapper"><span class="invisible-label" id="search-filters-label">Filter: </span>
+                                                    <div class="search-filter" aria-haspopup="true" aria-controls="sf-content" aria-expanded="false" aria-label="Search Filter" title="All Files" role="button" tabindex="0">
+                                                    </div>
+                                                    <div class="search-filter-content" id="sf-content">
+                                                        <ul>
+                                                            <li>
+                                                                <button class="mc-dropdown-item" aria-labelledby="search-filters-label filterSelectorLabel-00001"><span id="filterSelectorLabel-00001">All Files</span>
+                                                                </button>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                                <div class="search-submit-wrapper" dir="ltr">
+                                                    <div class="search-submit" title="Search" role="button" tabindex="0"><span class="invisible-label">Submit Search</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </nav>
+                    </div>
+                    <div class="main-section">
+                        <div class="row outer-row sidenav-layout">
+                            <nav class="sidenav-wrapper">
+                                <div class="sidenav-container">
+                                    <ul class="off-canvas-accordion vertical menu sidenav" data-accordion-menu="" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu accordion-menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="False" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True" data-mc-side-nav-menu="True">
+                                    </ul>
+                                </div>
+                            </nav>
+                            <div class="body-container">
+                                <div data-mc-content-body="True">
+                                    <p class="page-title"> <span class="mc-variable Primary.Product variable">Weibull++</span> Version <span class="mc-variable Primary.Version4digit variable">2023</span> <span class="mc-variable Primary.Publication variable">Online Help</span></p>
+                                    <div class="nocontent">
+                                        <div class="MCBreadcrumbsBox_0 breadcrumbs" role="navigation" aria-label="Breadcrumbs" data-mc-breadcrumbs-divider=" / " data-mc-breadcrumbs-count="3" data-mc-toc="True"><span class="MCBreadcrumbsPrefix"> </span>
+                                        </div>
+                                    </div>
+                                    <div class="buttons popup-container clearfix topicToolbarProxy mc-component nocontent" style="mc-topic-toolbar-items: Home PreviousTopic NextTopic Back Forward Separator Print;">
+                                        <div class="button-group-container-left">
+                                            <button class="button needs-pie previous-topic-button" title="Navigate previous" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate previous">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <button class="button needs-pie next-topic-button" title="Navigate next" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate next">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <div class="button-separator">
+                                            </div>
+                                            <button class="button needs-pie print-button" title="Print">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Print">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div role="main" id="mc-main-content">
+                                        <div class="wrapper">
+                                            <div class="leftCol">
+                                                <h1><span class="mc-variable System.Title variable">Life Data and Life-Stress Data Monte Carlo Utility</span>
+                                                </h1>
+                                                <p>The Monte Carlo utility uses Monte Carlo simulation to generate 
+		 a single data set containing values that are distributed according 
+		 to a specified model. The software uses the <span style="font-style: italic;">cdf</span> 
+		 (cumulative distribution function) of the relevant distribution 
+		 to solve for time given an unreliability value chosen from a uniform 
+		 random distribution. The process is repeated with new random unreliability 
+		 values until the desired number of data points is obtained. The 
+		 data set is then automatically placed in a <a href="weibull_standard_folios.htm">life 
+		 data folio</a> or <a href="alta_standard_folios.htm">life-stress 
+		 data folio</a>, where it can be analyzed like any other data set.</p>
+                                                <p>To access the Monte Carlo utility, choose <span style="font-weight: bold;">Home 
+		 &gt; Insert &gt; Monte Carlo</span>. If you have Accelerated Life 
+		 Testing activated on your computer, you will be offered a choice 
+		 between the <span style="font-weight: bold;">Monte Carlo</span> 
+		 or <span style="font-weight: bold;">Stress-Dependent Monte Carlo</span> 
+		 utility.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/icon_monte_carlo.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <p>In general, you can produce a data set in just a few steps:</p>
+                                                <ul style="list-style: disc;">
+                                                    <li>Use the Main tab of the setup window to specify the 
+			 distribution/model and its parameter values.</li>
+                                                    <li>Use the Censoring tab of the setup window to specify 
+			 the censoring type.</li>
+                                                    <li>Use the Settings tab of the setup window to specify 
+			 the number of data points to generate.</li>
+                                                    <li>In Accelerated Life Testing, additional steps are required:
+                   <ul style="list-style: disc;"><li>Use the Stress tab of the setup window to specify 
+				 an appropriate use level and transformation (if applicable) 
+				 for each stress.</li><li>Use the data sheet on the right side of the setup 
+				 window to specify the stress levels and the number of 
+				 data points to generate for each stress level.</li></ul></li>
+                                                </ul>
+                                                <p>To learn more, the following sections provide complete descriptions 
+		 of all available options in the utility.</p>
+                                                <h2>Main Tab</h2>
+                                                <p>The Main tab of the setup window allows you to select a distribution/model, 
+		 enter its required parameter values and select the time or usage 
+		 units (e.g., hours) for the failures/suspensions in the data set.</p>
+                                                <p>If the estimated values of the distribution parameters are not 
+		 available, you can use the <span style="font-weight: bold;"><a href="quick_parameter_experimenter.htm">Quick Parameter Estimator</a></span> 
+		 button to solve for them.</p>
+                                                <p>For the life data Monte Carlo utility: </p>
+                                                <ul style="list-style: disc;">
+                                                    <li>If you select the normal, logistic or generalized gamma 
+			 distributions, the <span style="font-weight: bold;">Allow 
+			 Negative Values</span> check box will be available. When generating 
+			 data to simulate a test, negative failure times can be used 
+			 to simulate failures that occur before a unit's testing period 
+			 begins, such as failures due to manufacturing defects or damage 
+			 that is incurred during shipping.</li>
+                                                    <li>If you select the <a href="mixed_weibull_analysis.htm" style="font-weight: normal;">mixed 
+			 Weibull distribution</a>, you will need to specify parameters 
+			 for each subpopulation. The Portion field is for the percentage 
+			 entered as a decimal of the total data set represented by 
+			 the selected subpopulation. Thus, the sum of the portion values 
+			 for all subpopulations must be equal to 1.</li>
+                                                    <li>If you select the User-Defined distribution, you can 
+			 manually enter an equation that relates different random variables. 
+			 (See <a href="user-defined_equations.htm" style="background-color: Transparent;">User-Defined 
+			 Equations</a>.)
+                   <ul style="list-style: disc;"><li>
+				In the <span style="font-weight: bold;">Equation</span> 
+				 area, use <span style="font-style: italic;">R</span> to 
+				 insert a uniform random variable.</li><li>
+				Click the <span style="font-weight: bold;">Insert 
+				 Data Source</span> button if you wish to generate simulated 
+				 values based on distributions calculated from a folio 
+				 in the project.</li></ul></li>
+                                                </ul>
+                                                <p>For the Stress-Dependent Monte Carlo utility: </p>
+                                                <ul style="list-style: disc;">
+                                                    <li>If you select the proportional hazards (PPH), general 
+			 log-linear (GLL) or cumulative damage (CD) model, the <span style="font-weight: bold;">Number of Stress Columns</span> 
+			 area will be enabled. It allows you to add stress columns 
+			 to the data sheet on the right side of the window. In the 
+			 data sheet, specify the value of each stress level and how 
+			 many data points you want generated for each stress level.<a class="MCPopupThumbnailLink MCPopupThumbnailHover" href="images/alta_monte_carlo_stress_columns.png" data-mc-popup-alt=""><img class="MCPopupThumbnail img" data-mc-width="806" data-mc-height="390" src="images/alta_monte_carlo_stress_columns_thumb_900_0.png" style="border: none;mc-thumbnail: hover;mc-thumbnail-max-width: 900px;mc-thumbnail-max-height: auto;" alt="" tabindex="" /></a></li>
+                                                </ul>
+                                                <ul style="list-style: disc;">
+                                                    <li>If you select the cumulative damage (CD) model, you 
+			 must assign <a href="time_dependent_stress_profiles.htm">time-dependent 
+			 stress profiles</a> to the stress columns in the data sheet.<br /><br />To create a new profile, choose <span style="font-weight: bold;">&lt;Add 
+			 New&gt;</span> from the <span style="font-weight: bold;">Edit 
+			 Stress Profiles</span> drop-down list and then click the <span style="font-weight: bold;">Create/View Profile</span> icon 
+			 <img src="images/icon_stress_profile16.png" alt="" style="border: none;" border="0" />. To edit an existing profile, choose 
+			 it from the drop-down list and then click the icon.</li><a class="MCPopupThumbnailLink MCPopupThumbnailHover" href="images/alta_monte_carlo_stress_profile.png" data-mc-popup-alt=""><img class="MCPopupThumbnail img" data-mc-width="806" data-mc-height="390" src="images/alta_monte_carlo_stress_profile_thumb_900_0.png" style="border: none;mc-thumbnail: hover;mc-thumbnail-max-width: 900px;mc-thumbnail-max-height: auto;" alt="" tabindex="" /></a>
+                                                </ul>
+                                                <h2>Stress Tab (Accelerated Life Testing Only)</h2>
+                                                <p>The Stress tab of the setup window applies to the Stress-Dependent 
+		 Monte Carlo utility only. It allows you to specify a use level 
+		 for each stress type. There will be a separate input box for each 
+		 stress column in the data sheet.</p>
+                                                <p>If you have selected the general log-linear (GLL) or cumulative 
+		 damage (CD) model, you must also select an appropriate <span style="font-weight: bold;">Transformation</span> 
+		 for each stress:</p>
+                                                <ul style="list-style: disc;">
+                                                    <li><span style="font-weight: bold;">None X=V</span> is 
+			 for stress types associated with the exponential life-stress 
+			 relationship (LSR). This transformation is commonly used for 
+			 indicator variables (e.g., 0 = on/off and 1 = continuous operation).</li>
+                                                    <li><span style="font-weight: bold;">Reciprocal X=1/V</span> 
+			 is for stress types associated with the Arrhenius LSR. This 
+			 transformation is commonly used for thermal stresses.</li>
+                                                    <li><span style="font-weight: bold;">Logarithmic X=ln[V]</span> 
+			 is for stress types associated with the inverse power law 
+			 LSR. This transformation is commonly used for non-thermal 
+			 stresses.</li>
+                                                </ul>
+                                                <h2>Censoring Tab</h2>
+                                                <ul style="list-style: disc;">
+                                                    <li><span style="font-weight: bold;">No censoring</span>: 
+			 The generated data set will contain only exact failure times 
+			 (i.e., it will contain no right censored, interval or left 
+			 censored data).</li>
+                                                    <li><span style="font-weight: bold;">Right censoring after 
+			 specific number of failures</span>: You specify the number 
+			 of failures, <span style="font-style: italic;">n</span>, that 
+			 the generated data set will contain. After the data are generated, 
+			 they are sorted. The first <span style="font-style: italic;">n</span> 
+			 data points will be marked as failures while the remaining 
+			 data points will be marked as suspensions at a time equal 
+			 to the time of the <span style="font-style: italic;">n</span>th 
+			 failure. When used with <a href="weibull_simumatic_setup_window.htm">SimuMatic</a>, 
+			 this option allows you to simulate a failure-terminated test 
+			 (i.e., a test that ends after a specified number of failures 
+			 occur).</li>
+                                                </ul>
+                                                <p class="Note-indent1"><span style="font-weight: bold;font-style: italic;">Note:</span> 
+			 To illustrate how this censoring is performed in the Stress-Dependent 
+			 Monte Carlo utility, suppose you chose to generate 20 data 
+			 points (e.g., 10 at one stress level and 10 at another) and 
+			 entered <span style="font-weight: bold;">10</span> in 
+			 the <span style="font-weight: bold;">Number of Failures</span> field. The software would first generate 20 time 
+			 values. Then the lowest 10 values across all the stress levels 
+			 would be marked as failure times. The remaining 10 values 
+			 would be marked as suspensions.</p>
+                                                <ul style="list-style: disc;">
+                                                    <li><span style="font-weight: bold;">Right censoring after 
+			 a specific time</span>: You specify a duration in the <span style="font-weight: bold;">Time</span> field. All simulated 
+			 values that do not exceed this time will be marked as failure 
+			 times. Values that exceed this time will be considered suspensions 
+			 at the specified time (i.e., units that had not failed by 
+			 the end of the test). When used with <a href="weibull_simumatic_setup_window.htm">SimuMatic</a>, 
+			 this option allows you to simulate a time-terminated test 
+			 (i.e., a test that ends after a specified time).</li>
+                                                    <li><span style="font-weight: bold;">Random censoring</span> 
+			 (available in for life data only): You provide percentages 
+			 to specify what proportions of your total data points will 
+			 consist of right censored, interval and left censored data. 
+			 The remaining data points will be exact failure times. Thus, 
+			 the sum of the three percentages entered cannot exceed 100%. 
+			 This option can be useful for exploring how different kinds 
+			 of uncertainty in your data can influence the results of an 
+			 analysis.For example, the settings in following picture shows that 
+			 the software will generate a set of data points, where 20% 
+			 of the data are right censored, 20% are interval censored, 
+			 20% are left censored and the remaining 40% are complete data 
+			 (i.e., exact failure times).</li>
+                                                </ul>
+                                                <p style="text-align: center;">
+                                                    <img src="images/monte_carlo_weibull_random_censoring.png" alt="" title="" style="border: none;" border="0" />
+                                                </p>
+                                                <p class="Note-indent1"><span style="font-weight: bold;font-style: italic;">Note:</span> 
+		 With random censoring, the software will censor your data using 
+		 a uniform distribution. If this option is used to generate multiple 
+		 data sets in <a href="weibull_simumatic_setup_window.htm">SimuMatic</a>, 
+		 the percentages you enter will apply to the total number of generated 
+		 data points, not the number of data points within each data set. 
+		 Thus, if you select to have 50% of your generated data consist 
+		 of suspensions (right censored data), half of all your data points 
+		 will be suspensions, though some data sets may still contain more 
+		 suspensions than others.</p>
+                                                <h2>Settings Tab</h2>
+                                                <p>The Settings tab of the setup window allows you to specify how 
+		 you want to generate the data set and where you want the data 
+		 to be stored:</p>
+                                                <ul style="list-style: disc;">
+                                                    <li><span style="font-weight: bold;">Use Seed</span> allows 
+			 you to set a consistent starting point from which the random 
+			 numbers will be generated. Using the same seed value and keeping 
+			 all other settings the same will allow you to replicate your 
+			 results.</li>
+                                                    <li><span style="font-weight: bold;">Math Precision</span> 
+			 allows you to specify the number of decimal places to use 
+			 for each simulated data point.</li>
+                                                    <li><span style="font-weight: bold;">Data Points</span> 
+			 sets the number of data points you wish to generate.
+                   <ul style="list-style: disc;"><li>
+				For the life data Monte Carlo utility, use the 
+				<span style="font-weight: bold;">Number of points</span> field.</li><li>
+				For the Stress-Dependent Monte Carlo utility, use 
+				 the data sheet on the right side of the window. For example, 
+				 if you have selected a multi-stress model, the following 
+				 settings would generate 10 data points for Stress 1 = 
+				 348 and Stress 2 = 3, 10 data points for Stress 1 = 378 
+				 and Stress 2 = 3, and 10 data points for Stress 1 = 378 
+				 and Stress 2 = 5.</li></ul></li>
+                                                </ul>
+                                                <p class="indent-level1" style="text-align: center;color: #ff0000;">
+                                                    <img src="images/alta_monte_carlo_table.png" alt="" title="" style="border: none;" border="0" />
+                                                </p>
+                                                <ul style="list-style: disc;">
+                                                    <li><span style="font-weight: bold;">Generate Data in Specified 
+			 Folio and Data Sheet</span> allows you to choose where to 
+			 put the simulated data. Click the <span style="font-weight: bold;">Active</span> 
+			 button to select the folio and data sheet that were active 
+			 when the utility was opened. If you want the utility to always 
+			 select the active folio and data sheet, select the <span style="font-weight: bold;">Select 
+			 active folio/sheet when loading this window</span> check box.</li>
+                                                </ul>
+                                                <p style="text-align: center;">
+                                                    <img src="images/monte_carlo_specify_data_sheet.png" alt="" title="" style="border: none;" border="0" />
+                                                </p>
+                                                <!-- closing leftCol div -->
+                                            </div>
+                                            <div class="rightCol" data-mc-conditions="Primary.online_only">
+                                                <h4>Related Topics and Links</h4>
+                                                <ul class="related_topics_internal">
+                                                    <li style="text-align: left;"><a href="monte_carlo_simulation_and_the_simumatic_utility.htm">Monte 
+			 Carlo and SimuMatic</a>
+                                                    </li>
+                                                </ul>
+                                                <!-- closing rightCol div -->
+                                            </div>
+                                            <!-- closing wrapper div -->
+                                        </div>
+                                    </div>
+                                    <p class="footer-text"><a href="copyright.htm"><span style="text-decoration: none;">© </span><span class="mc-variable Primary.Year variable">2023</span><span style="text-decoration: none;"> </span><span class="mc-variable Primary.Company variable">Hottinger Bruel &amp; Kjaer Inc.</span><span style="text-decoration: none;"> All rights reserved.</span></a>
+                                    </p>
+                                    <script type="text/javascript">/*<![CDATA[*/$('a[target="_blank"]').attr("rel", "noopener");/*]]>*/</script>
+                                </div>
+                            </div>
+                        </div>
+                    </div><a data-close="true"></a>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>

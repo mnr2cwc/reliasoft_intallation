@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <link href="../../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Components/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Components/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Components/Print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Fluid/stylesheets/foundation.6.2.3.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Fluid/stylesheets/styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Fluid/stylesheets/tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Fluid/stylesheets/mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Fluid/stylesheets/print.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>distribution wizard</title>
+        <meta name="phrase" value="distribution wizard" />
+        <meta name="feedback" value="true" />
+        <meta name="source-type" value="micro-content" />
+        <meta name="truncated" value="false" />
+        <meta name="linked" value="True" />
+        <meta name="linkto" value="../../../../content/weibull_distribution_wizard.htm#microcontent1" />
+        <meta name="scopes" value="AllFiles" />
+        <link href="../../../../content/resources/stylesheets/styles.css" rel="stylesheet" type="text/css" />
+        <script src="../../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../../Resources/Scripts/purify.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../../Resources/Scripts/require.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../../Resources/Scripts/require.config.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../../Resources/Scripts/foundation.6.2.3_custom.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../../Resources/Scripts/plugins.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../../Resources/Scripts/MadCapAll.js" type="text/javascript" defer="defer">
+        </script>
+    </head>
+    <body>
+        <p>The Distribution Wizard for life data analysis folios performs multiple goodness of fit tests 
+		 to determine the best distribution for a data set based on the 
+		 chosen parameter estimation method. Note that the Distribution 
+		 Wizard only serves as a guide. You should compare its suggestion 
+		 with your own engineering knowledge about the product being modeled 
+		 before making the final decision on which distribution to use 
+		 for your data set.</p>
+        <p class="micro-content-only">(For information on the Distribution Wizard for Accelerated Life Testing life-stress 
+		 data folios, see <a href="../../../../content/alta_distribution_wizard.htm">Accelerated Life Testing Distribution Wizard</a>.) </p>
+        <h2 class="topic-only"><a name="Comparing_Distributions" id="Comparing_Distributions"></a>Comparing 
+		 Distributions</h2>
+        <p>To use the Distribution Wizard, you must have at least two failure 
+		 data points in the current data sheet.</p>
+        <p>The first step is to choose a parameter estimation method from 
+		 the control panel. Then open the Distribution Wizard by choosing 
+		 <span style="font-weight: bold;">Life Data&#160;&gt;&#160;Analysis&#160;&gt;&#160;Distribution 
+		 Wizard</span> or by clicking the icon on the Main page of the 
+		 control panel.</p>
+        <p style="text-align: center;">
+            <img src="../../../../content/images/icon_distribution_wizard.png" alt="" title="" style="border: none;" width="24" height="24" border="0" />
+        </p>
+        <p>On the Main tab of the Distribution Wizard, select the distributions 
+		 you would like to consider. (The available distributions will 
+		 vary depending on which folio you opened the tool from.) Then 
+		 click <span style="font-weight: bold;">Analyze</span> to start 
+		 the evaluation. </p>
+        <p class="topic-only">
+            <img src="../../../../content/images/weibull_distribution_wizard_main.png" alt="" style="border: none;" border="0" />
+        </p>
+        <p>The distributions will be ranked according to how well they fit the data, with rank 1 being the best 
+				fit. Several metrics corresponding to the distributions will be displayed alongside their ranking.</p>
+        <p class="topic-only">In the example shown next, the 2P-Weibull distribution is the suggested distribution for the data 
+				set. The log-likelihood (LKV), BIC and AIC values are displayed for all analyzed distributions; these are <a href="#Goodness_of_Fit_Tests">goodness of fit tests</a> that can help you compare how well the distributions fit the data.</p>
+        <p class="topic-only">
+            <img src="../../../../content/images/weibull_distribution_wizard_final_report.png" />
+        </p>
+        <p>To calculate the parameters of the distribution in the rank 1 position, click <b>Implement</b>. This 
+				closes the Distribution Wizard, and the results will appear in the <b>Analysis Summary</b> area of the control 
+					panel. To return to the initial selection window, select the <b>Distribution Selection</b> tab at the top of 
+					the window.</p>
+        <p class="Note"><span style="font-weight: bold;font-style: italic;">Note:</span> You may find that the 
+				Distribution Wizard recommends strange or unexpected distributions, especially for data sets with a small 
+					number of failures. In these situations, you will often find that the difference in quality of fit 
+					between the best performing distribution and other, more familiar and interpretable ones is quite 
+					small. In this case, you should default to familiar, interpretable or physically justifiable 
+					distributions that perform almost as well, instead of always choosing the top ranked distribution.</p>
+    </body>
+</html>

@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" class="_Skins_HTML5___Side_Navigation" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../" data-mc-has-content-body="True" data-mc-toc-path="Life Data Analysis Folios|Non-Parametric Life Data Analysis (LDA) Folios" data-mc-conditions="Primary.Weibull" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic;Default" data-mc-preload-images="false" data-mc-in-preview-mode="false">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><title>Non-Parametric LDA Folio</title>
+        <script type="text/javascript" async="async" src="" data-consent-src="https://www.googletagmanager.com/gtag/js?id=UA-73405023-4" data-category-consent="cookie_cat_statistic">
+        </script>
+        <link href="../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/foundation.6.2.3.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <style>/*&lt;meta /&gt;*/
+
+.button.previous-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.next-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.separator-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.print-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.needs-pie
+{
+	behavior: url('../Resources/Scripts/PIE-no-motw.htc');
+}
+
+</style>
+        <link href="resources/stylesheets/styles.css" rel="stylesheet" type="text/css" />
+        <script src="../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../Resources/Scripts/purify.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.config.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/foundation.6.2.3_custom.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/plugins.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/MadCapAll.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="https://code.jquery.com/jquery-2.2.4.min.js">
+        </script>
+        <script>/*<![CDATA[*/
+			if (window.location.hostname == 'help.reliasoft.com') {
+			const head = document.getElementsByTagName('head')[0];
+			const script = document.createElement('script');
+			script.type = 'text/javascript';
+			script.src = 'https://policy.app.cookieinformation.com/uc.js';
+			head.appendChild(script);
+			}/*]]>*/
+		</script>
+        <script type="text/javascript">/* <![CDATA[ */
+			window.dataLayer = window.dataLayer || [];
+			function gtag(){dataLayer.push(arguments);}
+			gtag('js', new Date());
+
+			gtag('config', 'UA-73405023-4');
+		/* ]]> */</script>
+        <script type="text/javascript" data-category-consent="cookie_cat_statistic">/* <![CDATA[ */	
+			$(document).ready(function(){
+			/* ----- record search terms with no results ------ */      
+			if($(".total-results").length == 0) {
+			/* not search results page */
+			} else {
+			/* check for any DOM changes in results number */
+			$(".total-results").on('DOMSubtreeModified', function () {
+			var totalResults = $(this).text();
+			/* strip quotes from term string */
+			var searchTerm = $(".query").text().replace(/\"/g, "");
+			/* if results number equals zero, send analytics event */
+			if (totalResults == "0") {
+			gtag('event', 'No results', {
+			'event_category': 'search',
+			'event_label': searchTerm,
+			});
+			}
+			});
+			}
+			});
+		/* ]]> */</script>
+    </head>
+    <body>
+        <div class="foundation-wrap off-canvas-wrapper">
+            <div class="off-canvas-wrapper-inner" data-off-canvas-wrapper="">
+                <aside class="off-canvas position-left" role="navigation" id="offCanvas" data-off-canvas="" data-position="left" data-mc-ignore="true">
+                    <ul class="off-canvas-accordion vertical menu off-canvas-list" data-accordion-menu="" data-mc-back-link="Back" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="True" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True">
+                    </ul>
+                </aside>
+                <div class="off-canvas-content inner-wrap" data-off-canvas-content="">
+                    <div data-sticky-container="" class="title-bar-container">
+                        <nav class="title-bar tab-bar sticky" role="banner" data-sticky="" data-options="marginTop:0" style="width:100%" data-sticky-on="only screen and (max-width: 1279px)" data-mc-ignore="true"><a class="skip-to-content fluid-skip showOnFocus" href="#">Skip To Main Content</a>
+                            <div class="middle title-bar-section outer-row clearfix">
+                                <div class="menu-icon-container relative clearfix">
+                                    <div class="central-account-wrapper">
+                                        <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                            <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                                <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <button class="menu-icon" aria-label="Show Navigation Panel" data-toggle="offCanvas"><span></span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="title-bar-layout outer-row">
+                                <div class="logo-wrapper"><a class="logo" href="current_application_intro.htm" alt="Logo"></a>
+                                </div>
+                                <div class="navigation-wrapper nocontent">
+                                    <ul class="navigation clearfix" role="navigation" data-mc-css-tree-node-has-children="has-children" data-mc-css-sub-menu="sub-menu" data-mc-expand-event="mouseenter" data-mc-top-nav-menu="True" data-mc-max-depth="3" data-mc-include-icon="False" data-mc-include-indicator="False" data-mc-include-children="True" data-mc-include-siblings="True" data-mc-include-parent="True" data-mc-toc="True">
+                                        <li class="placeholder" style="visibility:hidden"><a>placeholder</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="central-account-wrapper">
+                                    <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                        <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                            <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="nav-search-wrapper">
+                                    <div class="nav-search row">
+                                        <form class="search" action="#">
+                                            <div class="search-bar search-bar-container needs-pie">
+                                                <input class="search-field needs-pie" type="search" aria-label="Search Field" placeholder="Search" />
+                                                <div class="search-filter-wrapper"><span class="invisible-label" id="search-filters-label">Filter: </span>
+                                                    <div class="search-filter" aria-haspopup="true" aria-controls="sf-content" aria-expanded="false" aria-label="Search Filter" title="All Files" role="button" tabindex="0">
+                                                    </div>
+                                                    <div class="search-filter-content" id="sf-content">
+                                                        <ul>
+                                                            <li>
+                                                                <button class="mc-dropdown-item" aria-labelledby="search-filters-label filterSelectorLabel-00001"><span id="filterSelectorLabel-00001">All Files</span>
+                                                                </button>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                                <div class="search-submit-wrapper" dir="ltr">
+                                                    <div class="search-submit" title="Search" role="button" tabindex="0"><span class="invisible-label">Submit Search</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </nav>
+                    </div>
+                    <div class="main-section">
+                        <div class="row outer-row sidenav-layout">
+                            <nav class="sidenav-wrapper">
+                                <div class="sidenav-container">
+                                    <ul class="off-canvas-accordion vertical menu sidenav" data-accordion-menu="" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu accordion-menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="False" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True" data-mc-side-nav-menu="True">
+                                    </ul>
+                                </div>
+                            </nav>
+                            <div class="body-container">
+                                <div data-mc-content-body="True">
+                                    <p class="page-title"> <span class="mc-variable Primary.Product variable">Weibull++</span> Version <span class="mc-variable Primary.Version4digit variable">2023</span> <span class="mc-variable Primary.Publication variable">Online Help</span></p>
+                                    <div class="nocontent">
+                                        <div class="MCBreadcrumbsBox_0 breadcrumbs" role="navigation" aria-label="Breadcrumbs" data-mc-breadcrumbs-divider=" / " data-mc-breadcrumbs-count="3" data-mc-toc="True"><span class="MCBreadcrumbsPrefix"> </span>
+                                        </div>
+                                    </div>
+                                    <div class="buttons popup-container clearfix topicToolbarProxy mc-component nocontent" style="mc-topic-toolbar-items: Home PreviousTopic NextTopic Back Forward Separator Print;">
+                                        <div class="button-group-container-left">
+                                            <button class="button needs-pie previous-topic-button" title="Navigate previous" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate previous">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <button class="button needs-pie next-topic-button" title="Navigate next" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate next">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <div class="button-separator">
+                                            </div>
+                                            <button class="button needs-pie print-button" title="Print">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Print">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div role="main" id="mc-main-content">
+                                        <div class="wrapper">
+                                            <div class="leftCol">
+                                                <h1><span class="mc-variable System.Title variable">Non-Parametric LDA Folio</span>
+                                                </h1>
+                                                <div id="microcontent1">
+                                                    <p>Non-parametric life data analysis (LDA) allows you to analyze 
+		 data sets without assuming an underlying life distribution. This 
+		 technique is useful when dealing with unknown failure modes, when 
+		 there is not enough data to assume a life distribution or when 
+		 the data set does not fit any life distribution in a satisfactory 
+		 way. Non-parametric methods can give the "big picture" 
+		 of how products are behaving without the level of technical detail 
+		 that standard (parametric) life data analysis provides, and without 
+		 the risk of errors brought about by making incorrect assumptions 
+		 about the distribution; however, the non-parametric analysis does 
+		 not provide reliability predictions outside of the points of observation 
+		 (e.g., if failures occurred at 100 and 200 hours, the analysis 
+		 will calculate the reliability at those two times, but it cannot 
+		 be used to calculate the reliability at 150 hours).</p>
+                                                    <p>In cases where you might want to estimate (i.e., interpolate) 
+		 the reliability of a product between the points of observation, 
+		 the non-parametric LDA folio gives you the ability to create a 
+		 parametric model that is based on the analysis. This means that 
+		 you convert the reliability values obtained by the non-parametric 
+		 analysis into unreliability values, and then fit a distribution 
+		 to the <a href="data_types.htm#Free-Form">free-form data set</a> 
+		 (x = time and y = unreliability). The parametric analysis allows 
+		 you to interpolate (and to some extent, extrapolate) the life 
+		 characteristics of the product using the Quick Calculation Pad 
+		 and a wider variety of plots.</p>
+                                                </div>
+                                                <p>For more information on non-parametric vs. parametric analysis, 
+		 please read "<span style="font-style: italic;">Data Analysis 
+		 and Reporting</span>" at: <a href="http://www.weibull.com/hotwire/issue44/hottopics44.htm" target="_blank">http://www.weibull.com/</a>.</p>
+                                                <h2><a name="Data_Sheet_Setup" id="Data_Sheet_Setup"></a>Non-Parametric 
+		 LDA Folio Data Sheet</h2>
+                                                <p>To create a non-parametric LDA folio, choose <span style="font-weight: bold;">Home 
+		 &gt; Insert &gt; Non-Parametric LDA</span>, or right-click the 
+		 <span style="font-weight: bold;">Life Data</span> folder in the 
+		 current project explorer and choose <span style="font-weight: bold;">Add 
+		 Non-Parametric LDA</span> on the shortcut menu.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/icon_non_parametric_lda.png" alt="" title="" style="border: none;" width="24" height="24" border="0" />
+                                                </p>
+                                                <p>Once the folio is created, select a non-parametric analysis 
+		 method from the <span style="font-weight: bold;">Data Type</span> 
+		 area of the control panel. The method you select will determine 
+		 the columns that appear in the data sheet.</p>
+                                                <p>There are three non-parametric analysis methods available: Kaplan-Meier, 
+		 Actuarial-Simple and Actuarial-Standard. In general, the Kaplan-Meier 
+		 method is recommended for data sets with few suspensions, while 
+		 the Actuarial-Standard and Actuarial-Simple methods are best for 
+		 cases where the data set is mostly suspensions or when working 
+		 with interval data, provided that none of the intervals are overlapping. 
+		 There are no significant differences in the results between the 
+		 two actuarial methods; however, in some cases, the approximation 
+		 method of the Actuarial-Simple analysis may provide more conservative 
+		 estimates. The ReliaWiki resource portal has more information 
+		 on these analysis methods at: <a href="http://www.reliawiki.org/index.php/Non-Parametric_Life_Data_Analysis" target="_blank">http://www.reliawiki.org/index.php/Non-Parametric 
+		 Life Data Analysis</a>.</p>
+                                                <h3>Kaplan-Meier Analysis</h3>
+                                                <p>The following example shows the data sheet for the Kaplan-Meier 
+		 analysis. The <span style="font-weight: bold;">Number in State</span> 
+		 column indicates the number of units in a group, the <span style="font-weight: bold;">State 
+		 F or S</span> column indicates whether the units in the group 
+		 are failures (F) or suspensions (S), and the <span style="font-weight: bold;">State 
+		 End Time</span> column records the end time of the interval.</p>
+                                                <p style="color: #ff0000;text-align: center;">
+                                                    <img src="images/non_param_lda_km.png" alt="" title="" style="border: none;" border="0" />
+                                                </p>
+                                                <h3>Actuarial-Simple Analysis</h3>
+                                                <p>The following example shows the data sheet for the Actuarial-Simple 
+		 analysis. The data sheet contains information about the start 
+		 time and end time of each interval, as well as the number of units 
+		 in each interval that are either failures or suspensions. The 
+		 <span style="font-weight: bold;">Available Units</span> column 
+		 shows the number of units at the start of each interval. The information 
+		 in this column is automatically calculated by the software based 
+		 on all of the entries in the <span style="font-weight: bold;">Number 
+		 Failed</span> and <span style="font-weight: bold;">Number Suspended</span> 
+		 columns.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/non_param_lda_asimple.png" alt="" title="" style="border: none;" border="0" />
+                                                </p>
+                                                <h3>Actuarial-Standard Analysis</h3>
+                                                <p>The following example shows the data sheet for the Actuarial-Standard 
+		 analysis. The calculations are similar to the Actuarial-Simple 
+		 analysis except that the number of units at the start of an interval 
+		 is reduced by half of the number of suspensions in that interval. 
+		 This results in reliability estimates that may be lower (i.e., 
+		 more conservative) when compared to the results obtained by the 
+		 Actuarial-Simple method.</p>
+                                                <p>The data sheet contains information about the start time and 
+		 end time of each interval, as well as the number of units in each 
+		 interval that are either failures or suspensions. The <span style="font-weight: bold;">Available 
+		 Units</span> column shows the number of units at the start of 
+		 the interval and the <span style="font-weight: bold;">Adjusted 
+		 Units</span> column shows the value reduced by half of the number 
+		 of suspensions. The data in these two columns are automatically 
+		 calculated by the software based on all of the entries in the 
+		 <span style="font-weight: bold;">Number Failed</span> and <span style="font-weight: bold;">Number Suspended</span> columns.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/non_param_lda_astandard.png" alt="" title="" style="border: none;" border="0" />
+                                                </p>
+                                                <h2><a name="Control_Panel_Settings" id="Control_Panel_Settings"></a>Control 
+		 Panel Settings</h2>
+                                                <p>The non-parametric LDA folio control panel allows you to configure 
+		 the analysis settings for the data sheet and view/access the results. 
+		 It consists of multiple pages, each containing options for performing 
+		 particular tasks. This topic focuses on the Main page of the non-parametric 
+		 LDA control panel, which contains the tools you will need to analyze 
+		 the data set. For more information about control panels in general, 
+		 see <a href="control_panels.htm">Control Panels</a>.</p>
+                                                <ul style="list-style: disc;">
+                                                    <li>The <span style="font-weight: bold;">Data Type</span> 
+			 area allows you to select the non-parametric method for approximating 
+			 the reliability. The method you select will determine the 
+			 columns that appear in the data sheet.</li>
+                                                    <li>The <span style="font-weight: bold;">Calculate Confidence</span> 
+			 check box allows you to calculate the lower and the upper 
+			 one-sided confidence bounds of the reliability estimates at 
+			 a specified confidence level. Specify the desired confidence 
+			 level in the <span style="font-weight: bold;">Level</span> 
+			 field. Selecting this option also allows you to automatically 
+			 include the confidence bounds in the plot of the analysis.</li>
+                                                    <li>The <a name="_Life_Data_Model"></a><span style="font-weight: bold;">Life 
+			 Data Model</span> area contains the settings for creating 
+			 a parametric model that is based on the data set obtained 
+			 from the non-parametric analysis. These settings have no effect 
+			 on the non-parametric analysis. The options in this area are 
+			 identical to the ones on the <a href="weibull_standard_folio_control_panel.htm">control 
+			 panel of a Weibull++ life data folio</a>, except for the two 
+			 drop-down lists shown next:</li>
+                                                </ul>
+                                                <p style="text-align: center;">
+                                                    <img src="images/non_param_lda_parametric_model.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <p class="indent-level1">The two options allow you to choose which 
+		 values will be fitted with the chosen life distribution.</p>
+                                                <ol style="list-style: disc;">
+                                                    <ul style="list-style: disc;">
+                                                        <li><span style="font-weight: bold;">Failure time</span>: 
+				 If you use the Kaplan-Meier analysis, the failure times 
+				 are the end times of the intervals. If you use either 
+				 the Actuarial-Simple or Actuarial-Standard analysis, each 
+				 failure time may be the start time of the interval, end 
+				 time of the interval, or the average between the start 
+				 time and end time.</li>
+                                                    </ul>
+                                                </ol>
+                                                <ol style="list-style: disc;">
+                                                    <ul style="list-style: disc;">
+                                                        <li><span style="font-weight: bold;">Unreliability value</span>: 
+				 If you select to include confidence bounds for the non-parametric 
+				 analysis, you will have the option to select either the 
+				 unreliability estimates calculated by the non-parametric 
+				 analysis, or the upper confidence bounds or lower confidence 
+				 bounds of the unreliability estimate.</li>
+                                                    </ul>
+                                                </ol>
+                                                <p class="indent-level1">When you click the <span style="font-weight: bold;">Calculate</span> 
+		 icon on the control panel, the software analyzes the data set 
+		 based on the chosen non-parametric method. It then automatically 
+		 performs a separate standard life data analysis based on the settings 
+		 you have specified in the Life Data Model area on the control 
+		 panel.</p>
+                                                <ul style="list-style: disc;">
+                                                    <li>The <span style="font-weight: bold;">Non-Parametric Results</span> area allows 
+			 you to view the reliability estimates calculated by the non-parametric 
+			 analysis and the free-form data set that will be used for 
+			 parametric analysis. Click the <span style="font-weight: bold;">Non-Parametric 
+			 Results (...)</span> button to open the Results window, which 
+			 allows you to view, edit and print the report.</li>
+                                                    <li>The <span style="font-weight: bold;">Life Data Results</span> 
+			 area allows you to view the parameters of the life data model. 
+			 Click the <span style="font-weight: bold;">Life Data Results 
+			 (...)</span> button to open the Results window. You can also 
+			 click the Quick Calculation Pad (QCP) icon on the control 
+			 panel to obtain results based on the life data model, such 
+			 as the probability of failure or mean life.</li>
+                                                </ul>
+                                                <h3>Folio Tools</h3>
+                                                <p>The folio tools are arranged on the left side of the Main page 
+		 of the control panel. Use these tools to manage data and experiment 
+		 with the results of your analysis.</p>
+                                                <p class="indent-level1">
+                                                    <img src="images/icon_calculate.png" alt="" style="border: none;" border="0" /> 
+		 &#160;&#160;<span style="font-weight: bold;">Calculate</span> 
+		 calculates the reliability estimates based on the chosen non-parametric 
+		 method (i.e., Kaplan-Meier, Actuarial-Simple or Actuarial-Standard). 
+		 It then performs a separate standard (parametric) life data analysis 
+		 based on the settings in the Life Data Model area of the control 
+		 panel. This tool is also available by choosing <span style="font-weight: bold;">Non-Parametric 
+		 LDA &gt; Analysis &gt; Calculate</span>.</p>
+                                                <p class="indent-level1">
+                                                    <img src="images/icon_plot.png" alt="" style="border: none;" border="0" /> 
+		 &#160;&#160;<span style="font-weight: bold;">Plot</span> creates 
+		 a Reliability vs. Time plot of the non-parametric analysis. The 
+		 scaling, setup, exporting and other features are similar to the 
+		 options available for other Weibull++ plot sheets. Features that 
+		 are not applicable to this plot will be hidden or disabled. Clicking 
+		 the <span style="font-weight: bold;">Plot</span> icon before the 
+		 folio has been calculated will automatically calculate the folio 
+		 and then plot the data. This tool is also available by choosing 
+		 <span style="font-weight: bold;">Non-Parametric LDA &gt; Analysis 
+		 &gt; Plot</span>.</p>
+                                                <p class="indent-level1">
+                                                    <img src="images/icon_qcp.png" alt="" style="border: none;" border="0" /> 
+		 &#160;&#160;<span style="font-weight: bold;">QCP</span> opens 
+		 the <a href="qcp_calculations_for_life_data_analysis.htm">Weibull++ 
+		 Quick Calculation Pad</a>, which allows you to calculate results, 
+		 such as mean life and probability of failure, based on the results 
+		 of the standard life data analysis. It uses the same calculations 
+		 that you can perform in a Weibull++ life data folio QCP. This 
+		 tool is also available by choosing <span style="font-weight: bold;">Non-Parametric 
+		 LDA &gt; Analysis &gt; Quick Calculation Pad</span>.</p>
+                                                <p class="indent-level1">
+                                                    <img src="images/icon_distribution_wizard.png" alt="" style="border: none;" border="0" /> 
+		 &#160;&#160;<span style="font-weight: bold;">Distribution Wizard</span> 
+		 opens the <a href="weibull_distribution_wizard.htm">Distribution 
+		 Wizard</a>, which helps you select the distribution that best 
+		 fits the data set based on the chosen parameter estimation method 
+		 (i.e., RRX or RRY). In the non-parametric LDA folio, the ranking 
+		 in the Distribution Wizard is based on the life data model. This 
+		 tool is also available by choosing <span style="font-weight: bold;">Non-Parametric 
+		 LDA &gt; Analysis &gt; Distribution Wizard</span>.</p>
+                                                <p class="indent-level1">
+                                                    <img src="images/icon_change_units.png" alt="" style="border: none;" border="0" /> 
+		 &#160;&#160;<span style="font-weight: bold;">Change Units</span> 
+		 opens the <a href="change_units.htm">Change Units window</a>, 
+		 which allows you to change the units for the values in the current 
+		 data sheet. This 
+		 tool is also available by choosing <span style="font-weight: bold;">Non-Parametric 
+		 LDA &gt; Format and View &gt; Change Units</span></p>
+                                                <h2><a name="Transfer_Data_to_a_Weibull___Standard_Folio" id="Transfer_Data_to_a_Weibull___Standard_Folio"></a>Transferring 
+		 Data to a Weibull++ Life Data Folio</h2>
+                                                <p>The Life Data Model area of the non-parametric LDA control panel 
+		 gives you the ability to create a parametric model that is based 
+		 on the analysis. In order to assess whether the parametric model 
+		 provides a good fit to the results of the analysis, you can transfer 
+		 the data to a Weibull++ life data folio. Choose <span style="font-weight: bold;">Non-Parametric 
+		 LDA &gt; Transfer Life Data &gt; Transfer Life Data to New Folio</span>.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/icon_transfer_to_weibull.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <p>The data will be transferred to a <a href="data_types.htm#Free-Form">free-form 
+		 data sheet</a>, where the failure time values will be copied to 
+		 the "X-Axis value" column and the unreliability values 
+		 will be copied to the "Y-Axis value" column. In the 
+		 life data folio, you could use the plots and other results to 
+		 evaluate the fit of the distribution to the values from the non-parametric 
+		 analysis. If the distribution does not provide a good fit, you 
+		 could experiment with other distributions to see which one would 
+		 provide a better fit. Once you have selected an appropriate parametric 
+		 model, you can use it to obtain calculations from the life data 
+		 folio’s QCP, or to generate other graphical plots in the life 
+		 data folio’s plot sheet. If you use the same analysis settings 
+		 in both the life data folio and non-parametric LDA folio, then 
+		 you will obtain the same results from the QCPs in both folios.</p>
+                                                <!-- closing leftCol div -->
+                                            </div>
+                                            <div class="rightCol" data-mc-conditions="Primary.online_only">
+                                                <h4>Related Topics and Links</h4>
+                                                <ul class="related_topics_internal">
+                                                    <li style="text-align: left;"><a href="weibull_standard_folios.htm">Weibull++ 
+			 Life Data Folio</a>
+                                                    </li>
+                                                    <li style="text-align: left;"><a href="control_panels.htm">Control 
+			 Panels</a>
+                                                    </li>
+                                                </ul>
+                                                <ul class="related_topics_external">
+                                                    <li style="text-align: left;">
+                                                        <img src="images/icon_external_reference_book.png" alt="" style="border: none;" border="0" />&#160;<a href="http://www.reliawiki.org/index.php/Non-Parametric_Life_Data_Analysis" target="_blank">ReliaWiki: 
+			 Non-Parametric Life Data Analysis</a></li>
+                                                </ul>
+                                                <!-- closing rightCol div -->
+                                            </div>
+                                            <!-- closing wrapper div -->
+                                        </div>
+                                    </div>
+                                    <p class="footer-text"><a href="copyright.htm"><span style="text-decoration: none;">© </span><span class="mc-variable Primary.Year variable">2023</span><span style="text-decoration: none;"> </span><span class="mc-variable Primary.Company variable">Hottinger Bruel &amp; Kjaer Inc.</span><span style="text-decoration: none;"> All rights reserved.</span></a>
+                                    </p>
+                                    <script type="text/javascript">/*<![CDATA[*/$('a[target="_blank"]').attr("rel", "noopener");/*]]>*/</script>
+                                </div>
+                            </div>
+                        </div>
+                    </div><a data-close="true"></a>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>

@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" class="_Skins_HTML5___Side_Navigation" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../" data-mc-has-content-body="True" data-mc-toc-path="DOE Design Folios|Factorial Designs|Plackett-Burman Designs" data-mc-conditions="Primary.doe" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic;Default" data-mc-preload-images="false" data-mc-in-preview-mode="false">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><title>Plackett-Burman Designs: Example</title>
+        <script type="text/javascript" async="async" src="" data-consent-src="https://www.googletagmanager.com/gtag/js?id=UA-73405023-4" data-category-consent="cookie_cat_statistic">
+        </script>
+        <link href="../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/foundation.6.2.3.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <style>/*&lt;meta /&gt;*/
+
+.button.previous-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.next-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.separator-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.print-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.needs-pie
+{
+	behavior: url('../Resources/Scripts/PIE-no-motw.htc');
+}
+
+</style>
+        <link href="resources/stylesheets/styles.css" rel="stylesheet" type="text/css" />
+        <script src="../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../Resources/Scripts/purify.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.config.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/foundation.6.2.3_custom.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/plugins.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/MadCapAll.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="https://code.jquery.com/jquery-2.2.4.min.js">
+        </script>
+        <script>/*<![CDATA[*/
+			if (window.location.hostname == 'help.reliasoft.com') {
+			const head = document.getElementsByTagName('head')[0];
+			const script = document.createElement('script');
+			script.type = 'text/javascript';
+			script.src = 'https://policy.app.cookieinformation.com/uc.js';
+			head.appendChild(script);
+			}/*]]>*/
+		</script>
+        <script type="text/javascript">/* <![CDATA[ */
+			window.dataLayer = window.dataLayer || [];
+			function gtag(){dataLayer.push(arguments);}
+			gtag('js', new Date());
+
+			gtag('config', 'UA-73405023-4');
+		/* ]]> */</script>
+        <script type="text/javascript" data-category-consent="cookie_cat_statistic">/* <![CDATA[ */	
+			$(document).ready(function(){
+			/* ----- record search terms with no results ------ */      
+			if($(".total-results").length == 0) {
+			/* not search results page */
+			} else {
+			/* check for any DOM changes in results number */
+			$(".total-results").on('DOMSubtreeModified', function () {
+			var totalResults = $(this).text();
+			/* strip quotes from term string */
+			var searchTerm = $(".query").text().replace(/\"/g, "");
+			/* if results number equals zero, send analytics event */
+			if (totalResults == "0") {
+			gtag('event', 'No results', {
+			'event_category': 'search',
+			'event_label': searchTerm,
+			});
+			}
+			});
+			}
+			});
+		/* ]]> */</script>
+    </head>
+    <body>
+        <div class="foundation-wrap off-canvas-wrapper">
+            <div class="off-canvas-wrapper-inner" data-off-canvas-wrapper="">
+                <aside class="off-canvas position-left" role="navigation" id="offCanvas" data-off-canvas="" data-position="left" data-mc-ignore="true">
+                    <ul class="off-canvas-accordion vertical menu off-canvas-list" data-accordion-menu="" data-mc-back-link="Back" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="True" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True">
+                    </ul>
+                </aside>
+                <div class="off-canvas-content inner-wrap" data-off-canvas-content="">
+                    <div data-sticky-container="" class="title-bar-container">
+                        <nav class="title-bar tab-bar sticky" role="banner" data-sticky="" data-options="marginTop:0" style="width:100%" data-sticky-on="only screen and (max-width: 1279px)" data-mc-ignore="true"><a class="skip-to-content fluid-skip showOnFocus" href="#">Skip To Main Content</a>
+                            <div class="middle title-bar-section outer-row clearfix">
+                                <div class="menu-icon-container relative clearfix">
+                                    <div class="central-account-wrapper">
+                                        <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                            <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                                <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <button class="menu-icon" aria-label="Show Navigation Panel" data-toggle="offCanvas"><span></span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="title-bar-layout outer-row">
+                                <div class="logo-wrapper"><a class="logo" href="current_application_intro.htm" alt="Logo"></a>
+                                </div>
+                                <div class="navigation-wrapper nocontent">
+                                    <ul class="navigation clearfix" role="navigation" data-mc-css-tree-node-has-children="has-children" data-mc-css-sub-menu="sub-menu" data-mc-expand-event="mouseenter" data-mc-top-nav-menu="True" data-mc-max-depth="3" data-mc-include-icon="False" data-mc-include-indicator="False" data-mc-include-children="True" data-mc-include-siblings="True" data-mc-include-parent="True" data-mc-toc="True">
+                                        <li class="placeholder" style="visibility:hidden"><a>placeholder</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="central-account-wrapper">
+                                    <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                        <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                            <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="nav-search-wrapper">
+                                    <div class="nav-search row">
+                                        <form class="search" action="#">
+                                            <div class="search-bar search-bar-container needs-pie">
+                                                <input class="search-field needs-pie" type="search" aria-label="Search Field" placeholder="Search" />
+                                                <div class="search-filter-wrapper"><span class="invisible-label" id="search-filters-label">Filter: </span>
+                                                    <div class="search-filter" aria-haspopup="true" aria-controls="sf-content" aria-expanded="false" aria-label="Search Filter" title="All Files" role="button" tabindex="0">
+                                                    </div>
+                                                    <div class="search-filter-content" id="sf-content">
+                                                        <ul>
+                                                            <li>
+                                                                <button class="mc-dropdown-item" aria-labelledby="search-filters-label filterSelectorLabel-00001"><span id="filterSelectorLabel-00001">All Files</span>
+                                                                </button>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                                <div class="search-submit-wrapper" dir="ltr">
+                                                    <div class="search-submit" title="Search" role="button" tabindex="0"><span class="invisible-label">Submit Search</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </nav>
+                    </div>
+                    <div class="main-section">
+                        <div class="row outer-row sidenav-layout">
+                            <nav class="sidenav-wrapper">
+                                <div class="sidenav-container">
+                                    <ul class="off-canvas-accordion vertical menu sidenav" data-accordion-menu="" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu accordion-menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="False" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True" data-mc-side-nav-menu="True">
+                                    </ul>
+                                </div>
+                            </nav>
+                            <div class="body-container">
+                                <div data-mc-content-body="True">
+                                    <p class="page-title"> <span class="mc-variable Primary.Product variable">Weibull++</span> Version <span class="mc-variable Primary.Version4digit variable">2023</span> <span class="mc-variable Primary.Publication variable">Online Help</span></p>
+                                    <div class="nocontent">
+                                        <div class="MCBreadcrumbsBox_0 breadcrumbs" role="navigation" aria-label="Breadcrumbs" data-mc-breadcrumbs-divider=" / " data-mc-breadcrumbs-count="3" data-mc-toc="True"><span class="MCBreadcrumbsPrefix"> </span>
+                                        </div>
+                                    </div>
+                                    <div class="buttons popup-container clearfix topicToolbarProxy mc-component nocontent" style="mc-topic-toolbar-items: Home PreviousTopic NextTopic Back Forward Separator Print;">
+                                        <div class="button-group-container-left">
+                                            <button class="button needs-pie previous-topic-button" title="Navigate previous" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate previous">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <button class="button needs-pie next-topic-button" title="Navigate next" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate next">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <div class="button-separator">
+                                            </div>
+                                            <button class="button needs-pie print-button" title="Print">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Print">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div role="main" id="mc-main-content">
+                                        <div class="wrapper">
+                                            <div class="leftCol">
+                                                <h1><span class="mc-variable System.Title variable">Plackett-Burman Designs: Example</span>
+                                                </h1>
+                                                <p style="font-style: italic;">The data set used in 
+ this example is available in the example database installed with the software 
+ (called "Weibull22_DOE_Examples.rsgz22"). To access this database 
+ file, choose <span style="font-weight: bold;">File &gt; Help</span>, click 
+ <span style="font-weight: bold;">Open Examples Folder</span>, then browse 
+ for the file in the Weibull sub-folder.</p>
+                                                <p style="font-style: italic;">The name of the example project 
+		 is "Factorial - Plackett-Burman Design."</p>
+                                                <p>Plackett-Burman design is a "screening design." Such 
+		 designs are traditionally used for investigating a large number 
+		 of factors to see which have a significant effect on the response. 
+		 In the analysis of these designs, usually only main effects are 
+		 estimated.</p>
+                                                <p>Consider a life test of weld-repaired castings (as described 
+		 in Wu, Jeff and Hamada, Michael, <span style="font-style: italic;">Experiments: 
+		 Planning, Analysis, And Parameter Design Optimization</span>, 
+		 John Wiley &amp; Sons, New York, 2000). The objective of the test 
+		 is to identify the important factors that affect the life and 
+		 estimate the factor levels that will improve the product life. 
+		 There are seven factors under investigation. A two level full 
+		 factorial design would require 2<span style="vertical-align: Super;font-size: 8pt;">7</span> 
+		 = 128 runs, and thus would be too time-consuming and costly. Therefore, 
+		 an eight-run Plackett-Burman experiment will be conducted instead.</p>
+                                                <p>For this example, the seven factors and associated levels are 
+		 shown next. The response is the logged failure time of each test 
+		 unit.</p>
+                                                <table class="AllBorders" align="center" cellspacing="0">
+                                                    <tr class="t1st">
+                                                        <td>
+                                                            <p><b>Factor</b>
+                                                            </p>
+                                                        </td>
+                                                        <td>
+                                                            <p><b>Low Level</b>
+                                                            </p>
+                                                        </td>
+                                                        <td>
+                                                            <p><b>High Level</b>
+                                                            </p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="t2Row">
+                                                        <td class="t1Col">
+                                                            <p>Initial Structure</p>
+                                                        </td>
+                                                        <td class="t2Col">
+                                                            <p>As Received</p>
+                                                        </td>
+                                                        <td class="t1Col">
+                                                            <p>Beta Treat</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="t1Row">
+                                                        <td class="t1Col">
+                                                            <p>Bead Size</p>
+                                                        </td>
+                                                        <td class="t2Col">
+                                                            <p>Small</p>
+                                                        </td>
+                                                        <td class="t1Col">
+                                                            <p>Large</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="t2Row">
+                                                        <td class="t1Col">
+                                                            <p>Pressure Treat</p>
+                                                        </td>
+                                                        <td class="t2Col">
+                                                            <p>None</p>
+                                                        </td>
+                                                        <td class="t1Col">
+                                                            <p>HIP</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="t1Row">
+                                                        <td class="t1Col">
+                                                            <p>Heat Treat</p>
+                                                        </td>
+                                                        <td class="t2Col">
+                                                            <p>Anneal</p>
+                                                        </td>
+                                                        <td class="t1Col">
+                                                            <p>Solution Treat/Age</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="t2Row">
+                                                        <td class="t1Col">
+                                                            <p>Cooling Rate</p>
+                                                        </td>
+                                                        <td class="t2Col">
+                                                            <p>Slow</p>
+                                                        </td>
+                                                        <td class="t1Col">
+                                                            <p>Rapid</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="t1Row">
+                                                        <td class="t1Col">
+                                                            <p>Polish</p>
+                                                        </td>
+                                                        <td class="t2Col">
+                                                            <p>Chemical</p>
+                                                        </td>
+                                                        <td class="t1Col">
+                                                            <p>Mechanical</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="t2Row">
+                                                        <td class="t1Col">
+                                                            <p>Final Treat</p>
+                                                        </td>
+                                                        <td class="t2Col">
+                                                            <p>None</p>
+                                                        </td>
+                                                        <td class="t1Col">
+                                                            <p>Peen</p>
+                                                        </td>
+                                                    </tr>
+                                                </table>
+                                                <h2>Design the Experiment</h2>
+                                                <p>The experimenters create a Plackett-Burman design folio, perform 
+		 the experiment according to the design, and enter the response 
+		 values for further analysis. The design matrix and the response 
+		 data are given in the "Cast Fatigue Experiment" folio 
+		 of the example project. The following steps describe how to create 
+		 this folio on your own.</p>
+                                                <ul style="list-style: disc;">
+                                                    <li>Choose <span style="font-weight: bold;">Home &gt; Insert 
+			 &gt; Standard Design</span> to add a standard <a href="design_folio.htm">design 
+			 folio</a> to the current project.</li>
+                                                </ul>
+                                                <p style="text-align: center;">
+                                                    <img src="images/icon_add_doe_standard_folio.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <ul style="list-style: disc;">
+                                                    <li>Click <span style="font-weight: bold;">Design Type</span> 
+			 on the folio's navigation panel, and then select <span style="font-weight: bold;">Plackett-Burman 
+			 Factorial</span> in the input panel.</li>
+                                                </ul>
+                                                <p style="text-align: center;"><a class="MCPopupThumbnailLink MCPopupThumbnailHover" href="images/placket-burman_create.png" data-mc-popup-alt=""><img class="MCPopupThumbnail img" data-mc-width="778" data-mc-height="253" src="images/placket-burman_create_thumb_900_0.png" style="border: none;mc-thumbnail: hover;mc-thumbnail-max-width: 900px;mc-thumbnail-max-height: auto;" alt="" tabindex="" /></a>
+                                                </p>
+                                                <ul style="list-style: disc;">
+                                                    <li>Rename the response by clicking <span style="font-weight: bold;">Response 
+			 1</span> in the navigation panel and entering <span style="font-weight: bold;">Time</span> 
+			 in the input panel.</li>
+                                                </ul>
+                                                <ul style="list-style: disc;">
+                                                    <li>Specify the number of factors 
+			 by clicking the <span style="font-weight: bold;">Factors</span> 
+			 heading in the navigation panel and choosing <span style="font-weight: bold;">7</span> 
+			 from the <span style="font-weight: bold;">Number of Factors</span> 
+			 drop-down list.</li>
+                                                    <li>Define each factor by clicking it in the navigation 
+			 panel and editing its properties in the input panel. The properties 
+			 are given in the table above. Note that all factors use <span style="font-weight: bold;">Qualitative</span> levels; this 
+			 is specified in the <span style="font-weight: bold;">Factor 
+			 Type</span> drop-down list. The first factor is defined as 
+			 shown next.</li>
+                                                </ul>
+                                                <p style="text-align: center;"><a class="MCPopupThumbnailLink MCPopupThumbnailHover" href="images/pb_example_factor.png" data-mc-popup-alt=""><img class="MCPopupThumbnail img" data-mc-width="716" data-mc-height="337" src="images/pb_example_factor_thumb_900_0.png" style="border: none;mc-thumbnail: hover;mc-thumbnail-max-width: 900px;mc-thumbnail-max-height: auto;" alt="" tabindex="" /></a>
+                                                </p>
+                                                <ul style="list-style: disc;">
+                                                    <li>Rename the folio by clicking the <span style="font-weight: bold;">Experiment1</span> heading 
+					in the navigation panel and entering <span style="font-weight: bold;">Cast Fatigue 
+						Experiment</span> for the <span style="font-weight: bold;">Name</span> in the input panel.</li>
+                                                    <li>Click the <span style="font-weight: bold;">Additional 
+			 Settings</span> heading. On the input panel, set the number 
+			 of <span style="font-weight: bold;">Replicates</span> to <span style="font-weight: bold;">1</span>. Note that by leaving 
+			 <span style="font-weight: bold;">8</span> selected for the 
+			 <span style="font-weight: bold;">Number of Runs</span>, 
+			 you are indicating that this design will use the minimum number 
+			 of runs required for a Plackett-Burman design with 7 factors.</li>
+                                                    <li>Finally, click the <span style="font-weight: bold;">Build</span> 
+			 icon on the control panel to create a Data tab that allows 
+			 you to view the test plan and enter response data.</li>
+                                                </ul>
+                                                <p style="text-align: center;">
+                                                    <img src="images/icon_build_design.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <h2>Analysis and Results</h2>
+                                                <p>The data set for this example is given in the "Cast Fatigue 
+		 Experiment" folio of the example project. After you enter 
+		 the data from the example folio, you can perform the analysis 
+		 by doing the following:</p>
+                                                <p class="Note"><span style="font-weight: bold;font-style: italic;">Note: 
+ </span>To minimize the effect of unknown nuisance factors, the run order 
+ is randomly generated when you create the design. Therefore, if you followed 
+ these steps to create your own folio, the order of runs on the Data tab 
+ may be different from that of the folio in the example file. This can 
+ lead to different results. To ensure that you get the very same results 
+ described next, <a href="data_tab_columns.htm">show the Standard Order 
+ column</a> in your folio, then click a cell in that column and choose 
+ <span style="font-weight: bold;">Sheet &gt; Sheet Actions &gt; Sort &gt; 
+ Sort Ascending</span>. This will make the order of runs in your folio 
+ the same as that of the example file. Then copy the response data from 
+ the example file and paste it into the Data tab of your folio.</p>
+                                                <ul style="list-style: disc;">
+                                                    <li>On the Analysis Settings page of the control 
+			 panel, select to use <span style="font-weight: bold;">Individual 
+			 Terms</span> in the analysis.</li>
+                                                    <li>Return to the Main page of the control panel 
+			 and click the <span style="font-weight: bold;">Calculate</span> 
+			 icon.</li>
+                                                </ul>
+                                                <p style="text-align: center;font-weight: bold;">
+                                                    <img src="images/icon_calculate.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <p class="indent-level1">The ANOVA table and the Regression Information 
+		 table for the model are available in the Analysis Summary window 
+		 after you click the&#160;<span style="font-weight: bold;">View 
+		 Analysis Summary</span> icon on the control panel.</p>
+                                                <ul style="list-style: disc;">
+                                                    <li>Click the <span style="font-weight: bold;">Plot</span> 
+			 icon to add the Analysis Plot tab to the folio.</li>
+                                                </ul>
+                                                <p style="text-align: center;font-weight: bold;">
+                                                    <img src="images/icon_plot.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <p class="indent-level1">Choose the <span style="font-weight: bold;">Effect 
+		 Probability</span> plot from the <span style="font-weight: bold;">Plot 
+		 Type</span> drop-down list, where you can see that 
+		 effect F is significant.</p>
+                                                <p style="text-align: center;"><a class="MCPopupThumbnailLink MCPopupThumbnailHover" href="images/pb_effect_probability.png" data-mc-popup-alt=""><img class="MCPopupThumbnail img" data-mc-width="650" data-mc-height="501" src="images/pb_effect_probability_thumb_900_0.png" style="border: none;mc-thumbnail: hover;mc-thumbnail-max-width: 900px;mc-thumbnail-max-height: auto;" alt="" tabindex="" /></a>
+                                                </p>
+                                                <h2>Conclusions</h2>
+                                                <p style="font-weight: normal;">Click the&#160;<span style="font-weight: bold;">View 
+		 Analysis Summary</span> icon on the control panel and select to 
+		 the view the Regression Table. The effect values for each factor 
+		 are contained in the table and shown next (some values were not 
+		 calculated because the design does not use replicates):</p>
+                                                <p style="text-align: center;"><a class="MCPopupThumbnailLink MCPopupThumbnailHover" href="images/pb_example_regression_table.png" data-mc-popup-alt=""><img class="MCPopupThumbnail img" data-mc-width="612" data-mc-height="240" src="images/pb_example_regression_table_thumb_900_0.png" style="border: none;mc-thumbnail: hover;mc-thumbnail-max-width: 900px;mc-thumbnail-max-height: auto;" alt="" tabindex="" /></a>
+                                                </p>
+                                                <p>Factors A through E have negative effect values. F and G have 
+		 positive effect values. Thus, assuming there are no interaction 
+		 effects, a higher product life can be achieved by setting A, B, 
+		 C, D and E at their low levels, and setting F and G at their high 
+		 levels. If desired, further experiments can be conducted to study 
+		 the interaction effects of these factors.</p>
+                                                <p>Moreover, since factor F's effect was great enough to be considered 
+		 significant, it was found to be the most important factor.</p>
+                                                <!-- closing leftCol div -->
+                                            </div>
+                                            <div class="rightCol" data-mc-conditions="Primary.online_only">
+                                                <h4>Related Topics and Links</h4>
+                                                <ul class="related_topics_internal">
+                                                    <li style="text-align: left;"><a href="plackett-burman_designs.htm">Plackett-Burman 
+			 Designs</a>
+                                                    </li>
+                                                </ul>
+                                                <!-- closing rightCol div -->
+                                            </div>
+                                            <!-- closing wrapper div -->
+                                        </div>
+                                    </div>
+                                    <p class="footer-text"><a href="copyright.htm"><span style="text-decoration: none;">© </span><span class="mc-variable Primary.Year variable">2023</span><span style="text-decoration: none;"> </span><span class="mc-variable Primary.Company variable">Hottinger Bruel &amp; Kjaer Inc.</span><span style="text-decoration: none;"> All rights reserved.</span></a>
+                                    </p>
+                                    <script type="text/javascript">/*<![CDATA[*/$('a[target="_blank"]').attr("rel", "noopener");/*]]>*/</script>
+                                </div>
+                            </div>
+                        </div>
+                    </div><a data-close="true"></a>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>

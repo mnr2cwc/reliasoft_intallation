@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <link href="../../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Components/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Components/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Components/Print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Fluid/stylesheets/foundation.6.2.3.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Fluid/stylesheets/styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Fluid/stylesheets/tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Fluid/stylesheets/mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Fluid/stylesheets/print.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>interval censored data</title>
+        <meta name="phrase" value="interval censored data" />
+        <meta name="phrase" value="left censored data" />
+        <meta name="feedback" value="true" />
+        <meta name="source-type" value="micro-content" />
+        <meta name="truncated" value="false" />
+        <meta name="linked" value="True" />
+        <meta name="linkto" value="../../../../content/data_types.htm#microcontent4" />
+        <meta name="scopes" value="AllFiles" />
+        <link href="../../../../content/resources/stylesheets/styles.css" rel="stylesheet" type="text/css" />
+        <script src="../../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../../Resources/Scripts/purify.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../../Resources/Scripts/require.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../../Resources/Scripts/require.config.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../../Resources/Scripts/foundation.6.2.3_custom.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../../Resources/Scripts/plugins.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../../Resources/Scripts/MadCapAll.js" type="text/javascript" defer="defer">
+        </script>
+    </head>
+    <body>
+        <p>The term <span style="font-style: italic;">interval censored data</span> describes the uncertainty as to the exact time the unit failed within an interval. This type of data frequently comes from tests or situations where the units are not constantly monitored. For example, if we are running a test on five units and inspecting them every 100 hours, we only know that a unit failed or did not fail between inspections. Specifically, if we inspect a certain unit at 100 hours and find it operating, and then perform another inspection at 200 hours to find that the unit is no longer operating, then the only information we have is that the unit failed at some point in the interval between 100 and 200 hours.</p>
+        <p><span style="font-style: italic;">Left censored data</span> is a special case of interval censored data. In left censored data, the interval is between time = 0 and some inspection time.</p>
+        <p>To use this data type, select the <span style="font-weight: bold;">Times-to-failure data</span> check box and the <span style="font-weight: bold;">My data set contains units with an uncertain failure time (interval/left censored data)</span> check box in the setup window. In the example shown next, the first unit was observed at 150 hours and found to be failed. The second unit was still operating at 150 hours but failed at some point prior to the next observation at 300 hours, and so on.</p>
+        <p style="text-align: center;">
+            <img src="../../../../content/images/data_types_ttf_ilc_ug.png" alt="Times-to-failure data ungrouped, and with interval and left censored data" style="border: none;" border="0" />
+        </p>
+        <p class="Note"><span style="font-weight: bold;font-style: italic;">Note:</span> Although this example shows a scenario in which the inspections occur at regularly scheduled intervals, Weibull++ does not require the start time of the interval to be equal to the end time of the previous interval.</p>
+        <p class="micro-content-only"> (To see interval censored data entered in a life-stress data folio instead, see <a href="../../../../content/alta_data_types.htm#Times-to3">Accelerated Life Testing Data Types</a>.)</p>
+    </body>
+</html>

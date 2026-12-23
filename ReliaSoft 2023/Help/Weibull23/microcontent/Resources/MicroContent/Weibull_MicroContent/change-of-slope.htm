@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <link href="../../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Components/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Components/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Components/Print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Fluid/stylesheets/foundation.6.2.3.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Fluid/stylesheets/styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Fluid/stylesheets/tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Fluid/stylesheets/mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Fluid/stylesheets/print.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>change of slope</title>
+        <meta name="phrase" value="change of slope" />
+        <meta name="feedback" value="true" />
+        <meta name="source-type" value="micro-content" />
+        <meta name="truncated" value="false" />
+        <meta name="linked" value="True" />
+        <meta name="linkto" value="../../../../content/change_of_slope.htm#microcontent1" />
+        <meta name="scopes" value="AllFiles" />
+        <link href="../../../../content/resources/stylesheets/styles.css" rel="stylesheet" type="text/css" />
+        <script src="../../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../../Resources/Scripts/purify.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../../Resources/Scripts/require.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../../Resources/Scripts/require.config.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../../Resources/Scripts/foundation.6.2.3_custom.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../../Resources/Scripts/plugins.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../../Resources/Scripts/MadCapAll.js" type="text/javascript" defer="defer">
+        </script>
+    </head>
+    <body>
+        <p><span style="font-style: italic;">For reliability growth data analysis 
+ only</span>.</p>
+        <p>Change of Slope analysis can be applied to situations where 
+		 a major change in the system design or operational environment 
+		 causes a significant change in the failure intensity of the system. 
+		 In this case, a single model may not provide a good fit for the 
+		 data set.</p>
+        <p>To analyze this type of data set, the Change of Slope analysis 
+		 splits the data set into two segments, based on the time that 
+		 the change took place, and then applies a separate Crow-AMSAA 
+		 (NHPP) model to each segment. The time that the change took place 
+		 can be estimated from the data or based on your own knowledge 
+		 about the specific change that was applied to the system. Note 
+		 that although two separate models are applied to the segments, 
+		 the information collected in the first segment are considered 
+		 when creating the model for the second segment.</p>
+        <p>This analysis is available when you use the Crow-AMSAA (NHPP) 
+		 model with any times-to-failure data type (except Multiple Systems 
+		 with Event Codes) or with Discrete – Mixed data.</p>
+        <p class="Note"><span style="font-style: italic;font-weight: bold;">Note:</span> 
+		 The Change of Slope analysis requires at least three failures 
+		 up to the break point and two failures after the break point (in 
+		 the case of grouped data, this would be the number of intervals 
+		 before and after the break point).</p>
+        <p>The ReliaWiki resource portal provides more information about 
+		 the analysis at <a href="http://www.reliawiki.org/index.php/Change_of_Slope_Analysis" target="_blank">http://www.reliawiki.org/index.php/Change_of_Slope_Analysis</a>.</p>
+    </body>
+</html>

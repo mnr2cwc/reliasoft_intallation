@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <link href="../../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Components/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Components/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Components/Print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Fluid/stylesheets/foundation.6.2.3.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Fluid/stylesheets/styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Fluid/stylesheets/tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Fluid/stylesheets/mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Fluid/stylesheets/print.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>maintenance group</title>
+        <meta name="phrase" value="maintenance group" />
+        <meta name="feedback" value="true" />
+        <meta name="source-type" value="micro-content" />
+        <meta name="truncated" value="false" />
+        <meta name="linked" value="True" />
+        <meta name="linkto" value="../../../../content/maintenance_groups.htm#microcontent1" />
+        <meta name="scopes" value="AllFiles" />
+        <link href="../../../../content/resources/stylesheets/styles.css" rel="stylesheet" type="text/css" />
+        <script src="../../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../../Resources/Scripts/purify.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../../Resources/Scripts/require.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../../Resources/Scripts/require.config.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../../Resources/Scripts/foundation.6.2.3_custom.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../../Resources/Scripts/plugins.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../../Resources/Scripts/MadCapAll.js" type="text/javascript" defer="defer">
+        </script>
+    </head>
+    <body>
+        <p>Maintenance groups are resources that are available for use 
+		 throughout the project and can be managed via the <a href="../../../../content/resource_manager.htm">Resource 
+		 Manager</a>. A maintenance group is a set of blocks or system 
+		 hierarchy items where some event within the group can trigger 
+		 either maintenance or state changes for one or more blocks or 
+		 items, either within the group or outside of it. You can use a 
+		 maintenance group:</p>
+        <ul style="list-style: disc;">
+            <li>In BlockSim: To turn a block on or off. State change 
+			 triggers are used to activate or deactivate a block when items 
+			 in one or more specified maintenance groups go down or are 
+			 restored. The block whose state is being changed may or may 
+			 not belong to any of the maintenance groups. This allows you 
+			 to model a cold standby configuration (i.e., one where the 
+			 component cannot fail when in standby) without using a standby 
+			 container, which may be useful if you are using a parallel 
+			 or complex configuration, as blocks can be connected only 
+			 in series in standby containers.</li>
+            <li>In BlockSim or RCM++: To trigger a scheduled task 
+			 (i.e., a preventive task, inspection or on condition task). 
+			 You can set the task to be performed based on events in one 
+			 or more maintenance groups. Triggering events within the maintenance 
+			 group can include block/item failure; start of corrective, 
+			 preventive or inspection tasks; and/or block/item restoration. 
+			 The block(s)/item(s) affected by the task may or may not belong 
+			 to any of the maintenance groups. For example, if you want 
+			 to perform preventive maintenance on Component A every time 
+			 you perform corrective maintenance on Component B, then you 
+			 can assign Component B to Maintenance Group 1 and then set 
+			 the preventive task assigned to Component A to be performed 
+			 upon the start of corrective maintenance within Maintenance 
+			 Group 1. See <a href="../../../../content/task_scheduling.htm">Task Scheduling</a> 
+			 for more information on how tasks can be scheduled.</li>
+        </ul>
+        <p class="Note"><span style="font-weight: bold;font-style: italic;">Note:</span> 
+		 When you specify a maintenance group for a subdiagram block, it 
+		 applies at the subdiagram level rather than to the individual 
+		 blocks within the subdiagram; for example, the subdiagram block 
+		 is considered "down" only if some event within it causes 
+		 the entire subsystem modeled by the diagram to go down.</p>
+    </body>
+</html>

@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" class="_Skins_HTML5___Side_Navigation" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../" data-mc-has-content-body="True" data-mc-toc-path="Life Data Analysis Folios|Weibull++ Life Data Folios" data-mc-conditions="Primary.Weibull" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic;Default" data-mc-preload-images="false" data-mc-in-preview-mode="false">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><title>Weibull++ Life Data Folio Analysis Settings</title>
+        <script type="text/javascript" async="async" src="" data-consent-src="https://www.googletagmanager.com/gtag/js?id=UA-73405023-4" data-category-consent="cookie_cat_statistic">
+        </script>
+        <link href="../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/foundation.6.2.3.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <style>/*&lt;meta /&gt;*/
+
+.button.previous-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.next-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.separator-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.print-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.needs-pie
+{
+	behavior: url('../Resources/Scripts/PIE-no-motw.htc');
+}
+
+</style>
+        <link href="resources/stylesheets/styles.css" rel="stylesheet" type="text/css" />
+        <script src="../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../Resources/Scripts/purify.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.config.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/foundation.6.2.3_custom.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/plugins.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/MadCapAll.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="https://code.jquery.com/jquery-2.2.4.min.js">
+        </script>
+        <script>/*<![CDATA[*/
+			if (window.location.hostname == 'help.reliasoft.com') {
+			const head = document.getElementsByTagName('head')[0];
+			const script = document.createElement('script');
+			script.type = 'text/javascript';
+			script.src = 'https://policy.app.cookieinformation.com/uc.js';
+			head.appendChild(script);
+			}/*]]>*/
+		</script>
+        <script type="text/javascript">/* <![CDATA[ */
+			window.dataLayer = window.dataLayer || [];
+			function gtag(){dataLayer.push(arguments);}
+			gtag('js', new Date());
+
+			gtag('config', 'UA-73405023-4');
+		/* ]]> */</script>
+        <script type="text/javascript" data-category-consent="cookie_cat_statistic">/* <![CDATA[ */	
+			$(document).ready(function(){
+			/* ----- record search terms with no results ------ */      
+			if($(".total-results").length == 0) {
+			/* not search results page */
+			} else {
+			/* check for any DOM changes in results number */
+			$(".total-results").on('DOMSubtreeModified', function () {
+			var totalResults = $(this).text();
+			/* strip quotes from term string */
+			var searchTerm = $(".query").text().replace(/\"/g, "");
+			/* if results number equals zero, send analytics event */
+			if (totalResults == "0") {
+			gtag('event', 'No results', {
+			'event_category': 'search',
+			'event_label': searchTerm,
+			});
+			}
+			});
+			}
+			});
+		/* ]]> */</script>
+    </head>
+    <body>
+        <div class="foundation-wrap off-canvas-wrapper">
+            <div class="off-canvas-wrapper-inner" data-off-canvas-wrapper="">
+                <aside class="off-canvas position-left" role="navigation" id="offCanvas" data-off-canvas="" data-position="left" data-mc-ignore="true">
+                    <ul class="off-canvas-accordion vertical menu off-canvas-list" data-accordion-menu="" data-mc-back-link="Back" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="True" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True">
+                    </ul>
+                </aside>
+                <div class="off-canvas-content inner-wrap" data-off-canvas-content="">
+                    <div data-sticky-container="" class="title-bar-container">
+                        <nav class="title-bar tab-bar sticky" role="banner" data-sticky="" data-options="marginTop:0" style="width:100%" data-sticky-on="only screen and (max-width: 1279px)" data-mc-ignore="true"><a class="skip-to-content fluid-skip showOnFocus" href="#">Skip To Main Content</a>
+                            <div class="middle title-bar-section outer-row clearfix">
+                                <div class="menu-icon-container relative clearfix">
+                                    <div class="central-account-wrapper">
+                                        <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                            <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                                <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <button class="menu-icon" aria-label="Show Navigation Panel" data-toggle="offCanvas"><span></span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="title-bar-layout outer-row">
+                                <div class="logo-wrapper"><a class="logo" href="current_application_intro.htm" alt="Logo"></a>
+                                </div>
+                                <div class="navigation-wrapper nocontent">
+                                    <ul class="navigation clearfix" role="navigation" data-mc-css-tree-node-has-children="has-children" data-mc-css-sub-menu="sub-menu" data-mc-expand-event="mouseenter" data-mc-top-nav-menu="True" data-mc-max-depth="3" data-mc-include-icon="False" data-mc-include-indicator="False" data-mc-include-children="True" data-mc-include-siblings="True" data-mc-include-parent="True" data-mc-toc="True">
+                                        <li class="placeholder" style="visibility:hidden"><a>placeholder</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="central-account-wrapper">
+                                    <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                        <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                            <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="nav-search-wrapper">
+                                    <div class="nav-search row">
+                                        <form class="search" action="#">
+                                            <div class="search-bar search-bar-container needs-pie">
+                                                <input class="search-field needs-pie" type="search" aria-label="Search Field" placeholder="Search" />
+                                                <div class="search-filter-wrapper"><span class="invisible-label" id="search-filters-label">Filter: </span>
+                                                    <div class="search-filter" aria-haspopup="true" aria-controls="sf-content" aria-expanded="false" aria-label="Search Filter" title="All Files" role="button" tabindex="0">
+                                                    </div>
+                                                    <div class="search-filter-content" id="sf-content">
+                                                        <ul>
+                                                            <li>
+                                                                <button class="mc-dropdown-item" aria-labelledby="search-filters-label filterSelectorLabel-00001"><span id="filterSelectorLabel-00001">All Files</span>
+                                                                </button>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                                <div class="search-submit-wrapper" dir="ltr">
+                                                    <div class="search-submit" title="Search" role="button" tabindex="0"><span class="invisible-label">Submit Search</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </nav>
+                    </div>
+                    <div class="main-section">
+                        <div class="row outer-row sidenav-layout">
+                            <nav class="sidenav-wrapper">
+                                <div class="sidenav-container">
+                                    <ul class="off-canvas-accordion vertical menu sidenav" data-accordion-menu="" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu accordion-menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="False" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True" data-mc-side-nav-menu="True">
+                                    </ul>
+                                </div>
+                            </nav>
+                            <div class="body-container">
+                                <div data-mc-content-body="True">
+                                    <p class="page-title"> <span class="mc-variable Primary.Product variable">Weibull++</span> Version <span class="mc-variable Primary.Version4digit variable">2023</span> <span class="mc-variable Primary.Publication variable">Online Help</span></p>
+                                    <div class="nocontent">
+                                        <div class="MCBreadcrumbsBox_0 breadcrumbs" role="navigation" aria-label="Breadcrumbs" data-mc-breadcrumbs-divider=" / " data-mc-breadcrumbs-count="3" data-mc-toc="True"><span class="MCBreadcrumbsPrefix"> </span>
+                                        </div>
+                                    </div>
+                                    <div class="buttons popup-container clearfix topicToolbarProxy mc-component nocontent" style="mc-topic-toolbar-items: Home PreviousTopic NextTopic Back Forward Separator Print;">
+                                        <div class="button-group-container-left">
+                                            <button class="button needs-pie previous-topic-button" title="Navigate previous" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate previous">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <button class="button needs-pie next-topic-button" title="Navigate next" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate next">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <div class="button-separator">
+                                            </div>
+                                            <button class="button needs-pie print-button" title="Print">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Print">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div role="main" id="mc-main-content">
+                                        <div class="wrapper">
+                                            <div class="leftCol">
+                                                <h1><span class="mc-variable System.Title variable">Weibull++ Life Data Folio Analysis Settings</span>
+                                                </h1>
+                                                <p>The Analysis page of the Weibull++ life data folio control panel 
+		 includes the settings that are also displayed on the <a href="weibull_standard_folio_control_panel.htm">Main 
+		 page</a>, along with any additional settings that may be applicable 
+		 for the current data sheet. This topic provides a brief description 
+		 of all the settings. For the background theory of each analysis 
+		 method, the ReliaWiki resource portal provides more information 
+		 at: <a href="http://www.reliawiki.org/index.php/Parameter Estimation" target="_blank">http://www.reliawiki.org/index.php/Parameter 
+		 Estimation</a>.</p>
+                                                <p>The Analysis page of the Weibull++ life data folio control panel 
+		 contains the following settings:</p>
+                                                <ul style="list-style: disc;">
+                                                    <li><a name="analysis_method" id="analysis_method"></a><span style="font-weight: bold;">Analysis Method</span> sets the 
+			 method for estimating the parameters of your chosen distribution. 
+			 There are four options to choose from: rank regression on 
+			 X (RRX), rank regression on Y (RRY), non-linear rank regression 
+			 (NLRR) and maximum likelihood estimation (MLE). Note that:
+                   <ul style="list-style: disc;"><li>For free-form data, the only analysis methods available 
+				 are RRX and RRY.</li><li>The NLRR method is available only when you choose 
+				 the 3-parameter Weibull distribution.<br /><br />				As a rule of thumb, data sets with small sample sizes and 
+				 mostly complete data may be best analyzed with rank regression, 
+				 while MLE may be more appropriate for data sets with a 
+				 high proportion of suspensions, interval data or many 
+				 observed failures. This is because the MLE method is based 
+				 on the likelihood function, which considers each time-to-suspension 
+				 in the estimate of the parameters, unlike in rank regression 
+				 where the solution is based on the plotting positions 
+				 of the times-to-failure data. However, the MLE solution 
+				 tends to be badly biased (statistically distorted) when 
+				 performed on small sample sizes. As the sample size gets 
+				 larger, the difference between the two methods become 
+				 less important. To determine whether your sample size 
+				 is large enough for MLE, you will need to take into account 
+				 factors such as the amount of variability in your data 
+				 set and the acceptable level of risk or margin of error 
+				 in your calculations.<br /><br />				When choosing between rank regression on X (RRX) and rank 
+				 regression on Y (RRY), note that data are best analyzed 
+				 when regressed in the direction of uncertainty. For example, 
+				 in reliability tests, the times-to-failure (x-axis) vary 
+				 from test to test but the probabilities of failure (y-axis) 
+				 remain consistent. Therefore, if the uncertainty is on 
+				 the times-to-failure data, RRX may be the preferred analysis 
+				 method.<br /><br />				On the other hand, in situations where the time value (x-axis) 
+				 is known but the probability of failure (y-axis) varies 
+				 for each time value, the RRY method may be the appropriate 
+				 choice because the uncertainty is on the unreliability 
+				 estimates.</li></ul></li>
+                                                    <li><a name="rank_method" id="rank_method"></a><span style="font-weight: bold;">Rank 
+			 Method</span> sets the method for calculating the unreliability 
+			 estimates of the times-to-failure data. There are two options 
+			 available: median ranks and the Kaplan-Meier estimator.<br /><br />			The median ranks method assigns unreliability estimates based 
+			 on the failure order number and the cumulative binomial distribution. 
+			 Alternatively, the Kaplan-Meier estimator uses the product 
+			 of the surviving fractions, producing a modified empirical 
+			 distribution. In general, the median ranks method is preferable 
+			 and more widely used for unreliability estimation. Thus, it 
+			 is a good idea to use the median ranks method unless one has 
+			 a specific reason to use the Kaplan-Meier methodology.</li>
+                                                    <li><span style="font-weight: bold;">Use RS Regression Method</span> 
+			 uses ReliaSoft's ranking method (RRM). This option is automatically 
+			 selected when you have interval censored data in the data 
+			 sheet; otherwise, the software will use the default standard 
+			 ranking method (SRM). The RRM method provides a more accurate 
+			 estimate of the time the failure occurred in the interval 
+			 by iteratively recomputing the failure times and the ranks 
+			 until the parameter values converge. For exact times-to-failure data, there is no difference in the 
+			 results between the SRM and RRM methods. The ReliaWiki resource 
+			 portal provides more information on the RRM method at: <a href="http://www.reliawiki.org/index.php/ReliaSoft%27s_Alternate_Ranking_Method" target="_blank">http://www.reliawiki.org/index.php/ReliaSoft's 
+			 Alternate Ranking Method</a>.</li>
+                                                    <li><a name="confidence_bounds_methods" id="confidence_bounds_methods"></a><span style="font-weight: bold;">Confidence Bounds Method</span> 
+			 sets the method for calculating the confidence bounds. The 
+			 methods available depend on your chosen distribution method 
+			 or analysis method. (Note that confidence bounds calculations 
+			 are not available for free-form data.) The ReliaWiki resource 
+			 portal provides more information on the background theory 
+			 of confidence bounds at: <a href="http://www.reliawiki.org/index.php/Confidence_Bounds" target="_blank">http://www.reliawiki.org/index.php/Confidence 
+			 Bounds</a>.
+                   <ul style="list-style: disc;"><li>The Fisher Matrix method is the standard way of 
+				 calculating confidence bounds and it is the default method 
+				 in the software. For data sets with a large number of 
+				 data points, there is no significant difference in the 
+				 results between the Fisher Matrix method and the likelihood 
+				 ratio method; however, when working with very small sample 
+				 sizes, the Likelihood Ratio method may be more accurate.</li><li>The Bayesian method calculates the confidence bounds 
+				 by analyzing prior information about the assumed distribution’s 
+				 parameters, along with sample data in order to evaluate 
+				 the amount of uncertainty in the estimated values.</li><li>The Beta-Binomial method is a non-parametric approach 
+				 to confidence bounds calculations, meaning that no underlying 
+				 distribution is assumed. This method can be used only 
+				 with the mixed Weibull distribution.</li></ul></li>
+                                                    <li><span style="font-weight: bold;">Sort before calculation</span> 
+			 sorts the failure/suspension times in the data sheet in ascending 
+			 order. This will not affect the results of the calculation 
+			 because, in life data folios, all data points are assumed 
+			 to be independent and identically distributed (i.i.d.).</li>
+                                                    <li><span style="font-weight: bold;"><a name="Grouped_Data_Settings" id="Grouped_Data_Settings"></a>Grouped 
+			 Data Settings</span> affect how the unreliability estimates 
+			 (median ranks or Kaplan-Meier estimates) are plotted on the 
+			 probability plot. These settings are available only when working 
+			 with grouped data.</li>
+                                                </ul>
+                                                <p style="text-align: center;">
+                                                    <img src="images/weibull_control_panel_analysis_page_group.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <p class="indent-level1">When using rank regression with grouped 
+		 data, the software will plot only the data points that correspond 
+		 to the highest median rank position in each group. For example, 
+		 for two groups of data with 10 units each, the software will plot 
+		 only two data points: the 10th rank position out of 20 and the 
+		 20th rank position out of 20. The regression line is then fitted 
+		 to these two points. When you select the <span style="font-weight: bold;">Ungroup 
+		 on regression</span> check box, the software will plot each individual 
+		 data point in the group. The regression line is then fitted to 
+		 all the data points. In general, grouped data analysis provides 
+		 parameter estimates that have wider confidence bounds, while ungrouped 
+		 data analysis provides parameter estimates with much narrower 
+		 confidence bounds. The ReliaWiki resource portal provides more 
+		 information about using rank regression with grouped data at: 
+		 <a href="http://www.reliawiki.org/index.php/Grouped_Data_Parameter_Estimation" target="_blank">http://www.reliawiki.org/index.php/Grouped 
+		 Data Parameter Estimation</a>.</p>
+                                                <p class="indent-level1">When using MLE analysis, the <span style="font-weight: bold;">Ungroup 
+		 on MLE</span> check box ungroups the data during calculations 
+		 and then plots all the data points in each group on the probability 
+		 plot; however, the solution of the line is obtained from the likelihood 
+		 function and not by the plotting positions of the data points. 
+		 Therefore, the line is not expected to track the points on the 
+		 plot. This option is useful for adjusting the way the grouped 
+		 data points are displayed on the MLE probability plot.</p>
+                                                <p class="Note-indent1"><span style="font-weight: bold;font-style: italic;">Note:</span> 
+		 When working with grouped failure data, you have to be cautious 
+		 about ungrouping the data. In grouped data, it is assumed that 
+		 the failures occur at some time in the interval between the previous 
+		 and the current time-to-failure. For example, for a group of 10 
+		 units with a failure time of 100 the software will assume that 
+		 the 10 units failed between 0 and 100 hours. If you select the 
+		 <span style="font-weight: bold;">Ungroup on regression</span> 
+		 check box, the software will treat the 10 units as failures that 
+		 occur at exactly 100 hours.</p>
+                                                <ul style="list-style: disc;">
+                                                    <li><span style="font-weight: bold;">Biasing</span> is available 
+			 when you select the 2-parameter Weibull distribution with 
+			 MLE analysis, and only if the Bayesian confidence bounds method 
+			 is not selected.</li>
+                                                </ul>
+                                                <p style="text-align: center;">
+                                                    <img src="images/weibull_control_panel_analysis_page_biasing.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <p class="indent-level1">The MLE method is known to obtain biased 
+		 (statistically distorted) estimates when performed on small sample 
+		 sizes. The <span style="font-weight: bold;">Unbias parameters</span> 
+		 check box corrects the biased estimate of the Weibull beta parameter 
+		 due to the MLE sampling error. Weibull++ uses the correction factor 
+		 proposed by Ross and Hirose to unbias both censored and non-censored 
+		 data. The ReliaWiki resource portal provides more information 
+		 about the correction factors at: <a href="http://www.reliawiki.org/index.php/The_Weibull_Distribution#Unbiased_MLE" target="_blank">http://www.reliawiki.org/index.php/The_Weibull_Distribution#Unbiased_MLE</a>.</p>
+                                                <!-- closing leftCol div -->
+                                            </div>
+                                            <div class="rightCol" data-mc-conditions="Primary.online_only">
+                                                <h4>Related Topics and Links</h4>
+                                                <ul class="related_topics_internal">
+                                                    <li style="text-align: left;"><a href="weibull_standard_folio_control_panel.htm">Weibull++ 
+			 Life Data Folio Control Panel</a>
+                                                    </li>
+                                                </ul>
+                                                <ul class="related_topics_external">
+                                                    <li style="text-align: left;">
+                                                        <img src="images/icon_external_reference_book.png" alt="" style="border: none;" border="0" />&#160;<a href="http://www.reliawiki.org/index.php/Parameter Estimation" target="_blank">ReliaWiki: 
+			 Parameter Estimation</a></li>
+                                                    <li style="text-align: left;">
+                                                        <img src="images/icon_external_reference_book.png" alt="" style="border: none;" border="0" />&#160;<a href="http://www.reliawiki.org/index.php/Confidence Bounds" target="_blank">ReliaWiki: 
+			 Confidence Bounds</a></li>
+                                                </ul>
+                                                <!-- closing rightCol div -->
+                                            </div>
+                                            <!-- closing wrapper div -->
+                                        </div>
+                                    </div>
+                                    <p class="footer-text"><a href="copyright.htm"><span style="text-decoration: none;">© </span><span class="mc-variable Primary.Year variable">2023</span><span style="text-decoration: none;"> </span><span class="mc-variable Primary.Company variable">Hottinger Bruel &amp; Kjaer Inc.</span><span style="text-decoration: none;"> All rights reserved.</span></a>
+                                    </p>
+                                    <script type="text/javascript">/*<![CDATA[*/$('a[target="_blank"]').attr("rel", "noopener");/*]]>*/</script>
+                                </div>
+                            </div>
+                        </div>
+                    </div><a data-close="true"></a>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>

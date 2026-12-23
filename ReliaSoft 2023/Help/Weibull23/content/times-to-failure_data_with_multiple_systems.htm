@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" class="_Skins_HTML5___Side_Navigation" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../" data-mc-has-content-body="True" data-mc-toc-path="Reliability Growth Analysis (RGA) Folios|Reliability Growth Data Folio|Data Types" data-mc-conditions="Primary.RGA" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic;Default" data-mc-preload-images="false" data-mc-in-preview-mode="false">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><title>Times-to-Failure Data from Multiple Systems</title>
+        <script type="text/javascript" async="async" src="" data-consent-src="https://www.googletagmanager.com/gtag/js?id=UA-73405023-4" data-category-consent="cookie_cat_statistic">
+        </script>
+        <link href="../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/foundation.6.2.3.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <style>/*&lt;meta /&gt;*/
+
+.button.previous-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.next-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.separator-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.print-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.needs-pie
+{
+	behavior: url('../Resources/Scripts/PIE-no-motw.htc');
+}
+
+</style>
+        <link href="resources/stylesheets/styles.css" rel="stylesheet" type="text/css" />
+        <script src="../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../Resources/Scripts/purify.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.config.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/foundation.6.2.3_custom.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/plugins.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/MadCapAll.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="https://code.jquery.com/jquery-2.2.4.min.js">
+        </script>
+        <script>/*<![CDATA[*/
+			if (window.location.hostname == 'help.reliasoft.com') {
+			const head = document.getElementsByTagName('head')[0];
+			const script = document.createElement('script');
+			script.type = 'text/javascript';
+			script.src = 'https://policy.app.cookieinformation.com/uc.js';
+			head.appendChild(script);
+			}/*]]>*/
+		</script>
+        <script type="text/javascript">/* <![CDATA[ */
+			window.dataLayer = window.dataLayer || [];
+			function gtag(){dataLayer.push(arguments);}
+			gtag('js', new Date());
+
+			gtag('config', 'UA-73405023-4');
+		/* ]]> */</script>
+        <script type="text/javascript" data-category-consent="cookie_cat_statistic">/* <![CDATA[ */	
+			$(document).ready(function(){
+			/* ----- record search terms with no results ------ */      
+			if($(".total-results").length == 0) {
+			/* not search results page */
+			} else {
+			/* check for any DOM changes in results number */
+			$(".total-results").on('DOMSubtreeModified', function () {
+			var totalResults = $(this).text();
+			/* strip quotes from term string */
+			var searchTerm = $(".query").text().replace(/\"/g, "");
+			/* if results number equals zero, send analytics event */
+			if (totalResults == "0") {
+			gtag('event', 'No results', {
+			'event_category': 'search',
+			'event_label': searchTerm,
+			});
+			}
+			});
+			}
+			});
+		/* ]]> */</script>
+    </head>
+    <body>
+        <div class="foundation-wrap off-canvas-wrapper">
+            <div class="off-canvas-wrapper-inner" data-off-canvas-wrapper="">
+                <aside class="off-canvas position-left" role="navigation" id="offCanvas" data-off-canvas="" data-position="left" data-mc-ignore="true">
+                    <ul class="off-canvas-accordion vertical menu off-canvas-list" data-accordion-menu="" data-mc-back-link="Back" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="True" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True">
+                    </ul>
+                </aside>
+                <div class="off-canvas-content inner-wrap" data-off-canvas-content="">
+                    <div data-sticky-container="" class="title-bar-container">
+                        <nav class="title-bar tab-bar sticky" role="banner" data-sticky="" data-options="marginTop:0" style="width:100%" data-sticky-on="only screen and (max-width: 1279px)" data-mc-ignore="true"><a class="skip-to-content fluid-skip showOnFocus" href="#">Skip To Main Content</a>
+                            <div class="middle title-bar-section outer-row clearfix">
+                                <div class="menu-icon-container relative clearfix">
+                                    <div class="central-account-wrapper">
+                                        <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                            <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                                <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <button class="menu-icon" aria-label="Show Navigation Panel" data-toggle="offCanvas"><span></span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="title-bar-layout outer-row">
+                                <div class="logo-wrapper"><a class="logo" href="current_application_intro.htm" alt="Logo"></a>
+                                </div>
+                                <div class="navigation-wrapper nocontent">
+                                    <ul class="navigation clearfix" role="navigation" data-mc-css-tree-node-has-children="has-children" data-mc-css-sub-menu="sub-menu" data-mc-expand-event="mouseenter" data-mc-top-nav-menu="True" data-mc-max-depth="3" data-mc-include-icon="False" data-mc-include-indicator="False" data-mc-include-children="True" data-mc-include-siblings="True" data-mc-include-parent="True" data-mc-toc="True">
+                                        <li class="placeholder" style="visibility:hidden"><a>placeholder</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="central-account-wrapper">
+                                    <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                        <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                            <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="nav-search-wrapper">
+                                    <div class="nav-search row">
+                                        <form class="search" action="#">
+                                            <div class="search-bar search-bar-container needs-pie">
+                                                <input class="search-field needs-pie" type="search" aria-label="Search Field" placeholder="Search" />
+                                                <div class="search-filter-wrapper"><span class="invisible-label" id="search-filters-label">Filter: </span>
+                                                    <div class="search-filter" aria-haspopup="true" aria-controls="sf-content" aria-expanded="false" aria-label="Search Filter" title="All Files" role="button" tabindex="0">
+                                                    </div>
+                                                    <div class="search-filter-content" id="sf-content">
+                                                        <ul>
+                                                            <li>
+                                                                <button class="mc-dropdown-item" aria-labelledby="search-filters-label filterSelectorLabel-00001"><span id="filterSelectorLabel-00001">All Files</span>
+                                                                </button>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                                <div class="search-submit-wrapper" dir="ltr">
+                                                    <div class="search-submit" title="Search" role="button" tabindex="0"><span class="invisible-label">Submit Search</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </nav>
+                    </div>
+                    <div class="main-section">
+                        <div class="row outer-row sidenav-layout">
+                            <nav class="sidenav-wrapper">
+                                <div class="sidenav-container">
+                                    <ul class="off-canvas-accordion vertical menu sidenav" data-accordion-menu="" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu accordion-menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="False" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True" data-mc-side-nav-menu="True">
+                                    </ul>
+                                </div>
+                            </nav>
+                            <div class="body-container">
+                                <div data-mc-content-body="True">
+                                    <p class="page-title"> <span class="mc-variable Primary.Product variable">Weibull++</span> Version <span class="mc-variable Primary.Version4digit variable">2023</span> <span class="mc-variable Primary.Publication variable">Online Help</span></p>
+                                    <div class="nocontent">
+                                        <div class="MCBreadcrumbsBox_0 breadcrumbs" role="navigation" aria-label="Breadcrumbs" data-mc-breadcrumbs-divider=" / " data-mc-breadcrumbs-count="3" data-mc-toc="True"><span class="MCBreadcrumbsPrefix"> </span>
+                                        </div>
+                                    </div>
+                                    <div class="buttons popup-container clearfix topicToolbarProxy mc-component nocontent" style="mc-topic-toolbar-items: Home PreviousTopic NextTopic Back Forward Separator Print;">
+                                        <div class="button-group-container-left">
+                                            <button class="button needs-pie previous-topic-button" title="Navigate previous" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate previous">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <button class="button needs-pie next-topic-button" title="Navigate next" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate next">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <div class="button-separator">
+                                            </div>
+                                            <button class="button needs-pie print-button" title="Print">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Print">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div role="main" id="mc-main-content">
+                                        <div class="wrapper">
+                                            <div class="leftCol">
+                                                <h1><span class="mc-variable System.Title variable">Times-to-Failure Data from Multiple Systems</span>
+                                                </h1>
+                                                <p><span style="font-style: italic;">For reliability growth data analysis 
+ only</span>.</p>
+                                                <p>The multiple systems data types are for analyzing failure times 
+		 from multiple identical systems (where the data set from each 
+		 system is identified by the specific System ID). In multiple systems 
+		 analysis, Weibull++ combines the operating hours of the systems 
+		 to create a single <span style="font-style: italic;">equivalent 
+		 system</span>, which allows you to evaluate all the failures and 
+		 fixes that occurred during testing. The parameters of the equivalent 
+		 system, along with the results of the <a href="statistical_tests.htm">goodness-of-fit 
+		 tests</a> for that system, are calculated automatically when you 
+		 analyze the data sheet. Any plots generated for the data set and 
+		 analyses via the Quick Calculation Pad will be also based on the 
+		 equivalent system.</p>
+                                                <p>There is a choice of four data sheets depending on how the operating 
+		 times of the systems are determined:</p>
+                                                <ul style="list-style: disc;">
+                                                    <li><a href="#Multiple_Systems_-_Known_Operating_Times__D-TM_">Multiple 
+			 Systems - Known Operating Times</a>
+                                                    </li>
+                                                    <li><a href="#Multiple_Systems_-_Concurrent_Operating_Times__D-MS_">Multiple 
+			 Systems - Concurrent Operating Times</a>
+                                                    </li>
+                                                    <li><a href="#Multiple_Systems_with_Dates__D-MS_">Multiple 
+			 Systems with Dates</a>
+                                                    </li>
+                                                    <li><a href="#Multiple_Systems_with_Event_Codes__EC-MS_">Multiple 
+			 Systems with Event Codes</a>
+                                                    </li>
+                                                </ul>
+                                                <p>In all these data sheets, the operating time of the failed system 
+		 is recorded for each failure. The following table summarizes how 
+		 these data sheets obtain or estimate the operating times of the 
+		 other non-failed systems.</p>
+                                                <table class="AllBorders" cellspacing="0" align="center">
+                                                    <col style="width: 25%;" />
+                                                    <col style="width: 45%;" />
+                                                    <col style="width: 15%;" />
+                                                    <col style="width: 15%;" />
+                                                    <tr class="t1st">
+                                                        <td>
+                                                            <p>Data Type</p>
+                                                        </td>
+                                                        <td>
+                                                            <p>Operating Times of Non-Failed Systems</p>
+                                                        </td>
+                                                        <td>
+                                                            <p>All systems must operate at same rate?</p>
+                                                        </td>
+                                                        <td>
+                                                            <p>All systems must start the test at the same time?</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="t2Row">
+                                                        <td class="t1Col">
+                                                            <p style="text-align: left;">Known Operating 
+				 Times</p>
+                                                        </td>
+                                                        <td class="t2Col">
+                                                            <p style="text-align: left;">User provides 
+				 the exact operating times for both failed system and all 
+				 other non-failed systems.</p>
+                                                        </td>
+                                                        <td colspan="2" class="t1Col">
+                                                            <p style="text-align: center;">No</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="t1Row">
+                                                        <td class="t1Col">
+                                                            <p style="text-align: left;">Concurrent 
+				 Operating Times</p>
+                                                        </td>
+                                                        <td class="t2Col">
+                                                            <p style="text-align: left;">Weibull++ 
+				 uses the failure time of the failed system as the operating 
+				 times of the non-failed systems.</p>
+                                                        </td>
+                                                        <td colspan="2" class="t1Col">
+                                                            <p style="text-align: center;">Yes</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="t2Row">
+                                                        <td class="t1Col">
+                                                            <p style="text-align: left;">Multiple 
+				 Systems with Dates</p>
+                                                        </td>
+                                                        <td class="t2Col">
+                                                            <p style="text-align: left;">Weibull++ 
+				 uses calendar dates to estimate the operating times of 
+				 non-failed systems based on their average daily usage 
+				 rate for the relevant time period.</p>
+                                                        </td>
+                                                        <td colspan="2" class="t1Col">
+                                                            <p style="text-align: center;">No</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="t1Row">
+                                                        <td class="t1Col">
+                                                            <p style="text-align: left;">Multiple 
+				 Systems with Event Codes</p>
+                                                        </td>
+                                                        <td class="t2Col">
+                                                            <p style="text-align: left;"><span style="font-style: italic;">Same 
+				 as "Concurrent Operating Times."</span>
+                                                            </p>
+                                                        </td>
+                                                        <td colspan="2" class="t1Col">
+                                                            <p style="text-align: center;">Yes</p>
+                                                        </td>
+                                                    </tr>
+                                                </table>
+                                                <p>If you will assume that when failures are found the same set 
+		 of fixes is applied to all of the systems at the same time (<a href="traditional_reliability_growth_analysis.htm">traditional 
+		 reliability growth analysis</a>), then you can use the <span style="font-weight: bold;">Crow-AMSAA 
+		 (NHPP)</span> or <span style="font-weight: bold;">Duane</span> 
+		 models. Once the fix has been implemented for all systems, the 
+		 test is resumed; therefore, each row in the data sheet will represent 
+		 a different design configuration.</p>
+                                                <p>If you want to account for different fix strategies used for 
+		 different failure modes (<a href="analysis_with_the_crow_extended_model.htm">growth 
+		 projections analysis</a>), choose the <span style="font-weight: bold;">Crow 
+		 Extended</span> model. You will be required to identify and classify 
+		 the failure mode responsible for each failure (i.e., A = no fix, 
+		 BC = fixed during test or BD = delayed fix), as well as specify 
+		 the effectiveness factor for each delayed fix.</p>
+                                                <p>When you select the Crow Extended model, the <span style="font-weight: bold;">Classification</span> 
+ and <span style="font-weight: bold;">Mode</span> columns will be inserted 
+ into the data sheet. You can also manually insert or remove these columns 
+ by choosing <span style="font-weight: bold;">Growth Data &gt; Format and 
+ View &gt; [Insert Columns/Delete Columns] &gt; Projections</span>. The 
+ Crow Extended model and mode classifications are discussed in <a href="failure_mode_classifications.htm">Failure 
+ Mode Classifications</a>.</p>
+                                                <p>By default, all data sheets include a <span style="font-weight: bold;">Comments</span> 
+ column for logging any pertinent information about each row of data. You 
+ can add a second comments column or delete the columns by choosing <span style="font-weight: bold;">Growth Data &gt; Format and View &gt; [Insert 
+ Columns/Delete Columns] &gt; Comments</span>. The information in these 
+ columns does not affect the calculations in the folio.</p>
+                                                <p>See also <a href="minimum_data_requirements_-_times-to-failure_data.htm">Minimum 
+		 Data Requirements for Times-to-Failure Data</a>.</p>
+                                                <h2><a name="Multiple_Systems_-_Known_Operating_Times__D-TM_" id="Multiple_Systems_-_Known_Operating_Times__D-TM_"></a>Multiple 
+		 Systems - Known Operating Times</h2>
+                                                <p>The Known Operating Times data type is used for situations when 
+		 multiple identical systems are tested and the exact operating 
+		 times for all systems are known. When a failure occurs in any 
+		 of the systems, the exact operating times for all systems (both 
+		 failed and non-failed) are recorded. The analysis assumes that 
+		 the fixes are applied to all of the systems at the same time so 
+		 they continue to have the same configuration.</p>
+                                                <p>The <span style="font-weight: bold;">Time System [x]</span> 
+		 columns are for recording the failure times/operating times of 
+		 the units. The times can be cumulative (where each row shows the 
+		 total amount of time when the failure occurred) or non-cumulative 
+		 (where each row shows the incremental time from when the last 
+		 failure occurred). (See <a href="cumulative_vs._non-cumulative_data.htm">Cumulative 
+		 vs. Non-Cumulative Data</a>.) By default, the data sheet is configured 
+		 for two systems. To insert or remove additional columns, choose 
+		 <span style="font-weight: bold;">Growth Data &gt; Format and View 
+		 &gt; [Insert Columns/Delete Columns] &gt; System/Unit</span>.</p>
+                                                <p>The <span style="font-weight: bold;">Failed System ID</span> 
+		 column is for recording the ID number of the system that failed. 
+		 It must be represented by a positive integer.</p>
+                                                <p>The following data sheet shows an example in which the times 
+		 are cumulative. The first failure occurred for System 1 (indicated 
+		 by a 1 in the first column for row 1). At that point, the operating 
+		 times for both systems were recorded — 7 hours for System 1 and 
+		 10 hours for System 2 — and the same fix was applied on both systems. 
+		 The next failure occurred for System 2 (indicated by a 2 in the 
+		 first column for row 2). Once again, the operating times for both 
+		 systems were recorded — 15 hours for System 1 (8 since the last 
+		 event) and 17 hours for System 2 (7 since the last event). The 
+		 rest of the data can be interpreted in a similar manner.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/data_types_d-tm.png" alt="" style="border: none;" border="0" />
+                                                    <br />
+		Multiple Systems - Known Operating Times Data Sheet for<br />
+		Traditional Reliability Growth Analysis (Cumulative)</p>
+                                                <p>The next example shows the same data set, but the times are 
+		 non-cumulative.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/data_types_d-tm_non_cumulative.png" alt="" style="border: none;" border="0" />
+                                                    <br />
+		Multiple Systems - Known Operating Times Data Sheet for<br />
+		Traditional Reliability Growth Analysis (Non-Cumulative)</p>
+                                                <h2><a name="Multiple_Systems_-_Concurrent_Operating_Times__D-MS_" id="Multiple_Systems_-_Concurrent_Operating_Times__D-MS_"></a>Multiple 
+		 Systems - Concurrent Operating Times</h2>
+                                                <p>The Concurrent Operating Times data type is used for situations 
+		 when multiple identical systems are tested but a system’s exact 
+		 operating time can be known only when it fails. The analysis assumes 
+		 that the systems all began with the same configuration, they operate 
+		 concurrently, they accumulate usage at the same rate and they 
+		 receive fixes at the same time. Therefore, when a failure occurs 
+		 in any of the systems, the exact operating time for the failed 
+		 system is recorded and this time is also used as the operating 
+		 times for the other non-failed systems.</p>
+                                                <p>With this data type, you can enter the data in the <a href="normal_view_and_advanced_systems_view.htm">Normal 
+		 View or Advanced Systems View</a>. The following example shows 
+		 the Normal View. The <span style="font-weight: bold;">System ID</span> 
+		 column is for recording the ID of the system that the data point 
+		 relates to. The <span style="font-weight: bold;">Event</span> 
+		 column specifies whether the row represents the start time (S), 
+		 failure time (F) or end time (E) of the system. The <span style="font-weight: bold;">Time 
+		 to Event</span> column is for recording the total cumulative test 
+		 time when the specified event occurred.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/data_types_d-ms.png" alt="" style="border: none;" border="0" />
+                                                    <br />
+		Multiple Systems - Concurrent Operating Times Data Sheet (Normal 
+		 View)<br />
+		for Traditional Reliability Growth Analysis</p>
+                                                <p>The following plot shows the failure times of both systems in 
+		 the example, along with the timeline for their <span style="font-style: italic;">equivalent 
+		 system</span>. When the first failure occurred at 21 hours (System 
+		 A), the total operating time for the test (represented by the 
+		 equivalent system) is 42 hours because there are two systems running 
+		 concurrently. In other words, the analysis multiplies the failure 
+		 time of the failed system by the total number of systems in the 
+		 test to obtain the equivalent operating time. Similarly, the first 
+		 failure of System B (at 83 hours) is shown in the equivalent system 
+		 as occurring at 166 hours.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/multiple_system_plot.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <h2><a name="Multiple_Systems_with_Dates__D-MS_" id="Multiple_Systems_with_Dates__D-MS_"></a>Multiple 
+		 Systems with Dates</h2>
+                                                <p>Like the Concurrent Operating Times data type, the Multiple 
+		 Systems with Dates data type is used for situations when multiple 
+		 identical systems are tested but a system’s exact operating time 
+		 can be known only when it fails. However, this data type can be 
+		 used when the systems did not all begin with the same configuration 
+		 and/or they are not operated concurrently (although it still assumes 
+		 that the fixes are applied to all of the systems at the same time). 
+		 When a failure occurs in any of the systems, the exact operating 
+		 time for the failed system is recorded and the software estimates 
+		 the operating times for the other non-failed systems using the 
+		 exact calendar dates recorded for all events. Specifically, the 
+		 software uses the dates to calculate the average daily usage rate 
+		 of each non-failed system over the relevant time period.</p>
+                                                <p>The data sheet is the same as the Concurrent Operating Times 
+		 data sheet but with a <span style="font-weight: bold;">Date</span> 
+		 column for recording the calendar date of the events. You can 
+		 enter the data in the <a href="normal_view_and_advanced_systems_view.htm">Normal 
+		 View or Advanced Systems View</a>. The following example shows 
+		 a data set in the Normal View.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/data_types_d-ms_dates.png" alt="" style="border: none;" border="0" />
+                                                    <br />
+		Multiple Systems with Dates Data Sheet (Normal View)<br />
+		for Traditional Reliability Growth Analysis</p>
+                                                <p>The following plot shows the failure times of both systems in 
+		 the example, along with the timeline for their <span style="font-style: italic;">equivalent 
+		 system</span>. For example, the plot shows that when System A 
+		 failed on 1/18/2019, it had accumulated 66 hours of operating 
+		 time, but we don’t know the exact operating time for System B 
+		 at that point.</p>
+                                                <p>We do know that when System B failed on 1/15/2019 it had accumulated 
+		 169 hours of test time and then when it failed again on 2/1/2019, 
+		 it had accumulated 213 hours. The total accumulated test time 
+		 of System B between these two periods is 213-169=44 hours.</p>
+                                                <p>If we divide this result by the number of days (17), we obtain 
+		 the average daily usage rate of System B during that period (2.588235 
+		 hours/day).</p>
+                                                <p>This can then be used to estimate the number of hours System 
+		 B accumulated in the 2 days between the first failure of System 
+		 B on 1/15/2019 and the first failure of System A on 1/18/2019 
+		 (2 x 2.5882 = 5.176470 hours).</p>
+                                                <p>Therefore, the analysis assumes that the operating time of System 
+		 B was 174.176470 hours when System A failed on 1/18/2019.</p>
+                                                <p>For the equivalent system, the estimated operating time on 1/18/2019 
+		 is the summation of the observed operating time for System A and 
+		 the estimated operating time for System B, which is 240.176470 
+		 hours.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/multiple_system_with_dates.png" alt="" style="border: none;" border="0" /> &#160;</p>
+                                                <h2><a name="Multiple_Systems_with_Event_Codes__EC-MS_" id="Multiple_Systems_with_Event_Codes__EC-MS_"></a>Multiple 
+		 Systems with Event Codes</h2>
+                                                <p>The Multiple Systems with Event Codes data type is similar to 
+		 the Concurrent Operating Times data type except that it always 
+		 requires you to identify and classify the failure mode responsible 
+		 for each failure (see <a href="failure_mode_classifications.htm">Failure 
+		 Mode Classifications</a>). It also allows you to use codes to 
+		 identify other types of events besides failures (e.g., the time 
+		 when a fix was implemented for a particular failure mode, performance 
+		 or quality issues that can be included or excluded from the analysis, 
+		 etc.). This data type can be used when fixes are not implemented 
+		 simultaneously for all systems. The Crow Extended model is used 
+		 for the analysis.</p>
+                                                <p>With this data type, you can enter the data in the <a href="normal_view_and_advanced_systems_view.htm">Normal 
+		 View or Advanced Systems View</a>. The following example shows 
+		 the Normal View. The <span style="font-weight: bold;">Classification</span> 
+		 and <span style="font-weight: bold;">Mode</span> columns are for 
+		 identifying and classifying the failure mode responsible for each 
+		 failure. The <span style="font-weight: bold;">Event</span> column 
+		 specifies the type of event the data point represents. See <a href="event_codes_for_crow_extended.htm">Event Codes for Crow 
+		 Extended</a> for information on all five possible event types. 
+		 In the following data sheet, S = start time, F = failure time, 
+		 I = the time when the fix for a particular failure mode was implemented, 
+		 P = performance failure, Q = quality failure and E = end time.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/multi-system_w_event_codes_data_sheet.png" alt="" style="border: none;" border="0" />
+                                                    <br />
+		Multiple Systems with Event Codes Data Sheet (Normal View)<br />
+		for Reliability Growth Projections Analysis</p>
+                                                <p>In this case, the process of combining the data set for the 
+		 equivalent system is the same as described above for the Concurrent 
+		 Operating Times data sheet, but with the addition of taking into 
+		 account the time of implemented fixes across different systems. 
+		 The implemented fix time is obtained by computing for the total 
+		 time that the system spent in the same design configuration for 
+		 a particular mode before the implemented fix took place. For these 
+		 plots, the different types of events are shown in different colors: 
+		 failure (red circle), implemented fix (yellow triangle), performance 
+		 failure (blue circle) and quality failure (green diamond).</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/multi-system_w_event_codes_plot.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <p>The ReliaWiki resource portal provides an example that demonstrates 
+		 how the software builds the equivalent system for this data type 
+		 at <a href="http://www.reliawiki.org/index.php/Equivalent_System_Example" target="_blank">http://www.reliawiki.org/index.php/Equivalent_System_Example</a>.</p>
+                                                <!-- closing leftCol div -->
+                                            </div>
+                                            <div class="rightCol" data-mc-conditions="Primary.online_only">
+                                                <h4>Related Topics and Links</h4>
+                                                <ul class="related_topics_internal">
+                                                    <li style="text-align: left;"><a href="times-to-failure_data.htm">Times-to-Failure 
+			 Data</a>
+                                                    </li>
+                                                    <li style="text-align: left;"><a href="rga_data_types.htm">Reliability 
+			 Growth Data Types</a>
+                                                    </li>
+                                                    <li style="text-align: left;"><a href="cumulative_vs._non-cumulative_data.htm">Cumulative 
+			 vs. Non-Cumulative Data</a>
+                                                    </li>
+                                                    <li style="text-align: left;"><a href="normal_view_and_advanced_systems_view.htm">Normal 
+			 View or Advanced Systems View</a>
+                                                    </li>
+                                                    <li style="text-align: left;"><a href="transfer_to_new_data_type.htm">Transfer 
+			 to New Data Type</a>
+                                                    </li>
+                                                </ul>
+                                                <!-- closing rightCol div -->
+                                            </div>
+                                            <!-- closing wrapper div -->
+                                        </div>
+                                    </div>
+                                    <p class="footer-text"><a href="copyright.htm"><span style="text-decoration: none;">© </span><span class="mc-variable Primary.Year variable">2023</span><span style="text-decoration: none;"> </span><span class="mc-variable Primary.Company variable">Hottinger Bruel &amp; Kjaer Inc.</span><span style="text-decoration: none;"> All rights reserved.</span></a>
+                                    </p>
+                                    <script type="text/javascript">/*<![CDATA[*/$('a[target="_blank"]').attr("rel", "noopener");/*]]>*/</script>
+                                </div>
+                            </div>
+                        </div>
+                    </div><a data-close="true"></a>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>

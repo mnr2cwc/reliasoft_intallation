@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" class="_Skins_HTML5___Side_Navigation" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../" data-mc-has-content-body="True" data-mc-toc-path="Life Data and Life-Stress Data Analysis Folios|Comparison Folios| One-Way ANOVA Folio" data-mc-conditions="Primary.doe,Primary.ALTA,Primary.Weibull" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic;Default" data-mc-preload-images="false" data-mc-in-preview-mode="false">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><title>One-Way ANOVA Example</title>
+        <script type="text/javascript" async="async" src="" data-consent-src="https://www.googletagmanager.com/gtag/js?id=UA-73405023-4" data-category-consent="cookie_cat_statistic">
+        </script>
+        <link href="../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/foundation.6.2.3.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <style>/*&lt;meta /&gt;*/
+
+.button.previous-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.next-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.separator-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.print-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.needs-pie
+{
+	behavior: url('../Resources/Scripts/PIE-no-motw.htc');
+}
+
+</style>
+        <link href="resources/stylesheets/styles.css" rel="stylesheet" type="text/css" />
+        <script src="../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../Resources/Scripts/purify.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.config.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/foundation.6.2.3_custom.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/plugins.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/MadCapAll.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="https://code.jquery.com/jquery-2.2.4.min.js">
+        </script>
+        <script>/*<![CDATA[*/
+			if (window.location.hostname == 'help.reliasoft.com') {
+			const head = document.getElementsByTagName('head')[0];
+			const script = document.createElement('script');
+			script.type = 'text/javascript';
+			script.src = 'https://policy.app.cookieinformation.com/uc.js';
+			head.appendChild(script);
+			}/*]]>*/
+		</script>
+        <script type="text/javascript">/* <![CDATA[ */
+			window.dataLayer = window.dataLayer || [];
+			function gtag(){dataLayer.push(arguments);}
+			gtag('js', new Date());
+
+			gtag('config', 'UA-73405023-4');
+		/* ]]> */</script>
+        <script type="text/javascript" data-category-consent="cookie_cat_statistic">/* <![CDATA[ */	
+			$(document).ready(function(){
+			/* ----- record search terms with no results ------ */      
+			if($(".total-results").length == 0) {
+			/* not search results page */
+			} else {
+			/* check for any DOM changes in results number */
+			$(".total-results").on('DOMSubtreeModified', function () {
+			var totalResults = $(this).text();
+			/* strip quotes from term string */
+			var searchTerm = $(".query").text().replace(/\"/g, "");
+			/* if results number equals zero, send analytics event */
+			if (totalResults == "0") {
+			gtag('event', 'No results', {
+			'event_category': 'search',
+			'event_label': searchTerm,
+			});
+			}
+			});
+			}
+			});
+		/* ]]> */</script>
+    </head>
+    <body>
+        <div class="foundation-wrap off-canvas-wrapper">
+            <div class="off-canvas-wrapper-inner" data-off-canvas-wrapper="">
+                <aside class="off-canvas position-left" role="navigation" id="offCanvas" data-off-canvas="" data-position="left" data-mc-ignore="true">
+                    <ul class="off-canvas-accordion vertical menu off-canvas-list" data-accordion-menu="" data-mc-back-link="Back" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="True" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True">
+                    </ul>
+                </aside>
+                <div class="off-canvas-content inner-wrap" data-off-canvas-content="">
+                    <div data-sticky-container="" class="title-bar-container">
+                        <nav class="title-bar tab-bar sticky" role="banner" data-sticky="" data-options="marginTop:0" style="width:100%" data-sticky-on="only screen and (max-width: 1279px)" data-mc-ignore="true"><a class="skip-to-content fluid-skip showOnFocus" href="#">Skip To Main Content</a>
+                            <div class="middle title-bar-section outer-row clearfix">
+                                <div class="menu-icon-container relative clearfix">
+                                    <div class="central-account-wrapper">
+                                        <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                            <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                                <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <button class="menu-icon" aria-label="Show Navigation Panel" data-toggle="offCanvas"><span></span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="title-bar-layout outer-row">
+                                <div class="logo-wrapper"><a class="logo" href="current_application_intro.htm" alt="Logo"></a>
+                                </div>
+                                <div class="navigation-wrapper nocontent">
+                                    <ul class="navigation clearfix" role="navigation" data-mc-css-tree-node-has-children="has-children" data-mc-css-sub-menu="sub-menu" data-mc-expand-event="mouseenter" data-mc-top-nav-menu="True" data-mc-max-depth="3" data-mc-include-icon="False" data-mc-include-indicator="False" data-mc-include-children="True" data-mc-include-siblings="True" data-mc-include-parent="True" data-mc-toc="True">
+                                        <li class="placeholder" style="visibility:hidden"><a>placeholder</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="central-account-wrapper">
+                                    <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                        <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                            <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="nav-search-wrapper">
+                                    <div class="nav-search row">
+                                        <form class="search" action="#">
+                                            <div class="search-bar search-bar-container needs-pie">
+                                                <input class="search-field needs-pie" type="search" aria-label="Search Field" placeholder="Search" />
+                                                <div class="search-filter-wrapper"><span class="invisible-label" id="search-filters-label">Filter: </span>
+                                                    <div class="search-filter" aria-haspopup="true" aria-controls="sf-content" aria-expanded="false" aria-label="Search Filter" title="All Files" role="button" tabindex="0">
+                                                    </div>
+                                                    <div class="search-filter-content" id="sf-content">
+                                                        <ul>
+                                                            <li>
+                                                                <button class="mc-dropdown-item" aria-labelledby="search-filters-label filterSelectorLabel-00001"><span id="filterSelectorLabel-00001">All Files</span>
+                                                                </button>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                                <div class="search-submit-wrapper" dir="ltr">
+                                                    <div class="search-submit" title="Search" role="button" tabindex="0"><span class="invisible-label">Submit Search</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </nav>
+                    </div>
+                    <div class="main-section">
+                        <div class="row outer-row sidenav-layout">
+                            <nav class="sidenav-wrapper">
+                                <div class="sidenav-container">
+                                    <ul class="off-canvas-accordion vertical menu sidenav" data-accordion-menu="" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu accordion-menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="False" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True" data-mc-side-nav-menu="True">
+                                    </ul>
+                                </div>
+                            </nav>
+                            <div class="body-container">
+                                <div data-mc-content-body="True">
+                                    <p class="page-title"> <span class="mc-variable Primary.Product variable">Weibull++</span> Version <span class="mc-variable Primary.Version4digit variable">2023</span> <span class="mc-variable Primary.Publication variable">Online Help</span></p>
+                                    <div class="nocontent">
+                                        <div class="MCBreadcrumbsBox_0 breadcrumbs" role="navigation" aria-label="Breadcrumbs" data-mc-breadcrumbs-divider=" / " data-mc-breadcrumbs-count="3" data-mc-toc="True"><span class="MCBreadcrumbsPrefix"> </span>
+                                        </div>
+                                    </div>
+                                    <div class="buttons popup-container clearfix topicToolbarProxy mc-component nocontent" style="mc-topic-toolbar-items: Home PreviousTopic NextTopic Back Forward Separator Print;">
+                                        <div class="button-group-container-left">
+                                            <button class="button needs-pie previous-topic-button" title="Navigate previous" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate previous">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <button class="button needs-pie next-topic-button" title="Navigate next" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate next">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <div class="button-separator">
+                                            </div>
+                                            <button class="button needs-pie print-button" title="Print">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Print">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div role="main" id="mc-main-content">
+                                        <div class="wrapper">
+                                            <div class="leftCol">
+                                                <h1><span class="mc-variable System.Title variable">One-Way ANOVA Example</span>
+                                                </h1>
+                                                <p style="font-style: italic;">The data set used in 
+ this example is available in the example database installed with the software 
+ (called "Weibull22_DOE_Examples.rsgz22"). To access this database 
+ file, choose <span style="font-weight: bold;">File &gt; Help</span>, click 
+ <span style="font-weight: bold;">Open Examples Folder</span>, then browse 
+ for the file in the Weibull sub-folder.</p>
+                                                <p style="font-style: italic;">The 
+		 name of the example project is "One Factor - Operators in 
+		 Pulp Mill."
+                </p>
+                                                <p>Consider the following experiment, which was performed at a pulp mill. 
+ Plant performance is based on pulp brightness, as measured by a reflectance 
+ meter. Each of the four shift operators (denoted by A, B, C and D) made 
+ five pulp handsheets from unbleached pulp. Reflectance was read for each 
+ of the handsheets using a brightness tester. The data set is shown next.</p>
+                                                <table class="AllBorders" cellspacing="0" align="center">
+                                                    <col style="width: 25%;" />
+                                                    <col style="width: 25%;" />
+                                                    <col style="width: 25%;" />
+                                                    <col style="width: 25%;" />
+                                                    <tr class="t1st">
+                                                        <td>
+                                                            <p><b>Operator A</b>
+                                                            </p>
+                                                        </td>
+                                                        <td>
+                                                            <p><b>Operator B</b>
+                                                            </p>
+                                                        </td>
+                                                        <td>
+                                                            <p><b>Operator C</b>
+                                                            </p>
+                                                        </td>
+                                                        <td>
+                                                            <p><b>Operator D</b>
+                                                            </p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="t2Row">
+                                                        <td class="t1Col">
+                                                            <p>59.88</p>
+                                                        </td>
+                                                        <td class="t2Col">
+                                                            <p>59.87</p>
+                                                        </td>
+                                                        <td class="t1Col">
+                                                            <p>60.83</p>
+                                                        </td>
+                                                        <td class="t2Col">
+                                                            <p>61.01</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="t1Row">
+                                                        <td class="t1Col">
+                                                            <p>60.12</p>
+                                                        </td>
+                                                        <td class="t2Col">
+                                                            <p>60.32</p>
+                                                        </td>
+                                                        <td class="t1Col">
+                                                            <p>60.87</p>
+                                                        </td>
+                                                        <td class="t2Col">
+                                                            <p>60.87</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="t2Row">
+                                                        <td class="t1Col">
+                                                            <p>60.88</p>
+                                                        </td>
+                                                        <td class="t2Col">
+                                                            <p>60.42</p>
+                                                        </td>
+                                                        <td class="t1Col">
+                                                            <p>60.56</p>
+                                                        </td>
+                                                        <td class="t2Col">
+                                                            <p>60.69</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="t1Row">
+                                                        <td class="t1Col">
+                                                            <p>60.98</p>
+                                                        </td>
+                                                        <td class="t2Col">
+                                                            <p>59.99</p>
+                                                        </td>
+                                                        <td class="t1Col">
+                                                            <p>61</p>
+                                                        </td>
+                                                        <td class="t2Col">
+                                                            <p>60.53</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="t2Row">
+                                                        <td class="t1Col">
+                                                            <p>59.9</p>
+                                                        </td>
+                                                        <td class="t2Col">
+                                                            <p>60.12</p>
+                                                        </td>
+                                                        <td class="t1Col">
+                                                            <p>60.5</p>
+                                                        </td>
+                                                        <td class="t2Col">
+                                                            <p>60.63</p>
+                                                        </td>
+                                                    </tr>
+                                                </table>
+                                                <p>A goal of the experiment is to determine whether there are significant 
+ differences between the operators in making the handsheets and reading 
+ their brightness. If there are such differences, then the operators may 
+ not be creating the handsheets or recording their observations in a consistent 
+ manner.</p>
+                                                <h2>Creating the Folio</h2>
+                                                <p>To determine whether there are differences between the operators, 
+		 the experimenters create a one-way ANOVA folio. Then they enter 
+		 the response values for analysis. The design matrix and the response 
+		 data are given in the "Operator Study - One-Way ANOVA" 
+		 folio. The following steps describe how to create this folio on 
+		 your own.</p>
+                                                <ol style="list-style: decimal;">
+                                                    <li value="1">On the Home tab, click the <span style="font-weight: bold;">One-Way 
+			 ANOVA</span> icon in the Insert gallery.</li>
+                                                </ol>
+                                                <p style="text-align: center;">
+                                                    <img src="images/icon_one_way_anova.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <ol start="2" style="list-style: decimal;">
+                                                    <li value="2">Right-click the Level 1 column heading and choose <span style="font-weight: bold;">Rename Column</span> on the shortcut 
+			 menu. Change the column name to "Operator A" and 
+			 click <span style="font-weight: bold;">OK</span>.</li>
+                                                    <li value="3">Rename the second, third and fourth column to "Operator 
+			 B," "Operator C" and "Operator D," 
+			 respectively.</li>
+                                                </ol>
+                                                <h2>Analysis and Results</h2>
+                                                <p>The data set for this example is given in the "Operator 
+		 Study - One-Way ANOVA" folio of the example project. After 
+		 you enter the data from the example folio, you can perform the 
+		 analysis by doing the following:</p>
+                                                <ul style="list-style: disc;">
+                                                    <li>
+                                                        <p>Click the <span style="font-weight: bold;">Calculate</span> 
+	 icon on the Data tab control panel.</p>
+                                                    </li>
+                                                </ul>
+                                                <p style="text-align: center;font-weight: bold;">
+                                                    <img src="images/icon_calculate.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <ul style="list-style: disc;">
+                                                    <li>
+                                                        <p>The result in the <span style="font-weight: bold;">Analysis 
+	 Summary</span> area show that the <span style="font-style: italic;">p</span> 
+	 value is 0.0210. In other words, there is a 2.1% chance that the variation 
+	 would be observed in the case when there is no significant difference 
+	 between the response levels. Since the <span style="font-style: italic;">p</span> 
+	 value is less than the risk level (10%) entered on the Analysis Settings 
+	 tab of the control panel, the conclusion is that the different factor 
+	 levels (i.e., operators) do affect the response.</p>
+                                                    </li>
+                                                </ul>
+                                                <p style="text-align: center;">
+                                                    <img src="images/one_factor_example_analysis_summary.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <ul style="list-style: disc;">
+                                                    <li>
+                                                        <p>To see more detailed comparisons of the responses at different 
+	 factor levels, click the <span style="font-weight: bold;">View 
+	 Analysis Summary</span> icon and 
+	 view the Mean Comparisons table.</p>
+                                                    </li>
+                                                </ul>
+                                                <p style="text-align: center;">
+                                                    <img src="images/one_factor_example_mean_comparisons.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <p style="margin-left: 40px;">The compared factor levels are listed in 
+ the Contrast column (e.g., "Operator A - Operator B" is the 
+ comparison of those two operators). When a <span style="font-style: italic;">p</span> value is red, the compared levels are significantly different. 
+ For example, there is a significant difference between Operator A and 
+ Operator C, but there is no significant difference between Operator A 
+ and Operator B.</p>
+                                                <ul style="list-style: disc;">
+                                                    <li>
+                                                        <p>To see a plot that also allows you to compare 
+	 the different factor levels, click the <span style="font-weight: bold;">Plot</span> 
+	 icon.</p>
+                                                    </li>
+                                                </ul>
+                                                <p style="margin-left: 0px;text-align: center;">
+                                                    <img src="images/icon_plot.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <p style="margin-left: 40px;">Then view the box plot. In this plot, you 
+ can see that see that operators C and D are nearly the same.</p>
+                                                <p style="margin-left: 0px;text-align: center;">
+                                                    <img src="images/one_factor_example_plot.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <h2>Conclusions</h2>
+                                                <p>The results show that there is a significant difference between operators 
+ A and C, between A and D, and so forth. As a result, the operators receive 
+ further training to insure that they create the handsheets and record 
+ their observations consistently.</p>
+                                                <!-- closing leftCol div -->
+                                            </div>
+                                            <div class="rightCol" data-mc-conditions="Primary.online_only">
+                                                <h4>Related Topics and Links</h4>
+                                                <ul class="related_topics_internal">
+                                                    <li style="text-align: left;"><a href="one-way_anova_folio.htm">One-Way 
+			 ANOVA Folio</a>
+                                                    </li>
+                                                    <li style="text-align: left;"><a href="one_factor_designs__example.htm">One 
+			 Factor Designs: Example</a>
+                                                    </li>
+                                                </ul>
+                                                <!-- closing rightCol div -->
+                                            </div>
+                                            <!-- closing wrapper div -->
+                                        </div>
+                                    </div>
+                                    <p class="footer-text"><a href="copyright.htm"><span style="text-decoration: none;">© </span><span class="mc-variable Primary.Year variable">2023</span><span style="text-decoration: none;"> </span><span class="mc-variable Primary.Company variable">Hottinger Bruel &amp; Kjaer Inc.</span><span style="text-decoration: none;"> All rights reserved.</span></a>
+                                    </p>
+                                    <script type="text/javascript">/*<![CDATA[*/$('a[target="_blank"]').attr("rel", "noopener");/*]]>*/</script>
+                                </div>
+                            </div>
+                        </div>
+                    </div><a data-close="true"></a>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../../../../" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic" data-mc-preload-images="false" data-mc-in-preview-mode="false">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <link href="../../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Components/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Components/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Default/Stylesheets/Components/Print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Fluid/stylesheets/foundation.6.2.3.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Fluid/stylesheets/styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Fluid/stylesheets/tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Fluid/stylesheets/mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../../Skins/Fluid/stylesheets/print.css" rel="stylesheet" type="text/css" data-mc-generated="True" /><title>competing failure modes</title>
+        <meta name="phrase" value="competing failure modes" />
+        <meta name="phrase" value="cfm" />
+        <meta name="feedback" value="true" />
+        <meta name="source-type" value="micro-content" />
+        <meta name="truncated" value="false" />
+        <meta name="linked" value="True" />
+        <meta name="linkto" value="../../../../content/competing_failure_modes_analysis.htm#microcontent1" />
+        <meta name="scopes" value="AllFiles" />
+        <link href="../../../../content/resources/stylesheets/styles.css" rel="stylesheet" type="text/css" />
+        <script src="../../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../../Resources/Scripts/purify.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../../Resources/Scripts/require.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../../Resources/Scripts/require.config.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../../Resources/Scripts/foundation.6.2.3_custom.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../../Resources/Scripts/plugins.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../../Resources/Scripts/MadCapAll.js" type="text/javascript" defer="defer">
+        </script>
+    </head>
+    <body>
+        <p>Often, a product could fail due to any of several possible causes 
+		 of failure. For a non-repairable component, each unit can only 
+		 fail once; hence, if the occurrence of any one failure mode results 
+		 in a failure of the component, then the failure modes are said 
+		 to "compete" to cause the failure. This can be viewed 
+		 as a series reliability model, where the overall reliability is 
+		 equal to the product of the reliability equations for all of the 
+		 failure modes, or:</p>
+        <table cellspacing="0">
+            <col style="width: 658px;" />
+            <col style="width: 48px;" />
+            <tr>
+                <td>
+                    <p style="text-align: center;">
+                        <img src="../../../../content/images/cfm_eqn1.png" alt="" title="" style="border: none;" width="393" height="60" border="0" />
+                    </p>
+                </td>
+                <td>
+                    <p class="topic-only">(1)</p>
+                </td>
+            </tr>
+        </table>
+        <p>where <span style="font-style: italic;">n</span> is the number 
+		 of failure modes considered. Note that competing failure modes 
+		 (CFM) analysis can be performed only when the product is non-repairable 
+		 and when it can be assumed that the failure modes are statistically 
+		 independent (i.e., the occurrence of one failure mode does not 
+		 affect the probability of occurrence for the other failure modes). 
+		 Furthermore, the Competing Failure Modes option that is built-in 
+		 to the Weibull++ life data folio supports the analysis of up to 
+		 four competing failure modes and applies the same distribution 
+		 to analyze all of the modes. If your analysis does not fit these 
+		 conditions, it may be more appropriate to use a <a href="#Complex_Competing_Failure_Modes_Analysis">reliability 
+		 block diagram (RBD) analysis</a> approach.</p>
+        <p>The ReliaWiki resource portal provides more information about 
+		 competing failure modes analysis at: <a href="http://www.reliawiki.org/index.php/Competing_Failure_Modes_Analysis" target="blank">http://www.reliawiki.org/index.php/Competing_Failure_Modes_Analysis</a>.</p>
+        <p class="Note"><span style="font-weight: bold;font-style: italic;">Tip:</span> 
+		 When it is not possible to categorize your data set into distinct 
+		 modes, <a href="../../../../content/mixed_weibull_analysis.htm">mixed Weibull analysis</a> 
+		 may be more appropriate.</p>
+    </body>
+</html>

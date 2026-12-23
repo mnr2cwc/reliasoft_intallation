@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" class="_Skins_HTML5___Side_Navigation" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../" data-mc-has-content-body="True" data-mc-toc-path="Tests and Planning Folios|Test Design Folios|Reliability Demonstration Test Design" data-mc-conditions="Primary.ALTA,Primary.Weibull" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic;Default" data-mc-preload-images="false" data-mc-in-preview-mode="false">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><title>Reliability Demonstration Test Design</title>
+        <script type="text/javascript" async="async" src="" data-consent-src="https://www.googletagmanager.com/gtag/js?id=UA-73405023-4" data-category-consent="cookie_cat_statistic">
+        </script>
+        <link href="../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/foundation.6.2.3.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <style>/*&lt;meta /&gt;*/
+
+.button.previous-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.next-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.separator-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.print-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.needs-pie
+{
+	behavior: url('../Resources/Scripts/PIE-no-motw.htc');
+}
+
+</style>
+        <link href="resources/stylesheets/styles.css" rel="stylesheet" type="text/css" />
+        <script src="../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../Resources/Scripts/purify.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.config.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/foundation.6.2.3_custom.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/plugins.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/MadCapAll.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="https://code.jquery.com/jquery-2.2.4.min.js">
+        </script>
+        <script>/*<![CDATA[*/
+			if (window.location.hostname == 'help.reliasoft.com') {
+			const head = document.getElementsByTagName('head')[0];
+			const script = document.createElement('script');
+			script.type = 'text/javascript';
+			script.src = 'https://policy.app.cookieinformation.com/uc.js';
+			head.appendChild(script);
+			}/*]]>*/
+		</script>
+        <script type="text/javascript">/* <![CDATA[ */
+			window.dataLayer = window.dataLayer || [];
+			function gtag(){dataLayer.push(arguments);}
+			gtag('js', new Date());
+
+			gtag('config', 'UA-73405023-4');
+		/* ]]> */</script>
+        <script type="text/javascript" data-category-consent="cookie_cat_statistic">/* <![CDATA[ */	
+			$(document).ready(function(){
+			/* ----- record search terms with no results ------ */      
+			if($(".total-results").length == 0) {
+			/* not search results page */
+			} else {
+			/* check for any DOM changes in results number */
+			$(".total-results").on('DOMSubtreeModified', function () {
+			var totalResults = $(this).text();
+			/* strip quotes from term string */
+			var searchTerm = $(".query").text().replace(/\"/g, "");
+			/* if results number equals zero, send analytics event */
+			if (totalResults == "0") {
+			gtag('event', 'No results', {
+			'event_category': 'search',
+			'event_label': searchTerm,
+			});
+			}
+			});
+			}
+			});
+		/* ]]> */</script>
+    </head>
+    <body>
+        <div class="foundation-wrap off-canvas-wrapper">
+            <div class="off-canvas-wrapper-inner" data-off-canvas-wrapper="">
+                <aside class="off-canvas position-left" role="navigation" id="offCanvas" data-off-canvas="" data-position="left" data-mc-ignore="true">
+                    <ul class="off-canvas-accordion vertical menu off-canvas-list" data-accordion-menu="" data-mc-back-link="Back" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="True" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True">
+                    </ul>
+                </aside>
+                <div class="off-canvas-content inner-wrap" data-off-canvas-content="">
+                    <div data-sticky-container="" class="title-bar-container">
+                        <nav class="title-bar tab-bar sticky" role="banner" data-sticky="" data-options="marginTop:0" style="width:100%" data-sticky-on="only screen and (max-width: 1279px)" data-mc-ignore="true"><a class="skip-to-content fluid-skip showOnFocus" href="#">Skip To Main Content</a>
+                            <div class="middle title-bar-section outer-row clearfix">
+                                <div class="menu-icon-container relative clearfix">
+                                    <div class="central-account-wrapper">
+                                        <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                            <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                                <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <button class="menu-icon" aria-label="Show Navigation Panel" data-toggle="offCanvas"><span></span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="title-bar-layout outer-row">
+                                <div class="logo-wrapper"><a class="logo" href="current_application_intro.htm" alt="Logo"></a>
+                                </div>
+                                <div class="navigation-wrapper nocontent">
+                                    <ul class="navigation clearfix" role="navigation" data-mc-css-tree-node-has-children="has-children" data-mc-css-sub-menu="sub-menu" data-mc-expand-event="mouseenter" data-mc-top-nav-menu="True" data-mc-max-depth="3" data-mc-include-icon="False" data-mc-include-indicator="False" data-mc-include-children="True" data-mc-include-siblings="True" data-mc-include-parent="True" data-mc-toc="True">
+                                        <li class="placeholder" style="visibility:hidden"><a>placeholder</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="central-account-wrapper">
+                                    <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                        <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                            <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="nav-search-wrapper">
+                                    <div class="nav-search row">
+                                        <form class="search" action="#">
+                                            <div class="search-bar search-bar-container needs-pie">
+                                                <input class="search-field needs-pie" type="search" aria-label="Search Field" placeholder="Search" />
+                                                <div class="search-filter-wrapper"><span class="invisible-label" id="search-filters-label">Filter: </span>
+                                                    <div class="search-filter" aria-haspopup="true" aria-controls="sf-content" aria-expanded="false" aria-label="Search Filter" title="All Files" role="button" tabindex="0">
+                                                    </div>
+                                                    <div class="search-filter-content" id="sf-content">
+                                                        <ul>
+                                                            <li>
+                                                                <button class="mc-dropdown-item" aria-labelledby="search-filters-label filterSelectorLabel-00001"><span id="filterSelectorLabel-00001">All Files</span>
+                                                                </button>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                                <div class="search-submit-wrapper" dir="ltr">
+                                                    <div class="search-submit" title="Search" role="button" tabindex="0"><span class="invisible-label">Submit Search</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </nav>
+                    </div>
+                    <div class="main-section">
+                        <div class="row outer-row sidenav-layout">
+                            <nav class="sidenav-wrapper">
+                                <div class="sidenav-container">
+                                    <ul class="off-canvas-accordion vertical menu sidenav" data-accordion-menu="" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu accordion-menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="False" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True" data-mc-side-nav-menu="True">
+                                    </ul>
+                                </div>
+                            </nav>
+                            <div class="body-container">
+                                <div data-mc-content-body="True">
+                                    <p class="page-title"> <span class="mc-variable Primary.Product variable">Weibull++</span> Version <span class="mc-variable Primary.Version4digit variable">2023</span> <span class="mc-variable Primary.Publication variable">Online Help</span></p>
+                                    <div class="nocontent">
+                                        <div class="MCBreadcrumbsBox_0 breadcrumbs" role="navigation" aria-label="Breadcrumbs" data-mc-breadcrumbs-divider=" / " data-mc-breadcrumbs-count="3" data-mc-toc="True"><span class="MCBreadcrumbsPrefix"> </span>
+                                        </div>
+                                    </div>
+                                    <div class="buttons popup-container clearfix topicToolbarProxy mc-component nocontent" style="mc-topic-toolbar-items: Home PreviousTopic NextTopic Back Forward Separator Print;">
+                                        <div class="button-group-container-left">
+                                            <button class="button needs-pie previous-topic-button" title="Navigate previous" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate previous">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <button class="button needs-pie next-topic-button" title="Navigate next" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate next">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <div class="button-separator">
+                                            </div>
+                                            <button class="button needs-pie print-button" title="Print">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Print">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div role="main" id="mc-main-content">
+                                        <div class="wrapper">
+                                            <div class="leftCol">
+                                                <h1><span class="mc-variable System.Title variable">Reliability Demonstration Test Design</span>
+                                                </h1>
+                                                <p>In a zero-failure reliability demonstration test (RDT), the 
+		 engineer aims to demonstrate a specified target metric (e.g., 
+		 reliability at a specific time with a given confidence level) 
+		 by testing a specified number of units for a predetermined time. 
+		 If no failures occur, then the target metric is demonstrated. 
+		 This method has been adapted for scenarios where the target metric 
+		 can be demonstrated even if some failures occur, as long as a 
+		 specified number of <span style="font-style: italic;">allowable 
+		 failures</span> is not exceeded. For example, in a demonstration 
+		 test where the number of allowable failures is 2, the target metric 
+		 is demonstrated if no more than 2 failures occur during the test. 
+		 (If more than the number of allowable failures occurs, then the 
+		 reliability demonstration test failed and the target metric was 
+		 not demonstrated. The engineers may choose to continue the test 
+		 as a reliability life test, recording the exact failure/suspension 
+		 times and then analyzing the data with standard life data analysis 
+		 methods. Note that although mathematically it is possible to design 
+		 a new test with more allowable failures and a longer duration 
+		 to demonstrate the same target metric, it is unlikely that the 
+		 metric will be demonstrated by the new test if the original demonstration 
+		 test failed.)</p>
+                                                <p>ReliaSoft's RDT tool can assist the user in designing a demonstration 
+		 test by solving for various values related to the test, such as 
+		 sample size, required test time, the demonstrated reliability 
+		 and the confidence level at which the target reliability will 
+		 be demonstrated.</p>
+                                                <p class="Note"><span style="font-weight: bold;font-style: italic;">Tip:</span> 
+		 This tool could determine, for example, that if you assume your 
+		 units follow a Weibull distribution with a shape parameter of 
+		 2 and you tested 10 units for 150 hours and none failed during 
+		 the test, then you would demonstrate a 90% reliability at 100 
+		 hours with 90% confidence. It does not, however, calculate the 
+		 probability that one or more units might actually fail during 
+		 the test. If you wish to estimate whether a failure is likely 
+		 to occur, one option is to use the <a href="expected_failure_time_plot.htm">Expected 
+		 Failure Times Plot</a> to estimate the first failure time based 
+		 on the assumed distribution and parameters.</p>
+                                                <h2>Control Panel</h2>
+                                                <ul style="list-style: disc;">
+                                                    <li><span style="font-weight: bold;">Test Design Method</span> 
+			 allows you select a test design option. The method you select 
+			 will determine the required inputs on the RDT sheet.
+                   <ul style="list-style: disc;"><li><p><span style="font-weight: bold;">Parametric Binomial</span> 
+				 determines what test duration or sample size will be required 
+				 to demonstrate either reliability at a specific time or 
+				 a specified mean time to failure. To use this option, 
+				 you must provide an estimate of the underlying life distribution's 
+				 shape parameter.</p><p class="Note-indent1"><span style="font-weight: bold;font-style: italic;">Note:</span> 
+				 You can get the parameters and time units from a calculated 
+				 data sheet in the current project by clicking the 
+				<span style="font-weight: bold;">Get Distribution</span> icon 
+				 <img src="images/icon_select_data_sheet16.png" alt="" style="border: none;" border="0" /> on the control 
+				 panel.</p><ul style="list-style: disc;"><li>
+					If you are demonstrating the reliability at 
+					 a specified time, enter the time in the 
+					<span style="font-weight: bold;">At 
+					 this Time</span> field. If you used the 
+					<span style="font-weight: bold;">Get 
+					 Distribution</span> option, this value 
+					 will initially be set to the time at which a product 
+					 with the calculated life distribution would have the 
+					 reliability that you specified.</li><li>
+					If you are demonstrating the mean time to failure, 
+					 enter the mean time in the <span style="font-weight: bold;">Demonstrate 
+					 this MTTF</span> field. If you used the 
+					<span style="font-weight: bold;">Get 
+					 Distribution</span> option, this value will initially 
+					 be set to the MTTF that a product with the calculated 
+					 life distribution would have.</li><li>
+					You can also create a 
+					<a href="parametric_binomial_table_and_plot.htm">table</a> 
+					 that displays a range of test duration values as a 
+					 function of sample size and number of allowable failures. 
+					 The table can also display a range of required sample 
+					 size values as a function of test time and number 
+					 of allowable failures. After you create this table, 
+					 you can also create a plot displaying the same information. 
+					 This provides a quick way to consider many possible 
+					 test plan scenarios without having to perform each 
+					 calculation individually.</li></ul></li></ul><p class="Note-indent1"><span style="font-weight: bold;font-style: italic;">Tip:</span> You can also quickly create a plot that uses the default table setting.</p><ul style="list-style: disc;"><li><span style="font-weight: bold;">Non-Parametric 
+				 Binomial</span> solves for the demonstrated reliability, 
+				 confidence level or sample size that is associated with 
+				 a specified test design. It does not require a life distribution. 
+				 The use of this option assumes that the time at which 
+				 the reliability is demonstrated is equal to the specified 
+				 test time multiplied by the specified acceleration factor. 
+				 For example, if the acceleration factor is 1, then the 
+				 time at which reliability is demonstrated equals the test 
+				 duration. If the acceleration factor is 2, then the time 
+				 at which the reliability is demonstrated is double the 
+				 test duration, and so on.</li><li><span style="font-weight: bold;">Exponential Chi-Squared</span> 
+				 determines the total accumulated test time that will be 
+				 required to demonstrate a specified metric. The total 
+				 accumulated test time is equal to the total amount of 
+				 time experienced by all of the units on test. For example, 
+				 if the total accumulated time is 100 hours, then you could 
+				 test 1 unit for 100 hours, or you could test 2 units for 
+				 50 hours each, or you could test 5 units for 1 hour each 
+				 and 1 unit for 95 hours.<br /><br />This option is based on the chi-squared distribution, 
+				 and it is only for products that have an assumed exponential 
+				 life distribution (i.e., products with a constant failure 
+				 rate).</li><li><span style="font-weight: bold;">Non-Parametric 
+				 Bayesian</span> solves for the demonstrated reliability 
+				 or confidence level that can be expected from a specified 
+				 test design. It can also solve for the sample size needed 
+				 to demonstrate a target reliability at a specified confidence 
+				 level. To use this option, you must have some prior information 
+				 with which you can estimate the product’s reliability.<br /><br />In the RDT data sheet, you will need to specify whether 
+				 the source of prior information is expert opinion (i.e., 
+				 engineering experience) about the reliability of the entire 
+				 system or prior testing at the subsystem level:
+                        <ul style="list-style: disc;"><li>
+					If you have experience regarding the system 
+					 as a whole, choose <span style="font-weight: bold;">Expert 
+					 opinion on reliability</span>. Then, 
+					 enter worst case, expected and best case estimates 
+					 of the product's reliability.</li><li>
+					If you have prior test data for subsystems that 
+					 compose your system, choose 
+					<span style="font-weight: bold;">Prior 
+					 tests at the subsystem level</span>, and then specify 
+					 the number of subsystems that you will enter data 
+					 for. You can enter the information for each subsystem 
+					 in the RDT sheet or click the 
+					<span style="font-weight: bold;">Edit 
+					 Bayesian Subsystems</span> icon to open a window you 
+					 can use to enter the prior test data.</li></ul><p style="text-align: center;"><img src="images/rdt_prior_test_info.png" alt="" title="" style="border: none;" border="0" /></p><p class="indent-level2">Like the non-parametric binomial option, the use 
+					 of the non-parametric Bayesian option assumes that 
+					 the time at which the reliability is demonstrated 
+					 is equal to the specified test time multiplied by 
+					 the specified acceleration factor.</p></li></ul></li>
+                                                </ul>
+                                                <p class="indent-level1">The following chart shows the information 
+		 that each method can provide. The ReliaWiki resource portal has 
+		 more information on these methods at: <a href="http://www.reliawiki.org/index.php/Reliability_Test_Design" target="_blank">http://www.reliawiki.org/index.php/Reliability_Test_Design</a>.</p>
+                                                <table class="AllBorders" style="left: 174px;top: 1346px;" cellspacing="0" align="center">
+                                                    <col style="width: 20.115%;" />
+                                                    <col style="width: 36.537%;" />
+                                                    <col style="width: 43.348%;" />
+                                                    <tr class="t1st">
+                                                        <td>
+                                                            <p>&#160;</p>
+                                                        </td>
+                                                        <td>
+                                                            <p><b>Metric to demonstrate:</b>
+                                                            </p>
+                                                        </td>
+                                                        <td>
+                                                            <p><b>Can solve for:</b>
+                                                            </p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="t2Row">
+                                                        <td class="t1Col">
+                                                            <p>Parametric Binomial</p>
+                                                        </td>
+                                                        <td class="t2Col">
+                                                            <p>The reliability at a specific time<br />				or<br />				Mean time to failure (MTTF)</p>
+                                                        </td>
+                                                        <td class="t1Col">
+                                                            <p>The test time for a specified sample 
+				 size<br />				or<br />				The sample size for a specified test time</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="t1Row">
+                                                        <td class="t1Col">
+                                                            <p>Non-Parametric Binomial</p>
+                                                        </td>
+                                                        <td class="t2Col">
+                                                            <p>Reliability at test time<br />				(if acceleration factor = 1)</p>
+                                                        </td>
+                                                        <td class="t1Col">
+                                                            <p>The demonstrated reliability<br />				or<br />				The associated confidence level<br />				or<br />				The necessary sample size</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="t2Row">
+                                                        <td class="t1Col">
+                                                            <p>Exponential Chi-Squared</p>
+                                                        </td>
+                                                        <td class="t2Col">
+                                                            <p>The reliability at a specific time<br />				or<br />				Mean time to failure (MTTF)</p>
+                                                        </td>
+                                                        <td class="t1Col">
+                                                            <p>The total accumulated test time</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="t1Row">
+                                                        <td class="t1Col">
+                                                            <p>Non-Parametric Bayesian</p>
+                                                        </td>
+                                                        <td class="t2Col">
+                                                            <p>Reliability at test time<br />				(if acceleration factor = 1)</p>
+                                                        </td>
+                                                        <td class="t1Col">
+                                                            <p>The demonstrated reliability<br />				or<br />				The associated confidence level<br />				or<br />				The necessary sample size</p>
+                                                        </td>
+                                                    </tr>
+                                                </table>
+                                                <ul style="list-style: disc;">
+                                                    <li><span style="font-weight: bold;">Units</span> in the 
+			 control panel allows you to define the units of time that 
+			 will be used in the test.</li>
+                                                    <li><span style="font-weight: bold;">Display Options</span> 
+			 is available when you select to solve for sample size. Select 
+			 the check box to display the sample sizes as integers.</li>
+                                                    <li><a name="Acceleration_Factor" id="Acceleration_Factor"></a><span style="font-weight: bold;">Acceleration Factor</span> allows 
+			 you to enter the acceleration factor associated with the stress 
+			 level that will be used in the test, if applicable. The acceleration 
+			 factor is obtained by dividing the product’s life at the use 
+			 stress level by its life at the accelerated stress level to 
+			 be used in the test, if applicable. For example, if the product 
+			 has a life of 100 hours at the use stress level and it is 
+			 being tested at an accelerated stress level which reduces 
+			 its life to 50 hours, then the acceleration factor is 2. If 
+			 you are testing units under normal operating conditions, then 
+			 the acceleration factor is 1.</li>
+                                                </ul>
+                                                <h2>Probability of Successful Demonstration</h2>
+                                                <p>When designing a reliability demonstration test, the true reliability of the product must be substantially 
+				higher than the desired target to consistently be able to demonstrate. Weibull++ allows you to calculate the 
+					probability that a designed test will successfully complete, given an estimate of the true product 
+					reliability. To perform this calculation, you must use either <span style="font-weight: bold;">Parametric 
+					Binomial</span> or <span style="font-weight: bold;">Non-Parametric Binomial</span> as your test design 
+					method, and if using parametric binomial you must use the 2P-Weibull distribution. A check box option 
+					will then appear on the right-hand panel titled <span style="font-weight: bold;">Successful Demonstration 
+					Option</span>, which you can activate and enter an estimate of the true product reliability at the desired 
+					time. The software will then use this estimate, as well as the information from the calculated test 
+					design, to calculate the probability that the product will successfully demonstrate the specified target 
+					in the currently designed test.</p>
+                                                <p class="Note"><span style="font-weight: bold;font-style: italic;">Note:</span> This probability may often 
+				be surprisingly low – if demonstrating 90% reliability with 80% confidence, a component with a true reliability 
+					of 90% will only have about a 20% chance of successfully demonstrating that target. In fact, the true 
+					reliability must be near 99% - much higher than the target 90% - to have an 80% probability of passing the 
+					test (in the case of a 0 failure test).</p>
+                                                <!-- closing leftCol div -->
+                                            </div>
+                                            <div class="rightCol" data-mc-conditions="Primary.online_only">
+                                                <h4>Related Topics and Links</h4>
+                                                <ul class="related_topics_internal">
+                                                    <li style="text-align: left;"><a href="test_design_assistant.htm">Test 
+			 Design Assistant</a>
+                                                    </li>
+                                                    <li style="text-align: left;"><a href="alta_test_plan_inputs_sheet.htm">ALTA 
+			 Test Plan Utility</a>
+                                                    </li>
+                                                </ul>
+                                                <!-- closing rightCol div -->
+                                            </div>
+                                            <!-- closing wrapper div -->
+                                        </div>
+                                    </div>
+                                    <p class="footer-text"><a href="copyright.htm"><span style="text-decoration: none;">© </span><span class="mc-variable Primary.Year variable">2023</span><span style="text-decoration: none;"> </span><span class="mc-variable Primary.Company variable">Hottinger Bruel &amp; Kjaer Inc.</span><span style="text-decoration: none;"> All rights reserved.</span></a>
+                                    </p>
+                                    <script type="text/javascript">/*<![CDATA[*/$('a[target="_blank"]').attr("rel", "noopener");/*]]>*/</script>
+                                </div>
+                            </div>
+                        </div>
+                    </div><a data-close="true"></a>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>

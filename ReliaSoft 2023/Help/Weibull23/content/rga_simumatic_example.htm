@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" class="_Skins_HTML5___Side_Navigation" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../" data-mc-has-content-body="True" data-mc-toc-path="Simulation|Monte Carlo and SimuMatic|SimuMatic" data-mc-conditions="Primary.RGA" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic;Default" data-mc-preload-images="false" data-mc-in-preview-mode="false">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><title>Repariable Systems SimuMatic Example</title>
+        <script type="text/javascript" async="async" src="" data-consent-src="https://www.googletagmanager.com/gtag/js?id=UA-73405023-4" data-category-consent="cookie_cat_statistic">
+        </script>
+        <link href="../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/foundation.6.2.3.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <style>/*&lt;meta /&gt;*/
+
+.button.previous-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.next-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.separator-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.print-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.needs-pie
+{
+	behavior: url('../Resources/Scripts/PIE-no-motw.htc');
+}
+
+</style>
+        <link href="resources/stylesheets/styles.css" rel="stylesheet" type="text/css" />
+        <script src="../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../Resources/Scripts/purify.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.config.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/foundation.6.2.3_custom.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/plugins.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/MadCapAll.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="https://code.jquery.com/jquery-2.2.4.min.js">
+        </script>
+        <script>/*<![CDATA[*/
+			if (window.location.hostname == 'help.reliasoft.com') {
+			const head = document.getElementsByTagName('head')[0];
+			const script = document.createElement('script');
+			script.type = 'text/javascript';
+			script.src = 'https://policy.app.cookieinformation.com/uc.js';
+			head.appendChild(script);
+			}/*]]>*/
+		</script>
+        <script type="text/javascript">/* <![CDATA[ */
+			window.dataLayer = window.dataLayer || [];
+			function gtag(){dataLayer.push(arguments);}
+			gtag('js', new Date());
+
+			gtag('config', 'UA-73405023-4');
+		/* ]]> */</script>
+        <script type="text/javascript" data-category-consent="cookie_cat_statistic">/* <![CDATA[ */	
+			$(document).ready(function(){
+			/* ----- record search terms with no results ------ */      
+			if($(".total-results").length == 0) {
+			/* not search results page */
+			} else {
+			/* check for any DOM changes in results number */
+			$(".total-results").on('DOMSubtreeModified', function () {
+			var totalResults = $(this).text();
+			/* strip quotes from term string */
+			var searchTerm = $(".query").text().replace(/\"/g, "");
+			/* if results number equals zero, send analytics event */
+			if (totalResults == "0") {
+			gtag('event', 'No results', {
+			'event_category': 'search',
+			'event_label': searchTerm,
+			});
+			}
+			});
+			}
+			});
+		/* ]]> */</script>
+    </head>
+    <body>
+        <div class="foundation-wrap off-canvas-wrapper">
+            <div class="off-canvas-wrapper-inner" data-off-canvas-wrapper="">
+                <aside class="off-canvas position-left" role="navigation" id="offCanvas" data-off-canvas="" data-position="left" data-mc-ignore="true">
+                    <ul class="off-canvas-accordion vertical menu off-canvas-list" data-accordion-menu="" data-mc-back-link="Back" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="True" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True">
+                    </ul>
+                </aside>
+                <div class="off-canvas-content inner-wrap" data-off-canvas-content="">
+                    <div data-sticky-container="" class="title-bar-container">
+                        <nav class="title-bar tab-bar sticky" role="banner" data-sticky="" data-options="marginTop:0" style="width:100%" data-sticky-on="only screen and (max-width: 1279px)" data-mc-ignore="true"><a class="skip-to-content fluid-skip showOnFocus" href="#">Skip To Main Content</a>
+                            <div class="middle title-bar-section outer-row clearfix">
+                                <div class="menu-icon-container relative clearfix">
+                                    <div class="central-account-wrapper">
+                                        <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                            <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                                <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <button class="menu-icon" aria-label="Show Navigation Panel" data-toggle="offCanvas"><span></span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="title-bar-layout outer-row">
+                                <div class="logo-wrapper"><a class="logo" href="current_application_intro.htm" alt="Logo"></a>
+                                </div>
+                                <div class="navigation-wrapper nocontent">
+                                    <ul class="navigation clearfix" role="navigation" data-mc-css-tree-node-has-children="has-children" data-mc-css-sub-menu="sub-menu" data-mc-expand-event="mouseenter" data-mc-top-nav-menu="True" data-mc-max-depth="3" data-mc-include-icon="False" data-mc-include-indicator="False" data-mc-include-children="True" data-mc-include-siblings="True" data-mc-include-parent="True" data-mc-toc="True">
+                                        <li class="placeholder" style="visibility:hidden"><a>placeholder</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="central-account-wrapper">
+                                    <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                        <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                            <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="nav-search-wrapper">
+                                    <div class="nav-search row">
+                                        <form class="search" action="#">
+                                            <div class="search-bar search-bar-container needs-pie">
+                                                <input class="search-field needs-pie" type="search" aria-label="Search Field" placeholder="Search" />
+                                                <div class="search-filter-wrapper"><span class="invisible-label" id="search-filters-label">Filter: </span>
+                                                    <div class="search-filter" aria-haspopup="true" aria-controls="sf-content" aria-expanded="false" aria-label="Search Filter" title="All Files" role="button" tabindex="0">
+                                                    </div>
+                                                    <div class="search-filter-content" id="sf-content">
+                                                        <ul>
+                                                            <li>
+                                                                <button class="mc-dropdown-item" aria-labelledby="search-filters-label filterSelectorLabel-00001"><span id="filterSelectorLabel-00001">All Files</span>
+                                                                </button>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                                <div class="search-submit-wrapper" dir="ltr">
+                                                    <div class="search-submit" title="Search" role="button" tabindex="0"><span class="invisible-label">Submit Search</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </nav>
+                    </div>
+                    <div class="main-section">
+                        <div class="row outer-row sidenav-layout">
+                            <nav class="sidenav-wrapper">
+                                <div class="sidenav-container">
+                                    <ul class="off-canvas-accordion vertical menu sidenav" data-accordion-menu="" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu accordion-menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="False" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True" data-mc-side-nav-menu="True">
+                                    </ul>
+                                </div>
+                            </nav>
+                            <div class="body-container">
+                                <div data-mc-content-body="True">
+                                    <p class="page-title"> <span class="mc-variable Primary.Product variable">Weibull++</span> Version <span class="mc-variable Primary.Version4digit variable">2023</span> <span class="mc-variable Primary.Publication variable">Online Help</span></p>
+                                    <div class="nocontent">
+                                        <div class="MCBreadcrumbsBox_0 breadcrumbs" role="navigation" aria-label="Breadcrumbs" data-mc-breadcrumbs-divider=" / " data-mc-breadcrumbs-count="3" data-mc-toc="True"><span class="MCBreadcrumbsPrefix"> </span>
+                                        </div>
+                                    </div>
+                                    <div class="buttons popup-container clearfix topicToolbarProxy mc-component nocontent" style="mc-topic-toolbar-items: Home PreviousTopic NextTopic Back Forward Separator Print;">
+                                        <div class="button-group-container-left">
+                                            <button class="button needs-pie previous-topic-button" title="Navigate previous" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate previous">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <button class="button needs-pie next-topic-button" title="Navigate next" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate next">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <div class="button-separator">
+                                            </div>
+                                            <button class="button needs-pie print-button" title="Print">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Print">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div role="main" id="mc-main-content">
+                                        <div class="wrapper">
+                                            <div class="leftCol">
+                                                <h1><span class="mc-variable System.Title variable">Repariable Systems SimuMatic Example</span>
+                                                </h1>
+                                                <p><span style="font-style: italic;">For reliability growth data analysis 
+ only</span>.</p>
+                                                <p style="font-style: italic;text-decoration: none;">The data set used 
+ in this example is available in the example database installed with the 
+ software (called "Weibull22_ReliabilityGrowth_Examples.rsgz22"). 
+ To access this database file, choose <span style="font-weight: bold;">File 
+ &gt; Help</span>, click<span style="font-weight: bold;"> Open Examples 
+ Folder</span>, then browse for the file in the Weibull sub-folder.</p>
+                                                <p style="font-style: italic;">The name of the project is "RGA 
+		 SimuMatic."</p>
+                                                <p>A reliability engineer is developing a reliability growth test 
+		 plan for a new system. The target MTBF that she needs to demonstrate 
+		 at the end of the test is 800 hours with 90% confidence. There 
+		 will be 2,000 hours of test time available. Before she can perform 
+		 the test, she needs to determine the number of prototypes that 
+		 must be tested in order to demonstrate the target. Based on historical 
+		 data, the expected beta and lambda parameters for the Crow-AMSAA 
+		 model are 0.55 and 0.21, respectively.</p>
+                                                <p>The SimuMatic folio called "Test Design - 10 Systems" 
+		 contains all the simulated data and analysis results based on 
+		 the assumption that 10 systems will be tested. To recreate this 
+		 folio on your own, follow the steps described next.</p>
+                                                <ol style="list-style: decimal;">
+                                                    <li value="1">Choose <span style="font-weight: bold;">Home &gt; Insert 
+			 &gt; SimuMatic</span> and choose the<span style="font-weight: bold;"> 
+			 Repairable Systems SimuMatic</span> option to open the <a href="rga_simumatic_setup_window.htm">SimuMatic Setup window</a>.</li>
+                                                    <li value="2">On the Main tab of the setup window, select the <span style="font-weight: bold;">Multiple Systems - Concurrent</span> 
+			 data type and choose <span style="font-weight: bold;">Hour 
+			 (hr)</span> for the time units. Then, in the <span style="font-weight: bold;">Parameters</span> 
+			 area, enter <span style="font-weight: bold;">0.55</span> for 
+			 beta and <span style="font-weight: bold;">0.21</span> for 
+			 lambda.</li>
+                                                    <li value="3">In the <span style="font-weight: bold;">Data Sets / 
+			 Points</span> area on the Main tab, specify that you will 
+			 create 200 data sets in order to simulate a time terminated 
+			 test that ends at 2,000 hours. As a conservative guess, enter 
+			 <span style="font-weight: bold;">10</span> for the <span style="font-weight: bold;">Number 
+			 of systems</span> that will be tested. The area will appear 
+			 as shown next.</li>
+                                                </ol>
+                                                <p style="text-align: center;">
+                                                    <img src="images/simumatic_data_sets.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <ol start="4" style="list-style: decimal;">
+                                                    <li value="4">On the Settings tab, select the <span style="font-weight: bold;">Use 
+			 Seed</span> check box and enter a seed value of 1. Then enter 
+			 <span style="font-weight: bold;">4</span> in the <span style="font-weight: bold;">Math 
+			 Precision</span> area.</li>
+                                                    <li value="5">On the Analysis tab, enter <span style="font-weight: bold;">90</span> 
+			 in the <span style="font-weight: bold;">Confidence Bounds 
+			 on Plot</span> area to specify the bounds that will be available 
+			 to show in all the plots. In this case, lines will be available 
+			 that show the 90% one-sided lower bound and 90% one-sided 
+			 upper bound.</li>
+                                                    <li value="6">On the Test Design tab, select the <span style="font-weight: bold;">Calculate 
+			 Target Time</span> option, then specify that you will estimate 
+			 the test time required to demonstrate an instantaneous MTBF 
+			 of <span style="font-weight: bold;">800</span> hours. To place 
+			 a target point on the instantaneous MTBF vs. time plot that 
+			 marks the 90% lower one-sided confidence bound on the required 
+			 test time, enter <span style="font-weight: bold;">90</span> 
+			 in the <span style="font-weight: bold;">Lower 1-sided Confidence 
+			 Level</span> field.</li>
+                                                </ol>
+                                                <p style="text-align: center;">
+                                                    <img src="images/simumatic_example_calc_target_time.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <ol start="7" style="list-style: decimal;">
+                                                    <li value="7">On the Results tab, select the <span style="font-weight: bold;">Demonstrated 
+			 MTBF</span> option and clear all other options and inputs. 
+			 You can use the <span style="font-weight: bold;">Clear All</span> 
+			 icon <img src="images/icon_clear16.png" alt="" style="border: none;" border="0" /> to delete any values entered in 
+			 the first four areas.</li>
+                                                    <li value="8">Click the <span style="font-weight: bold;">Generate</span> 
+			 button to create and analyze the data.</li>
+                                                </ol>
+                                                <p>The Simulation sheet of the new <a href="rga_simumatic_setup_window.htm">SimuMatic 
+		 folio</a> displays the results for each data set in separate rows 
+		 on the Simulation sheet, as shown next (where the parameters and 
+		 calculated results for the first 22 data sets are visible).</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/simumatic_example_folio.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <p style="margin-left: 0px;">The Beta and Lambda columns display 
+		 the parameters that were calculated for each data set. The DMTBF 
+		 (hr) column shows the demonstrated MTBF at the end of the test, 
+		 and the last column shows the test time required to demonstrate 
+		 the target MTBF (an instantaneous MTBF of 800 hours, as specified 
+		 on the Analysis tab of the <a href="rga_simumatic_setup_window.htm">setup 
+		 window</a>).</p>
+                                                <p>The Sorted sheet shows the results for each column sorted from 
+		 least to greatest. On this sheet, you can see the demonstrated 
+		 MTBF at the 10th percentile of the results (i.e., 90% one-sided 
+		 lower bound), shown next.</p>
+                                                <p style="margin-left: 0px;text-align: center;">
+                                                    <img src="images/simumatic_example_sorted.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <p>This shows, with 90% confidence, that the demonstrated MTBF 
+		 at the end of a 2,000-hour test will be at least 647.0804 hours.</p>
+                                                <p>The T(IMTBF=800 hr) column displays the total accumulated test 
+		 time required to demonstrate the MTBF goal of 800 hours. You will 
+		 use the required test time to calculate the number of systems 
+		 that need to be tested.</p>
+                                                <p>On the Sorted sheet, you can see that the 90% upper one-sided 
+		 confidence bound on the required test time is 29,806 hours, as 
+		 shown next.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/simumatic_example_sorted2.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <p style="margin-left: 0px;">Given that each system in the test 
+		 accumulates 2,000 hours of testing, the current plan of 10 systems 
+		 will lead to a total accumulated time of 20,000 hours. Therefore, 
+		 approximately 10,000 hours of additional test time are required 
+		 in order to accumulate 29,535 test hours and reach the target 
+		 MTBF. In other words, an additional 5 systems (each tested for 
+		 2,000 hours) will be needed to accumulate enough test time.</p>
+                                                <p>To confirm that 5 additional systems will be enough to demonstrate 
+		 the goal MTBF, return to the RGA SimuMatic Setup window and change 
+		 the <span style="font-weight: bold;">Number of systems</span> 
+		 on the Main tab to <span style="font-weight: bold;">15</span>. 
+		 Then perform the simulation again and check the 90% one-sided 
+		 lower bound on the demonstrated MTBF. The "Test Design – 
+		 15 Systems" folio contains all the simulated data and analysis 
+		 results based on the assumption that 15 systems will be tested. 
+		 The lower bound on the demonstrated MTBF with 15 systems is shown 
+		 next.</p>
+                                                <p style="margin-left: 0px;text-align: center;">
+                                                    <img src="images/simumatic_example_sorted3.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <p style="margin-left: 0px;">According to this result, you know 
+		 with 90% confidence that testing 15 systems for 2,000 hours will 
+		 demonstrate an MTBF of at least 800.6462 hours at the end of the 
+		 test. You conclude that 15 systems will be sufficient to demonstrate 
+		 the goal MTBF.</p>
+                                                <!-- closing leftCol div -->
+                                            </div>
+                                            <div class="rightCol" data-mc-conditions="Primary.online_only">
+                                                <h4>Related Topics and Links</h4>
+                                                <ul class="related_topics_internal">
+                                                    <li style="text-align: left;"><a href="monte_carlo_simulation_and_the_simumatic_utility.htm">Monte 
+			 Carlo and SimuMatic</a>
+                                                    </li>
+                                                    <li style="text-align: left;"><a href="weibull_simumatic_example.htm">Life 
+			 Data SimuMatic Example</a>
+                                                    </li>
+                                                    <li style="text-align: left;"><a href="alta_simumatic_example.htm">Life-Stress 
+			 Data SimuMatic Example</a>
+                                                    </li>
+                                                </ul>
+                                                <!-- closing rightCol div -->
+                                            </div>
+                                            <!-- closing wrapper div -->
+                                        </div>
+                                    </div>
+                                    <p class="footer-text"><a href="copyright.htm"><span style="text-decoration: none;">© </span><span class="mc-variable Primary.Year variable">2023</span><span style="text-decoration: none;"> </span><span class="mc-variable Primary.Company variable">Hottinger Bruel &amp; Kjaer Inc.</span><span style="text-decoration: none;"> All rights reserved.</span></a>
+                                    </p>
+                                    <script type="text/javascript">/*<![CDATA[*/$('a[target="_blank"]').attr("rel", "noopener");/*]]>*/</script>
+                                </div>
+                            </div>
+                        </div>
+                    </div><a data-close="true"></a>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>

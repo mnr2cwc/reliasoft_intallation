@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" class="_Skins_HTML5___Side_Navigation" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../" data-mc-has-content-body="True" data-mc-toc-path="Reliability Growth Analysis (RGA) Folios|Crow Extended Model|Calculations and Plots" data-mc-conditions="Primary.RGA" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic;Default" data-mc-preload-images="false" data-mc-in-preview-mode="false">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><title>QCP Calculations and Plots for Crow Extended</title>
+        <script type="text/javascript" async="async" src="" data-consent-src="https://www.googletagmanager.com/gtag/js?id=UA-73405023-4" data-category-consent="cookie_cat_statistic">
+        </script>
+        <link href="../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/foundation.6.2.3.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <style>/*&lt;meta /&gt;*/
+
+.button.previous-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.next-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.separator-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.print-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.needs-pie
+{
+	behavior: url('../Resources/Scripts/PIE-no-motw.htc');
+}
+
+</style>
+        <link href="resources/stylesheets/styles.css" rel="stylesheet" type="text/css" />
+        <script src="../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../Resources/Scripts/purify.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.config.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/foundation.6.2.3_custom.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/plugins.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/MadCapAll.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="https://code.jquery.com/jquery-2.2.4.min.js">
+        </script>
+        <script>/*<![CDATA[*/
+			if (window.location.hostname == 'help.reliasoft.com') {
+			const head = document.getElementsByTagName('head')[0];
+			const script = document.createElement('script');
+			script.type = 'text/javascript';
+			script.src = 'https://policy.app.cookieinformation.com/uc.js';
+			head.appendChild(script);
+			}/*]]>*/
+		</script>
+        <script type="text/javascript">/* <![CDATA[ */
+			window.dataLayer = window.dataLayer || [];
+			function gtag(){dataLayer.push(arguments);}
+			gtag('js', new Date());
+
+			gtag('config', 'UA-73405023-4');
+		/* ]]> */</script>
+        <script type="text/javascript" data-category-consent="cookie_cat_statistic">/* <![CDATA[ */	
+			$(document).ready(function(){
+			/* ----- record search terms with no results ------ */      
+			if($(".total-results").length == 0) {
+			/* not search results page */
+			} else {
+			/* check for any DOM changes in results number */
+			$(".total-results").on('DOMSubtreeModified', function () {
+			var totalResults = $(this).text();
+			/* strip quotes from term string */
+			var searchTerm = $(".query").text().replace(/\"/g, "");
+			/* if results number equals zero, send analytics event */
+			if (totalResults == "0") {
+			gtag('event', 'No results', {
+			'event_category': 'search',
+			'event_label': searchTerm,
+			});
+			}
+			});
+			}
+			});
+		/* ]]> */</script>
+    </head>
+    <body>
+        <div class="foundation-wrap off-canvas-wrapper">
+            <div class="off-canvas-wrapper-inner" data-off-canvas-wrapper="">
+                <aside class="off-canvas position-left" role="navigation" id="offCanvas" data-off-canvas="" data-position="left" data-mc-ignore="true">
+                    <ul class="off-canvas-accordion vertical menu off-canvas-list" data-accordion-menu="" data-mc-back-link="Back" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="True" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True">
+                    </ul>
+                </aside>
+                <div class="off-canvas-content inner-wrap" data-off-canvas-content="">
+                    <div data-sticky-container="" class="title-bar-container">
+                        <nav class="title-bar tab-bar sticky" role="banner" data-sticky="" data-options="marginTop:0" style="width:100%" data-sticky-on="only screen and (max-width: 1279px)" data-mc-ignore="true"><a class="skip-to-content fluid-skip showOnFocus" href="#">Skip To Main Content</a>
+                            <div class="middle title-bar-section outer-row clearfix">
+                                <div class="menu-icon-container relative clearfix">
+                                    <div class="central-account-wrapper">
+                                        <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                            <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                                <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <button class="menu-icon" aria-label="Show Navigation Panel" data-toggle="offCanvas"><span></span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="title-bar-layout outer-row">
+                                <div class="logo-wrapper"><a class="logo" href="current_application_intro.htm" alt="Logo"></a>
+                                </div>
+                                <div class="navigation-wrapper nocontent">
+                                    <ul class="navigation clearfix" role="navigation" data-mc-css-tree-node-has-children="has-children" data-mc-css-sub-menu="sub-menu" data-mc-expand-event="mouseenter" data-mc-top-nav-menu="True" data-mc-max-depth="3" data-mc-include-icon="False" data-mc-include-indicator="False" data-mc-include-children="True" data-mc-include-siblings="True" data-mc-include-parent="True" data-mc-toc="True">
+                                        <li class="placeholder" style="visibility:hidden"><a>placeholder</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="central-account-wrapper">
+                                    <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                        <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                            <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="nav-search-wrapper">
+                                    <div class="nav-search row">
+                                        <form class="search" action="#">
+                                            <div class="search-bar search-bar-container needs-pie">
+                                                <input class="search-field needs-pie" type="search" aria-label="Search Field" placeholder="Search" />
+                                                <div class="search-filter-wrapper"><span class="invisible-label" id="search-filters-label">Filter: </span>
+                                                    <div class="search-filter" aria-haspopup="true" aria-controls="sf-content" aria-expanded="false" aria-label="Search Filter" title="All Files" role="button" tabindex="0">
+                                                    </div>
+                                                    <div class="search-filter-content" id="sf-content">
+                                                        <ul>
+                                                            <li>
+                                                                <button class="mc-dropdown-item" aria-labelledby="search-filters-label filterSelectorLabel-00001"><span id="filterSelectorLabel-00001">All Files</span>
+                                                                </button>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                                <div class="search-submit-wrapper" dir="ltr">
+                                                    <div class="search-submit" title="Search" role="button" tabindex="0"><span class="invisible-label">Submit Search</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </nav>
+                    </div>
+                    <div class="main-section">
+                        <div class="row outer-row sidenav-layout">
+                            <nav class="sidenav-wrapper">
+                                <div class="sidenav-container">
+                                    <ul class="off-canvas-accordion vertical menu sidenav" data-accordion-menu="" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu accordion-menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="False" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True" data-mc-side-nav-menu="True">
+                                    </ul>
+                                </div>
+                            </nav>
+                            <div class="body-container">
+                                <div data-mc-content-body="True">
+                                    <p class="page-title"> <span class="mc-variable Primary.Product variable">Weibull++</span> Version <span class="mc-variable Primary.Version4digit variable">2023</span> <span class="mc-variable Primary.Publication variable">Online Help</span></p>
+                                    <div class="nocontent">
+                                        <div class="MCBreadcrumbsBox_0 breadcrumbs" role="navigation" aria-label="Breadcrumbs" data-mc-breadcrumbs-divider=" / " data-mc-breadcrumbs-count="3" data-mc-toc="True"><span class="MCBreadcrumbsPrefix"> </span>
+                                        </div>
+                                    </div>
+                                    <div class="buttons popup-container clearfix topicToolbarProxy mc-component nocontent" style="mc-topic-toolbar-items: Home PreviousTopic NextTopic Back Forward Separator Print;">
+                                        <div class="button-group-container-left">
+                                            <button class="button needs-pie previous-topic-button" title="Navigate previous" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate previous">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <button class="button needs-pie next-topic-button" title="Navigate next" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate next">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <div class="button-separator">
+                                            </div>
+                                            <button class="button needs-pie print-button" title="Print">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Print">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div role="main" id="mc-main-content">
+                                        <div class="wrapper">
+                                            <div class="leftCol">
+                                                <h1><span class="mc-variable System.Title variable">QCP Calculations and Plots for Crow Extended</span>
+                                                </h1>
+                                                <p><span style="font-style: italic;">For reliability growth data analysis 
+ only</span>.</p>
+                                                <p>Weibull++ includes a Quick Calculation Pad (QCP) for computing 
+		 useful metrics, as well as multiple plots that allow you to visualize 
+		 the results of your analyses. This topic describes the calculations 
+		 and plots you can obtain from data sheets analyzed with the <a href="analysis_with_the_crow_extended_model.htm">Crow Extended 
+		 model</a>.</p>
+                                                <p class="Note"><span style="font-style: italic;font-weight: bold;">Note:</span> 
+		 When you analyze data from multiple systems, Weibull++ combines 
+		 the data to create a single representative system (i.e., equivalent 
+		 system, superposition system or cumulative timeline, depending 
+		 on the data type). Any plots generated for the combined data set 
+		 and subsequent analyses via the Quick Calculation Pad will be 
+		 based on the resulting representative system. See <a href="times-to-failure_data_with_multiple_systems.htm">Times-to-Failure 
+		 Data from Multiple Systems</a> and <a href="fielded_data.htm">Fielded 
+		 Data</a> for more information about how the software combines 
+		 the data for analysis.</p>
+                                                <h2>QCP Calculations</h2>
+                                                <p>You can open the Quick Calculation Pad (QCP) by choosing <span style="font-weight: bold;">Growth Data &gt; Analysis &gt; Quick 
+		 Calculation Pad</span> or by clicking the icon on the control 
+		 panel.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/icon_qcp.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <p>To perform a calculation, select the appropriate option and 
+		 enter any required inputs in the <span style="font-weight: bold;">Input</span> 
+		 area, then click <span style="font-weight: bold;">Calculate</span>. 
+		 For more detailed information about all the options available 
+		 in the QCP, see <a href="quick_calculation_pad.htm">Quick Calculation 
+		 Pad (QCP)</a>.</p>
+                                                <p>The Basic Calculations tab of the QCP includes the typical calculations 
+		 for traditional reliability growth analysis (e.g., cumulative/instantaneous 
+		 MTBF and expected number of failures). These calculations are 
+		 applicable only when your data set includes BC failure modes. 
+		 (See <a href="qcp_calculations_and_plots_for_traditional_rga.htm">QCP 
+		 Calculations and Plots for Traditional RGA</a>.)</p>
+                                                <p>On the Extended Calculations tab, the available calculations 
+		 will vary depending on whether you’re analyzing failure times 
+		 or mixed (discrete) data. For failure times, the calculated values 
+		 will be mean time between failures (MTBF) and failure intensity 
+		 (FI). For mixed data, the values will be reliability and probability 
+		 of failure. Most of these calculations are applicable only when 
+		 your data set includes BD failure modes.</p>
+                                                <ul style="list-style: disc;">
+                                                    <li>Three values can be calculated for either the mean time 
+			 between failures (MTBF), failure intensity (FI).
+                   <ul style="list-style: disc;"><li>The <span style="font-weight: bold;">Demonstrated/Achieved</span> 
+				 values reflect the reliability at the end of the observation 
+				 period, before any delayed fixes have been implemented.</li><li>The <span style="font-weight: bold;">Projected</span> 
+				 values reflect the reliability that will be achieved after 
+				 the delayed fixes have been implemented.</li><li>The <span style="font-weight: bold;">Growth Potential</span> 
+				 values are the best values that could be achieved by applying 
+				 the current reliability growth management strategy. In 
+				 other words, this estimates the maximum reliability growth 
+				 that you can expect if you continue to find new failure 
+				 modes at the same rate and make the same types of decisions 
+				 about which failure modes to fix.</li></ul></li>
+                                                    <li>
+                                                        <p><span style="font-weight: bold;">Discovery Rate</span> is the rate at 
+ which new BD failure modes are being discovered (i.e., the failure intensity 
+ of unseen BD modes) at a specified time. For example, if the discovery 
+ rate at 400 hours is 0.02, then 0.02 new BD modes are being discovered 
+ every hour (equivalently, 2 new BD modes are discovered every 100 hours).</p>
+                                                    </li>
+                                                    <li>
+                                                        <p><span style="font-weight: bold;">MTBF BD Unseen</span> is&#160;the mean 
+ time between failures due to unseen failure modes at a specified time 
+ (i.e., BD modes that did not appear during the observation period but 
+ are estimated from the analysis).</p>
+                                                    </li>
+                                                    <li>
+                                                        <p><span style="font-weight: bold;">Number of Failures</span> is the cumulative 
+ number of failures that are expected to occur by a specified time, based 
+ on the fitted model.</p>
+                                                        <ul style="list-style: disc;">
+                                                            <li>If the data set includes BC failure modes, then 
+				 this value is calculated on the assumption that the reliability 
+				 changed during the observation period. The option will 
+				 thus be on the Basic Calculation tab with the other typical 
+				 calculations for <a href="qcp_calculations_and_plots_for_traditional_rga.htm">traditional 
+				 reliability growth analysis</a> (e.g., cumulative/instantaneous 
+				 MTBF).</li>
+                                                            <li>Otherwise, the calculation assumes that the reliability 
+				 neither deteriorated nor improved during the observation 
+				 period (i.e., beta = 1).</li>
+                                                        </ul>
+                                                    </li>
+                                                    <li>
+                                                        <p><span style="font-weight: bold;">Expected Fleet Failures</span> is the 
+ number of failures that are expected to occur for all systems by a specified 
+ time. This option is available only for fielded repairable data and for 
+ fielded fleet data.</p>
+                                                    </li>
+                                                </ul>
+                                                <h2><a name="Plots" id="Plots"></a>Plots</h2>
+                                                <p>You can create plots by choosing <span style="font-weight: bold;">Growth 
+		 Data &gt; Analysis &gt; Plot</span> or by clicking the icon on 
+		 the control panel.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/icon_plot.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <p>This section describes the types of plots you can create for 
+		 the Crow Extended model. The scaling, setup, exporting and confidence 
+		 bounds settings are similar to the options available for all other 
+		 reliability growth analysis plot sheets. (See <a href="plot_utilities.htm">Plots</a>.)</p>
+                                                <p>Once again, the available calculations will vary depending on 
+		 whether you’re analyzing failure times or mixed (discrete) data. 
+		 For failure times, the calculated values will be mean time between 
+		 failures (MTBF) and failure intensity (FI). For mixed data, the 
+		 values will be reliability and probability of failure.</p>
+                                                <p>The plots described next apply to data sets that include at 
+		 least some BD modes. Some of these plots apply specifically to 
+		 data sets that consist entirely of A/BD modes (e.g., when you 
+		 use the Crow Extended model to analyze <a href="fielded_data.htm">fielded 
+		 data</a>), where the analysis assumes that there is no reliability 
+		 growth during the observation.</p>
+                                                <ul style="list-style: disc;">
+                                                    <li><span style="font-weight: bold;">Cumulative Number of 
+			 Failures</span> shows the total number of failures versus 
+			 time. Data points on the plot represent the cumulative number 
+			 of failures that have been reported by a given time (e.g., 
+			 the second point marks the time at which the second failure 
+			 was observed). The lines that can be included will vary depending 
+			 on whether there are BC modes in the data set.
+                   <ul style="list-style: disc;"><li>If both BC and BD modes are included, the plot can 
+				 include the Expected Failures line, which serves as an 
+				 empirical goodness-of-fit test for the Crow Extended model. 
+				 It is fitted using the beta that was calculated from the 
+				 data points.</li><li>If only A/BD modes are included, the plot can include 
+				 the Assumed Parameters line based on the assumption that 
+				 beta = 1 (i.e., no reliability growth was experienced 
+				 during the observation period) and the Estimated Parameters 
+				 line based on the beta calculated from the data points. 
+				 You can then compare the two lines to evaluate whether 
+				 the beta = 1 assumption is valid.</li></ul></li>
+                                                    <li>The <span style="font-weight: bold;">[Value] vs. Time</span> plots show 
+			 how the value increases, decreases or remains constant over 
+			 time. The points represent the actual failure times in the 
+			 data set and the plot includes one line for the instantaneous 
+			 value and one line for the cumulative value. These plots are 
+			 available when your data set includes BC failure modes.</li>
+                                                    <li><span style="font-weight: bold;">Beta Bounds</span> 
+			 is available when only A/BD modes are included in the data 
+			 set. This plot is used to assess the validity of the assumption 
+			 that beta = 1. For example, if the two-sided 95% confidence 
+			 bounds on beta do not include 1, then you can (with 95% confidence) 
+			 reject the hypothesis that beta = 1. The following lines can 
+			 be shown in the plot:
+                   <ul style="list-style: disc;"><li>The Beta Hypothesis line marks beta = 1.</li><li>The Beta Bounds lines show the confidence bounds 
+				 for beta at five different confidence levels. You can 
+				 configure these lines using the <a href="beta_bounds_window.htm">Beta 
+				 Bounds window</a>.</li></ul></li>
+                                                    <li><span style="font-weight: bold;">System Operation</span> 
+			 is available only for multiple systems analysis. It shows 
+			 the failure times of each system in the data set, along with 
+			 the timeline for their representative system (i.e., equivalent 
+			 system, superposition system or cumulative timeline), which 
+			 is used to evaluate all the failures and fixes that occurred 
+			 during the observation period. Each <a href="event_codes_for_crow_extended.htm">type 
+			 of event</a> is color coded on the plot: failure (red circle), 
+			 implemented fix (yellow triangle), performance failure (blue 
+			 circle) and quality failure (green diamond).<br /><br />			To learn more about how the failure times are combined, see 
+			 the following topics:
+                   <ul style="list-style: disc;"><li>For multiple systems times-to-failure data types, 
+				 see <a href="times-to-failure_data_with_multiple_systems.htm">Times-to-Failure 
+				 Data from Multiple Systems</a>.</li><li>For fielded data types, see <a href="fielded_data.htm">Fielded 
+				 Data</a>.</li></ul></li>
+                                                    <li>The <span style="font-weight: bold;">Growth Potential</span> 
+			 plots are applicable only when the data set includes BD failure 
+			 modes. The plots can include these items:</li>
+                                                </ul>
+                                                <ul style="list-style: disc;">
+                                                    <ul style="list-style: disc;">
+                                                        <li>
+                                                            <p>The Demonstrated/Achieved point represents the value at 
+		 the end of the test, before any delayed fixes have been implemented.</p>
+                                                        </li>
+                                                        <li>
+                                                            <p>The Projected point represents the expected value after 
+		 the delayed fixes have been implemented.</p>
+                                                        </li>
+                                                        <li>
+                                                            <p>The Growth Potential line represents the best value that 
+		 could be achieved by applying the current reliability growth management 
+		 strategy (i.e., the portion of the system's failure intensity 
+		 that will be addressed by design fixes).</p>
+                                                        </li>
+                                                        <li>
+                                                            <p>If desired, you can use the <a href="basic_plot_features.htm#Show_or_Hide_Plot_Items">Show/Hide 
+		 Plot Items window</a> to show the Instantaneous line, which shows 
+		 how the value changes over time during the test. The instantaneous 
+		 value is calculated over a small interval <span style="font-style: italic;">dt</span> 
+		 that begins at a given time. For example, an instantaneous MTBF 
+		 of 5 hours at 100 hours duration means that, over the next small 
+		 interval <span style="font-style: italic;">dt</span> that begins 
+		 at 100 hours, the average MTBF will be 5 hours.</p>
+                                                        </li>
+                                                        <li>
+                                                            <p>If desired, you can estimate the projected MTBF or failure 
+		 intensity with a specified amount of further testing. This option 
+		 is applicable only for developmental testing when BD failure modes 
+		 are included in the data. To enable this option and specify a 
+		 time greater than the termination time, click the <span style="font-weight: bold;">[...] 
+		 </span>button.</p>
+                                                        </li>
+                                                    </ul>
+                                                </ul>
+                                                <p style="text-align: center;">
+                                                    <img src="images/future_projection_plot.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <ul style="list-style: disc;">
+                                                    <li>
+                                                        <p>The <span style="font-weight: bold;">Final</span> bar charts provide 
+ the same information as the Growth Potential plots, but using bars instead 
+ of lines. </p>
+                                                    </li>
+                                                    <li>
+                                                        <p><span style="font-weight: bold;">Cumulative Number of BD Modes</span> 
+ shows the total number of unique observed BD modes versus time. This plot 
+ can include these items:</p>
+                                                        <ul class="add-top-margin" style="list-style: disc;">
+                                                            <li>
+                                                                <p>Data points on the plot represent the cumulative number of BD 
+	 modes that have been discovered by a given time. For example, the 
+	 second point marks the time at which the second unique BD mode (e.g., 
+	 BD2) was observed.</p>
+                                                            </li>
+                                                            <li>
+                                                                <p>The Cumulative Number of BD Modes line is fitted to the data 
+	 points and shows how the cumulative number of discovered BD modes 
+	 changes with time.</p>
+                                                            </li>
+                                                        </ul>
+                                                    </li>
+                                                    <li>
+                                                        <p><span style="font-weight: bold;">MTBF BD Unseen</span> and <span style="font-weight: bold;">Discovery 
+ Rate</span> show the rate at which new unique BD failure modes are being 
+ discovered at any given time. For example, if the MTBF for unseen BD modes 
+ is 50 hours, then 2 more unique BD modes are expected to be observed over 
+ the next 100 hours. The discovery rate is the failure intensity of the 
+ unseen BD modes (i.e., the inverse of the MTBF). In a successful reliability 
+ growth test, the MTBF for unseen BD modes will increase over time and 
+ the discovery rate will decrease.</p>
+                                                    </li>
+                                                    <li>
+                                                        <p>The <span style="font-weight: bold;">Individual Mode</span> bar charts 
+ show two bars for each failure mode. Use the <a href="select_modes_to_plot.htm">Plot 
+ Modes window</a> to choose which failure modes to include in the chart.</p>
+                                                        <ul class="add-top-margin" style="list-style: disc;">
+                                                            <li>
+                                                                <p>The Before bars represents the value at the end of the test, 
+	 before any delayed fixes have been implemented.</p>
+                                                            </li>
+                                                            <li>
+                                                                <p>The After bars are available only for BD modes and represents 
+	 the value after the delayed fixes have been implemented.</p>
+                                                            </li>
+                                                        </ul>
+                                                    </li>
+                                                </ul>
+                                                <ul style="list-style: disc;">
+                                                    <li>
+                                                        <p>The <span style="font-weight: bold;">Failure Mode Strategy</span> pie 
+ chart breaks down the overall failure intensity (FI) into six possible 
+ categories:</p>
+                                                        <ul style="list-style: disc;" class="add-top-margin">
+                                                            <li>
+                                                                <p>The Type A slice represents the FI that is due to failure modes 
+	 that are ignored (i.e., no fixes will be implemented). </p>
+                                                            </li>
+                                                            <li>
+                                                                <p>The Type BC - Seen slice represents the FI that is due to BC 
+	 modes that were observed and for which fixes were implemented.</p>
+                                                            </li>
+                                                            <li>
+                                                                <p>The Type BC - Unseen and Type BD - Unseen slices represents 
+	 the FI that is due to BC and BD modes that were not observed but are 
+	 estimated from the analysis. If they were observed (e.g., through 
+	 future testing), fixes would be implemented.</p>
+                                                            </li>
+                                                            <li>
+                                                                <p>The Type BD - Remained and Type BD - Removed slices represent 
+	 the FI that is due to BD modes that were observed (i.e., they represent 
+	 the FI due to seen BD modes). The Remained slice represents the portion 
+	 of FI that is expected to stay in the system because the fixes are 
+	 not 100% effective, while the Removed slice represents the FI that 
+	 is expected to be eliminated.</p>
+                                                            </li>
+                                                        </ul>
+                                                    </li>
+                                                    <li>
+                                                        <p><span style="font-weight: bold;">Conditional Reliability/Unreliability</span> 
+ is available only when you are using the Repairable data sheet. These 
+ plots show the reliability/unreliability versus system age or mission 
+ time.</p>
+                                                        <ul class="add-top-margin" style="list-style: disc;">
+                                                            <li>
+                                                                <p>If you choose to hold the system age constant, the plots will 
+	 show the reliability/unreliability for different mission times. For 
+	 example, assuming that the system has already operated for 100 hours, 
+	 the plot can show the reliability for the next 10 hours, 20 hours, 
+	 30 hours, etc.</p>
+                                                            </li>
+                                                            <li>
+                                                                <p>If you choose to hold mission time constant, the plots will 
+	 show the reliability/unreliability for different system ages. For 
+	 example, assuming that the mission will be 100 hours, the plot can 
+	 show the reliability for a system that has already operated for 10 
+	 hours, 20 hours, 30 hours, etc.</p>
+                                                            </li>
+                                                        </ul>
+                                                        <p>To specify which value will be held constant, click the<span style="font-weight: bold;"> 
+ [...]</span> button on the control panel. In the window that appears, 
+ select the type of metric that will be held constant, as shown next. Then 
+ enter the constant value in the input field.</p>
+                                                        <p style="text-align: center;">
+                                                            <img src="images/constant_mission_time.png" alt="" style="border: none;" border="0" />
+                                                        </p>
+                                                    </li>
+                                                </ul>
+                                                <p>&#160;</p>
+                                                <p class="Note"><span style="font-weight: bold;font-style: italic;">Tip:</span> 
+ Weibull++ includes two additional plot utilities you can use across all 
+ types of data: the <a href="overlay_plots.htm">overlay plot</a>, which 
+ allows you to compare different data sets or models; and the <a href="side-by-side_plots.htm">side-by-side 
+ plot</a>, which allows you to display different plots of a single data 
+ set all in a single window for easy comparison.</p>
+                                                <!-- closing leftCol div -->
+                                            </div>
+                                            <div class="rightCol" data-mc-conditions="Primary.online_only">
+                                                <h4>Related Topics and Links</h4>
+                                                <ul class="related_topics_internal">
+                                                    <li style="text-align: left;"><a href="quick_calculation_pad.htm">Quick 
+			 Calculation Pad (QCP)</a>
+                                                    </li>
+                                                </ul>
+                                                <!-- closing rightCol div -->
+                                            </div>
+                                            <!-- closing wrapper div -->
+                                        </div>
+                                    </div>
+                                    <p class="footer-text"><a href="copyright.htm"><span style="text-decoration: none;">© </span><span class="mc-variable Primary.Year variable">2023</span><span style="text-decoration: none;"> </span><span class="mc-variable Primary.Company variable">Hottinger Bruel &amp; Kjaer Inc.</span><span style="text-decoration: none;"> All rights reserved.</span></a>
+                                    </p>
+                                    <script type="text/javascript">/*<![CDATA[*/$('a[target="_blank"]').attr("rel", "noopener");/*]]>*/</script>
+                                </div>
+                            </div>
+                        </div>
+                    </div><a data-close="true"></a>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>

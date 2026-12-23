@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" class="_Skins_HTML5___Side_Navigation" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../" data-mc-has-content-body="True" data-mc-toc-path="Reliability Growth Analysis (RGA) Folios|Reliability Growth Repairable Systems Analysis" data-mc-conditions="Primary.RGA" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic;Default" data-mc-preload-images="false" data-mc-in-preview-mode="false">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><title>QCP Results and Plots for Repairable Systems Analysis</title>
+        <script type="text/javascript" async="async" src="" data-consent-src="https://www.googletagmanager.com/gtag/js?id=UA-73405023-4" data-category-consent="cookie_cat_statistic">
+        </script>
+        <link href="../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/foundation.6.2.3.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <style>/*&lt;meta /&gt;*/
+
+.button.previous-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.next-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.separator-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.print-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.needs-pie
+{
+	behavior: url('../Resources/Scripts/PIE-no-motw.htc');
+}
+
+</style>
+        <link href="resources/stylesheets/styles.css" rel="stylesheet" type="text/css" />
+        <script src="../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../Resources/Scripts/purify.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.config.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/foundation.6.2.3_custom.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/plugins.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/MadCapAll.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="https://code.jquery.com/jquery-2.2.4.min.js">
+        </script>
+        <script>/*<![CDATA[*/
+			if (window.location.hostname == 'help.reliasoft.com') {
+			const head = document.getElementsByTagName('head')[0];
+			const script = document.createElement('script');
+			script.type = 'text/javascript';
+			script.src = 'https://policy.app.cookieinformation.com/uc.js';
+			head.appendChild(script);
+			}/*]]>*/
+		</script>
+        <script type="text/javascript">/* <![CDATA[ */
+			window.dataLayer = window.dataLayer || [];
+			function gtag(){dataLayer.push(arguments);}
+			gtag('js', new Date());
+
+			gtag('config', 'UA-73405023-4');
+		/* ]]> */</script>
+        <script type="text/javascript" data-category-consent="cookie_cat_statistic">/* <![CDATA[ */	
+			$(document).ready(function(){
+			/* ----- record search terms with no results ------ */      
+			if($(".total-results").length == 0) {
+			/* not search results page */
+			} else {
+			/* check for any DOM changes in results number */
+			$(".total-results").on('DOMSubtreeModified', function () {
+			var totalResults = $(this).text();
+			/* strip quotes from term string */
+			var searchTerm = $(".query").text().replace(/\"/g, "");
+			/* if results number equals zero, send analytics event */
+			if (totalResults == "0") {
+			gtag('event', 'No results', {
+			'event_category': 'search',
+			'event_label': searchTerm,
+			});
+			}
+			});
+			}
+			});
+		/* ]]> */</script>
+    </head>
+    <body>
+        <div class="foundation-wrap off-canvas-wrapper">
+            <div class="off-canvas-wrapper-inner" data-off-canvas-wrapper="">
+                <aside class="off-canvas position-left" role="navigation" id="offCanvas" data-off-canvas="" data-position="left" data-mc-ignore="true">
+                    <ul class="off-canvas-accordion vertical menu off-canvas-list" data-accordion-menu="" data-mc-back-link="Back" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="True" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True">
+                    </ul>
+                </aside>
+                <div class="off-canvas-content inner-wrap" data-off-canvas-content="">
+                    <div data-sticky-container="" class="title-bar-container">
+                        <nav class="title-bar tab-bar sticky" role="banner" data-sticky="" data-options="marginTop:0" style="width:100%" data-sticky-on="only screen and (max-width: 1279px)" data-mc-ignore="true"><a class="skip-to-content fluid-skip showOnFocus" href="#">Skip To Main Content</a>
+                            <div class="middle title-bar-section outer-row clearfix">
+                                <div class="menu-icon-container relative clearfix">
+                                    <div class="central-account-wrapper">
+                                        <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                            <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                                <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <button class="menu-icon" aria-label="Show Navigation Panel" data-toggle="offCanvas"><span></span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="title-bar-layout outer-row">
+                                <div class="logo-wrapper"><a class="logo" href="current_application_intro.htm" alt="Logo"></a>
+                                </div>
+                                <div class="navigation-wrapper nocontent">
+                                    <ul class="navigation clearfix" role="navigation" data-mc-css-tree-node-has-children="has-children" data-mc-css-sub-menu="sub-menu" data-mc-expand-event="mouseenter" data-mc-top-nav-menu="True" data-mc-max-depth="3" data-mc-include-icon="False" data-mc-include-indicator="False" data-mc-include-children="True" data-mc-include-siblings="True" data-mc-include-parent="True" data-mc-toc="True">
+                                        <li class="placeholder" style="visibility:hidden"><a>placeholder</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="central-account-wrapper">
+                                    <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                        <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                            <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="nav-search-wrapper">
+                                    <div class="nav-search row">
+                                        <form class="search" action="#">
+                                            <div class="search-bar search-bar-container needs-pie">
+                                                <input class="search-field needs-pie" type="search" aria-label="Search Field" placeholder="Search" />
+                                                <div class="search-filter-wrapper"><span class="invisible-label" id="search-filters-label">Filter: </span>
+                                                    <div class="search-filter" aria-haspopup="true" aria-controls="sf-content" aria-expanded="false" aria-label="Search Filter" title="All Files" role="button" tabindex="0">
+                                                    </div>
+                                                    <div class="search-filter-content" id="sf-content">
+                                                        <ul>
+                                                            <li>
+                                                                <button class="mc-dropdown-item" aria-labelledby="search-filters-label filterSelectorLabel-00001"><span id="filterSelectorLabel-00001">All Files</span>
+                                                                </button>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                                <div class="search-submit-wrapper" dir="ltr">
+                                                    <div class="search-submit" title="Search" role="button" tabindex="0"><span class="invisible-label">Submit Search</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </nav>
+                    </div>
+                    <div class="main-section">
+                        <div class="row outer-row sidenav-layout">
+                            <nav class="sidenav-wrapper">
+                                <div class="sidenav-container">
+                                    <ul class="off-canvas-accordion vertical menu sidenav" data-accordion-menu="" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu accordion-menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="False" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True" data-mc-side-nav-menu="True">
+                                    </ul>
+                                </div>
+                            </nav>
+                            <div class="body-container">
+                                <div data-mc-content-body="True">
+                                    <p class="page-title"> <span class="mc-variable Primary.Product variable">Weibull++</span> Version <span class="mc-variable Primary.Version4digit variable">2023</span> <span class="mc-variable Primary.Publication variable">Online Help</span></p>
+                                    <div class="nocontent">
+                                        <div class="MCBreadcrumbsBox_0 breadcrumbs" role="navigation" aria-label="Breadcrumbs" data-mc-breadcrumbs-divider=" / " data-mc-breadcrumbs-count="3" data-mc-toc="True"><span class="MCBreadcrumbsPrefix"> </span>
+                                        </div>
+                                    </div>
+                                    <div class="buttons popup-container clearfix topicToolbarProxy mc-component nocontent" style="mc-topic-toolbar-items: Home PreviousTopic NextTopic Back Forward Separator Print;">
+                                        <div class="button-group-container-left">
+                                            <button class="button needs-pie previous-topic-button" title="Navigate previous" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate previous">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <button class="button needs-pie next-topic-button" title="Navigate next" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate next">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <div class="button-separator">
+                                            </div>
+                                            <button class="button needs-pie print-button" title="Print">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Print">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div role="main" id="mc-main-content">
+                                        <div class="wrapper">
+                                            <div class="leftCol">
+                                                <h1><span class="mc-variable System.Title variable">QCP Results and Plots for Repairable Systems Analysis</span>
+                                                </h1>
+                                                <p><span style="font-style: italic;">For reliability growth data analysis 
+ only</span>.</p>
+                                                <p>Weibull++ includes a Quick Calculation Pad (QCP) for computing 
+		 useful metrics, and multiple plots that allow you to visualize 
+		 the results of your analyses. The following calculations and plots 
+		 are available when you are performing repairable systems analysis 
+		 with the power law or Crow-AMSAA (NHPP) model.</p>
+                                                <p class="Note"><span style="font-style: italic;font-weight: bold;">Note:</span>  
+		 When you analyze data from fielded systems, Weibull++ combines 
+		 the data to create a single superposition system or cumulative 
+		 timeline. Any plots generated for the combined data set and subsequent 
+		 analyses via the Quick Calculation Pad will be based on the resulting 
+		 system/timeline. See <a href="fielded_data.htm">Fielded Data</a> 
+		 for more information about how the software combines the data 
+		 for analysis.
+                </p>
+                                                <h2>QCP Calculations</h2>
+                                                <p>To open the Quick Calculation Pad (QCP), choose <span style="font-weight: bold;">Growth 
+		 Data &gt; Analysis &gt; Quick Calculation Pad</span> or click 
+		 the icon on the control panel.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/icon_qcp.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <p>This section describes the types of calculations you can perform 
+		 in the QCP for repairable systems analysis. For general information 
+		 on how to use the QCP, see <a href="quick_calculation_pad.htm">Quick 
+		 Calculation Pad (QCP)</a>. For information about the metrics and 
+		 plots available for other types of analyses that you can perform 
+		 in Weibull++, see <a href="qcp_calculations_and_plots_for_traditional_rga.htm">QCP 
+		 Calculations and Plots for Traditional RGA</a> and <a href="qcp_calculations_and_plots_for_crow_extended_model.htm">QCP 
+		 Calculations and Plots for Crow Extended</a>.</p>
+                                                <p>When you are performing repairable systems analysis with a Repairable 
+		 or Fleet data sheet, the following calculations will be available:</p>
+                                                <ul style="list-style: disc;">
+                                                    <li>
+                                                        <p>Two values can be calculated for either the <span style="font-weight: bold;">MTBF</span> 
+ or <span style="font-weight: bold;">Failure Intensity</span>:</p>
+                                                        <ul class="add-top-margin" style="list-style: disc;">
+                                                            <li>
+                                                                <p>The <span style="font-weight: bold;">Instantaneous</span> value 
+	 is the MTBF/FI over a small interval <span style="font-style: italic;">dt</span> 
+	 that begins at a specified time. For example, an instantaneous MTBF 
+	 of 5 hours after 100 hours of operation means that, over the next 
+	 small interval <span style="font-style: italic;">dt</span> that begins 
+	 at 100 hours, the average time between failures will be 5 hours.</p>
+                                                            </li>
+                                                            <li>
+                                                                <p>The <span style="font-weight: bold;">Cumulative</span> value 
+	 is the MTBF/FI from time = 0 up to a specified end time. For example, 
+	 a cumulative MTBF of 5 hours from 0 to 100 hours means that the average 
+	 time between failures was 5 hours over the 100-hour period.</p>
+                                                            </li>
+                                                        </ul>
+                                                    </li>
+                                                    <li>
+                                                        <p>The<span style="font-weight: bold;"> Time Given</span> option allows 
+ you to calculate the mission duration given any of the following metrics:</p>
+                                                        <ul class="add-top-margin" style="list-style: disc;">
+                                                            <li>
+                                                                <p>Cumulative MTBF</p>
+                                                            </li>
+                                                            <li>
+                                                                <p>Instantaneous MTBF</p>
+                                                            </li>
+                                                            <li>
+                                                                <p>Cumulative failure intensity (FI)</p>
+                                                            </li>
+                                                            <li>
+                                                                <p>Instantaneous failure intensity (FI)</p>
+                                                            </li>
+                                                        </ul>
+                                                    </li>
+                                                    <li>
+                                                        <p><span style="font-weight: bold;">Number of Failures</span> is the cumulative 
+ number of failures that are expected to occur by a specified time, based 
+ on the fitted model.</p>
+                                                    </li>
+                                                    <li>
+                                                        <p><span style="font-weight: bold;">Expected Fleet Failures</span> is the 
+ number of failures that are expected to occur for all systems by a specified 
+ time. This option is available only for fielded repairable data and for 
+ fielded fleet data.</p>
+                                                    </li>
+                                                </ul>
+                                                <p>The following calculations are available only for the Repairable 
+		 data sheet (which models the number of individual system failures 
+		 vs. system time, rather than the number of fleet failures vs. 
+		 fleet time).</p>
+                                                <ul style="list-style: disc;">
+                                                    <li><span style="font-weight: bold;">Reliability</span> 
+			 is the probability that a system that has already operated 
+			 for a certain amount of time will successfully complete a 
+			 mission of a certain duration. Enter the amount of time that 
+			 the system has already operated for in the <span style="font-weight: bold;">System 
+			 Age</span> field, and enter the duration of the mission in 
+			 the <span style="font-weight: bold;">Mission Time</span> field. 
+			 For example, if the system age = 2 years and mission time 
+			 = 1 year, the QCP will calculate the reliability for one additional 
+			 year of operation after the system has already operated for 
+			 two years (i.e., conditional reliability). To calculate the 
+			 standard (i.e., non-conditional) reliability, enter 0 for 
+			 the system age.</li>
+                                                    <li><span style="font-weight: bold;">Prob. of Failure</span> 
+			 is similar to reliability, except that it is the probability 
+			 that the system will <span style="font-style: italic;">not</span> 
+			 complete the mission. Thus, it is equal to 1 - Reliability.</li>
+                                                    <li><span style="font-weight: bold;">Mission Time</span>&#160;is 
+			 the duration of a mission that a system can complete while 
+			 still maintaining a certain reliability. Enter the required 
+			 reliability in the <span style="font-weight: bold;">Reliability</span> 
+			 field, and if you will assume that the system has already 
+			 operated for a certain time prior to the mission, enter the 
+			 prior operating time in the <span style="font-weight: bold;">System 
+			 Age</span> field. For example, if system age = 1 year and 
+			 reliability = 0.9, then the QCP will calculate the longest 
+			 mission that the system can complete while maintaining a reliability 
+			 of at least 90%, under the assumption that the system that 
+			 has already operated for one year.</li>
+                                                    <li><span style="font-weight: bold;"><a name="Optimum_Overhaul" id="Optimum_Overhaul"></a>Optimum 
+			 Overhaul</span> is the best time to use between regularly 
+			 scheduled renewals of the system. By overhauling the system 
+			 at the right times, you can minimize the total life cycle 
+			 cost. The optimum overhaul time is calculated using the average 
+			 <span style="font-weight: bold;">Repair Cost</span> and the 
+			 <span style="font-weight: bold;">Overhaul Cost</span>. For 
+			 example, if it costs $1,000 to repair the system and $3,000 
+			 to overhaul it, the QCP can calculate the optimum time to 
+			 overhaul the system (e.g., every 5 years).</li>
+                                                </ul>
+                                                <h2><a name="Plots" id="Plots"></a>Plots</h2>
+                                                <p>You can create plots by choosing <span style="font-weight: bold;">Growth 
+		 Data &gt; Analysis &gt; Plot</span> or by clicking the icon on 
+		 the control panel.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/icon_plot.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <p>This section describes the types of plots you can create for 
+		 repairable systems analysis. The scaling, setup, exporting and 
+		 confidence bounds settings are similar to the options available 
+		 for all other reliability growth analysis plot sheets. For more 
+		 information on these common options, see <a href="plot_utilities.htm">Plot 
+		 Utilities</a>.</p>
+                                                <p>When you are performing repairable systems analysis with a Repairable 
+		 or Fleet data sheet, the following plots may be available.</p>
+                                                <ul style="list-style: disc;">
+                                                    <li><span style="font-weight: bold;">Cumulative 
+			 Number of Failures</span> shows 
+			 the total number of failures versus time. Data points on the 
+			 plot represent the cumulative number of failures that have 
+			 been reported by a given time (e.g., the second point marks 
+			 the time at which the second failure was observed). 
+			 The Expected Failures line is fitted to the data points and 
+			 serves as an empirical goodness-of-fit test for the model.</li>
+                                                    <li>The <span style="font-weight: bold;">[Value] vs. Time</span> plots show 
+			 how the value increases, decreases or remains constant over 
+			 time. The points represent the actual failure times in the 
+			 data set and the plot includes one line for the instantaneous 
+			 value and one line for the cumulative value.</li>
+                                                    <li><span style="font-weight: bold;">System 
+			 Operation</span> shows the failure times of each system plotted 
+			 on separate lines. The last line is the timeline for the representative 
+			 system (i.e., superposition system or cumulative timeline), 
+			 which is used to evaluate all the failures that occurred during 
+			 the observation period. To learn more about how the failure 
+			 times are combined, see <a href="fielded_data.htm">Fielded 
+			 Data</a>.</li>
+                                                    <li>
+                                                        <p><span style="font-weight: bold;">Conditional Reliability/Unreliability</span> 
+ is available only when you are using the Repairable data sheet. These 
+ plots show the reliability/unreliability versus system age or mission 
+ time.</p>
+                                                        <ul class="add-top-margin" style="list-style: disc;">
+                                                            <li>
+                                                                <p>If you choose to hold the system age constant, the plots will 
+	 show the reliability/unreliability for different mission times. For 
+	 example, assuming that the system has already operated for 100 hours, 
+	 the plot can show the reliability for the next 10 hours, 20 hours, 
+	 30 hours, etc.</p>
+                                                            </li>
+                                                            <li>
+                                                                <p>If you choose to hold mission time constant, the plots will 
+	 show the reliability/unreliability for different system ages. For 
+	 example, assuming that the mission will be 100 hours, the plot can 
+	 show the reliability for a system that has already operated for 10 
+	 hours, 20 hours, 30 hours, etc.</p>
+                                                            </li>
+                                                        </ul>
+                                                        <p>To specify which value will be held constant, click the<span style="font-weight: bold;"> 
+ [...]</span> button on the control panel. In the window that appears, 
+ select the type of metric that will be held constant, as shown next. Then 
+ enter the constant value in the input field.</p>
+                                                        <p style="text-align: center;">
+                                                            <img src="images/constant_mission_time.png" alt="" style="border: none;" border="0" />
+                                                        </p>
+                                                    </li>
+                                                    <li><span style="font-weight: bold;">Optimum Overhaul</span> 
+			 plots are only available when Beta &gt; 1 and only when you 
+			 are using the Repairable data sheet. These plots show two 
+			 values; economic life and useful life. Economic life is the 
+			 overhaul time that minimizes cost (same as the <a href="#Optimum_Overhaul">QCP 
+			 calculation</a>). Useful life takes into account the reliability 
+			 requirement for the given mission duration. Click <span style="font-weight: bold;">Overhaul 
+			 Settings</span> on the plot control panel to change the parameters.</li>
+                                                </ul>
+                                                <p style="margin-left: 0px;text-align: center;">
+                                                    <img src="images/optimum_overhaul_plot_settings.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <p class="Note"><span style="font-weight: bold;font-style: italic;">Tip:</span> 
+ Weibull++ includes two additional plot utilities you can use across all 
+ types of data: the <a href="overlay_plots.htm">overlay plot</a>, which 
+ allows you to compare different data sets or models; and the <a href="side-by-side_plots.htm">side-by-side 
+ plot</a>, which allows you to display different plots of a single data 
+ set all in a single window for easy comparison.</p>
+                                                <!-- closing leftCol div -->
+                                            </div>
+                                            <div class="rightCol" data-mc-conditions="Primary.online_only">
+                                                <h4>Related Topics and Links</h4>
+                                                <ul class="related_topics_internal">
+                                                    <li style="text-align: left;"><a href="quick_calculation_pad.htm">Quick 
+			 Calculation Pad (QCP)</a>
+                                                    </li>
+                                                    <li style="text-align: left;"><a href="plot_utilities.htm">Plots</a>
+                                                    </li>
+                                                </ul>
+                                                <!-- closing rightCol div -->
+                                            </div>
+                                            <!-- closing wrapper div -->
+                                        </div>
+                                    </div>
+                                    <p class="footer-text"><a href="copyright.htm"><span style="text-decoration: none;">© </span><span class="mc-variable Primary.Year variable">2023</span><span style="text-decoration: none;"> </span><span class="mc-variable Primary.Company variable">Hottinger Bruel &amp; Kjaer Inc.</span><span style="text-decoration: none;"> All rights reserved.</span></a>
+                                    </p>
+                                    <script type="text/javascript">/*<![CDATA[*/$('a[target="_blank"]').attr("rel", "noopener");/*]]>*/</script>
+                                </div>
+                            </div>
+                        </div>
+                    </div><a data-close="true"></a>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>
