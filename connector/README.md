@@ -4,6 +4,123 @@ Open one project for a batch of reads, edits and inserts. The connector starts o
 
 Use **closed, offline Standard FMEA test files**. This is an experimental integration with the installed database component. Keep production and shared repositories out of this workflow. The separate copy workflow needs a local drive that supports hard links, such as NTFS.
 
+See the [XFMEA development plan](XFMEA_ROADMAP.md) for hierarchy support and planned MBSE synchronization.
+
+## Build and inspect a hierarchy
+
+From the folder containing `RSDatabase1.rsr23`, use the Windows tester to list projects before choosing one.
+
+```powershell
+python .\connector\xfmea_tester.py .\RSDatabase1.rsr23 --list-projects
+python .\connector\verify_hierarchy.py
+```
+
+The first command uses your Windows RSDB session to show readable, active projects and whether the connector can edit them. The second uses project 1 of the supplied sample. It creates the hierarchy in a private copy, rolls it back, checks the original records, then repeats the build, commits and reopens the new file. It prints the IDs and output path. Open that copy in XFMEA 2023 and check **Vehicle → Cooling System**. Coolant Pump should precede Auxiliary Pump. Only Coolant Pump should have **Circulate coolant → No flow → Overheating → Seized shaft**. Close and reopen to confirm. Stop if XFMEA requests conversion or repair.
+
+For your own test file, choose a project ID from the listing and a fresh output name.
+
+```python
+from pathlib import Path
+from xfmea_project import list_projects, open_project
+
+source = Path(r"C:\Work\Test.rsr23")
+for info in list_projects(source):
+    print(info["id"], info["name"], info["editable"], info["reason"])
+
+with open_project(source, 1, output=source.with_name("vehicle.rsr23")) as p:
+    vehicle = p.add("item", name="Vehicle")
+    system = p.add("item", vehicle, name="Cooling System")
+    pump = p.add("item", system, name="Coolant Pump", part_number="P-100")
+    p.add("item", system, name="Auxiliary Pump")
+    p.add("function", pump, description="Circulate coolant")
+    print(p.parent("item", pump))
+    print(p.children("item", system))
+    print(p.ancestors("item", pump))
+    print(p.descendants("item", vehicle))
+    print(p.search("item", name="pump"))
+    print(p.find_one("item", part_number="P-100", exact=True))
+    p.commit()
+```
+
+- Navigation and search return detached records with `kind` and `id`. A root has no parent (`None`). Ancestors start with the immediate parent. Descendants follow depth-first order, with child items before functions. Both methods exclude the starting record.
+- `search()` combines filters. Text matches case-insensitive substrings unless you pass `exact=True`. Omit the type to search across all five types. Try `p.search(description="flow")`, `p.search(rating=7)` for any initial or revised rating, or `p.search("cause", occurrence=3, detection=4)` for specific fields. `find_one()` raises `LookupError` for zero or multiple matches.
+- Queries include pending edits. To use the same queries on a detached snapshot, import `ProjectView` and `read_project` from `xfmea_project` and call `ProjectView(read_project(source, 1))`. Project discovery requires Windows because the offline reader cannot check RSDB permissions.
+
+## Match records by configurable keys
+
+Use any editable field, or a combination of fields, as an exact key. Choose fields that are stable and unique within the intended scope. A UUID in a spare text field is optional. The connector creates no indexes, tables or columns in XFMEA.
+
+```python
+from pathlib import Path
+from xfmea_project import open_project
+
+source = Path(r"C:\Work\Test.rsr23")
+with open_project(source, 1, output=source.with_name("pump-import.rsr23")) as p:
+    print(p.key_fields("item"))
+    p.configure_keys({"item": ["part_number", "version"], "function": "requirement"})
+
+    pump = p.upsert("item", parent_id=None, part_number="P-100", version="A",
+                    name="Coolant Pump")
+    print(pump["action"], pump["id"])
+    p.upsert("function", pump["id"], requirement="REQ-100", description="Move coolant")
+
+    # Override the configured item key for a single lookup.
+    print(p.find_by_key("item", key="name", parent_id=None, name="Coolant Pump"))
+
+    # Change identity explicitly. The attached function keeps its parent.
+    p.change_key("item", parent_id=None,
+                 old={"part_number": "P-100", "version": "A"},
+                 new={"part_number": "P-200", "version": "A"})
+    p.commit()
+```
+
+Use the new key in subsequent imports. An upsert with an unfamiliar key will try to create a record. To repeat the example without duplicating the pump, omit the key change or use P-200 on the next run.
+
+| Operation | Behavior |
+| --- | --- |
+| `key_fields(kind)` | Lists editable API field names. IDs, positions, links and other structural fields are excluded. |
+| `configure_keys(mapping)` | Replaces the defaults for this session. They survive commit and rollback. Supply the mapping again when reopening. |
+| `find_by_key(kind, key="part_number", part_number="P-100")` | Returns one detached record or `None`. Supply exactly the key fields. |
+| `upsert(kind, key=["part_number", "version"], **fields)` | Returns a dictionary with `id` and `action` (`created`, `updated` or `skipped`). An unchanged import writes nothing. A copy session with no changes produces no output. |
+| `change_key(kind, old=..., new=...)` | Requires both complete key mappings. Rejects a missing source, an ambiguous match or a destination already in use. |
+
+**Scope matters.** Omit `parent_id` to match the entire project within that record type. New items then default to the top level. Pass `parent_id=None` to restrict matching to root items, or an ID to restrict it to direct children. Supply an actual parent ID to create any non-item. Changing the scope can create a new record in another branch. No record is moved.
+
+**Matching is case-sensitive and exact**, including spaces in Python strings. All key components must be present and nonblank. Ratings compare numerically. An ambiguous key raises `LookupError`. Let errors leave the context to discard a batch, or roll back explicitly if you catch them. Keys apply to these operations only. Direct `add` and `update` calls do not enforce uniqueness.
+
+Only supply fields the import owns. Unspecified comments, ratings and other user data remain intact. Normal update rules for automatic short labels and analysis names still apply. Pass `None` to clear an optional non-key field. Use `ut1` through `ut5` only after checking their use in your project. These names refer to storage columns, independent of XFMEA display labels.
+
+Run `python .\connector\verify_keys.py` from the folder containing the original closed sample. It creates a new copy, imports all five record types, repeats the import, changes the part number and renames the pump. It checks that the same item ID, analysis links, engineering comment and severity survive reopening. In XFMEA 2023 check **Primary Pump** (P-200, version A) → **Circulate coolant → No flow → Overheating → Worn bearing**. The effect should have severity 7 and the comment **Engineering review**.
+
+## Move, reorder and remove records
+
+Start with the closed copy created by [verify_hierarchy.py](verify_hierarchy.py). Here the part number locates the pump across the project, even if its parent changes.
+
+```python
+from xfmea_project import open_project
+
+with open_project("hierarchy.rsr23", 1, output="reorganized.rsr23") as p:
+    p.configure_keys({"item": "part_number"})
+    vehicle = p.find_one("item", name="Vehicle", exact=True)
+    pump = p.find_by_key("item", part_number="P-100")
+    power = p.add("item", vehicle["id"], name="Powertrain")
+    p.move("item", pump["id"], parent_id=power)
+    p.reorder("item", power, position=1)
+    print(p.preview_delete("item", pump["id"]))  # Blocked by its analysis
+
+    # This example export only contains P-100. Review the missing P-200.
+    print(p.missing_from_import("item", [{"part_number": "P-100"}]))
+    p.commit()
+```
+
+- Pass the ID of the new immediate parent. An item goes under an item or at the root (`parent_id=None`). A function belongs to an item, a failure to a function, an effect to a failure and a cause to an effect. All IDs must belong to the selected project. Items cannot move under themselves or their descendants.
+- `move` appends when changing parents. Pass `position=1` to place a record first. `reorder` changes only the position. Positions count siblings of the same type starting at 1. Both methods return a Boolean indicating whether anything changed. A move to the same parent without a position does nothing.
+- Moving an item preserves its analysis and adjusts the levels of nested items. Moving a function to an item without a Standard FMEA creates an analysis there. An empty analysis on the old item remains attached. The connector blocks moves with unsupported links.
+- `missing_from_import` expects the complete list of key dictionaries for the chosen scope. It accepts the same optional `key` and `parent_id` as `find_by_key`. It skips existing records without complete keys, rejects duplicate keys, and returns detached records for review. An empty list flags every keyed record in scope. This comparison cannot determine which system owns a record.
+- `preview_delete(kind, record_id)` reports the target, descendants, blocking references and `can_delete`. The flag only describes known dependencies. `delete(kind, record_id)` explicitly requests removal of one unreferenced leaf. It rechecks dependencies and closes the gap in sibling positions. An attached analysis, even when empty, blocks item deletion. Windows deletion also requires the `DeleteProjectItems` permission. A missing import key never triggers deletion.
+
+Run `python .\connector\verify_structure.py` from the folder containing the original closed sample. The script creates a new copy and tests a blocked pump deletion and an explicit deletion of a temporary spare. On Windows it also tests rollback. Open the result in XFMEA 2023. Under **Vehicle**, verify **Powertrain → Coolant Pump** appears before **Cooling System → Auxiliary Pump**. Check that the coolant pump still has **Circulate coolant → No flow → Overheating → Seized shaft**, with severity 7. Close and reopen the copy to check persistence.
+
 ## Interactive tester with in-place editing
 
 Close the file in XFMEA first. From the repo root, run this command with your normal 64-bit Windows Python. You can also run [xfmea_tester.py](xfmea_tester.py) in your IDE and paste the database path when prompted. No pip install is needed.
@@ -18,11 +135,19 @@ The tester opens the selected file directly. **Save changes that file immediatel
 | --- | --- |
 | 1 | Show the hierarchy and record IDs. |
 | 2 | Choose a type and ID to read every supported field. |
-| 3 | Create a top-level item or choose a parent for a function, failure mode, effect or cause. |
+| 3 | Create a record. For items, enter a parent item ID or press Enter for a top-level item. |
 | 4 | Edit a record. Enter a field number or name, then a value. Repeat for additional fields. |
 | 5 | Check the displayed data against the open database, including pending changes. |
 | 6 | Roll back changes since the last save and continue. |
 | 7 | Commit in place, check the saved data and stay connected. |
+| 8 | Search by type, name, part number, description and rating. Leave unused filters blank. |
+| 9 | Inspect ancestors, direct children and descendants of a record. |
+| 10 | Find by key. Enter comma-separated field names and the scope. |
+| 11 | Create or update by key. Enter additional fields after the lookup. |
+| 12 | Change a key on an existing record. Review the match and enter the replacement values. |
+| 13 | Move a record to a new parent and optionally choose a position. |
+| 14 | Reorder a record among siblings of the same type. |
+| 15 | Preview deletion. In edit mode, type `DELETE` followed by a space and the ID to confirm removal of an unreferenced leaf. Save separately with 7. |
 | 0 | Exit. If there are unsaved changes, confirm discard or return to the menu. |
 
 For example, press **4**, select **4** for Effect, enter its ID, enter `description` and the new text, then press Enter at the next field prompt. Use **7** to save, then **0** to close before opening the file in XFMEA. Use `:back` to cancel a form or `:clear` to clear an optional field.
@@ -145,7 +270,7 @@ with edit_project_copy(output, folder / "pump.rsr23", project_id=1) as project:
                         occurrence=3, detection=4)
 ```
 
-`add` returns the new ID. Pass that value to the next call. The connector currently creates **top-level items only**. The Windows connector uses the authenticated user ID. If passed, the optional legacy `user_id` must match the connected user.
+`add` returns the new ID. Pass that value to the next call. Omit the parent for a top-level item or pass the parent item ID to append a child. The Windows connector uses the authenticated user ID. If passed, the optional legacy `user_id` must match the connected user.
 
 ## Scope and verification
 

@@ -31,11 +31,35 @@ with edit_project_copy(source, "changes.rsr23", project_id=1) as project:
     project.add("cause", effect_id, description="Open signal wire", occurrence=2, detection=3)
 ```
 
-Use integer IDs returned by the actual project. The same number can refer to records of different types. The second argument of `add` is the parent ID. New items are top-level, so omit the parent and supply `name`. Other records require `description`. Adding the first function creates the item's FMEA analysis and hierarchy link. Every record supports `description` and `comments`. Non-items also support `short_description`. An automatically derived short label follows description edits up to 50 UTF-16 units. Custom labels are preserved.
+### Phase 1 verification
+
+The supplied sample uses `fmHierarchy.HID` for item IDs, `ParentID = NULL` for roots, `Lvl = 1` at the root and one-based `Indx` for position. The editor appends at the maximum sibling index plus one and sets the child level to the parent's level plus one. The project reader rejects missing parents and inconsistent levels. A function resolves through `fmAnalysis.SourceHID` and retains its own position.
+
+On a Linux copy, Jackcess wrote Vehicle (ID 2), Cooling System (3), Coolant Pump (4) and Auxiliary Pump (5). An independent Jet reader confirmed levels 1, 2, 3, 3 and positions 2, 1, 1, 2. The cause traced back through the effect, failure and function to item 4. The session tests use SQLite for commit and rollback. Live Windows access checks, native RSDB writes and the XFMEA tree display still require Windows validation with [the hierarchy verification script](verify_hierarchy.py).
+
+`list_projects` checks RSDB access and read rights before selecting each project on a temporary snapshot. Edit eligibility combines file writability, RSDB edit rights and the editor's current structure, lock and history checks. This is a point-in-time estimate. Opening for editing checks permissions again.
+
+### Phase 2 verification
+
+All five record tables in the supplied Jet sample have MEMO columns `UT1` through `UT5`. The connector exposes these as `ut1` through `ut5` for reading, editing and matching. They follow the existing text validation limit of 4,000 UTF-16 units. The project may hide, repurpose or relabel them. Verify assignments in XFMEA before using them for identifiers.
+
+[verify_keys.py](verify_keys.py) tested a composite item key, function requirement, failure mechanism, effect `ut4` and cause description. The offline round trip retained the ID and engineering fields across a key change. Session tests also checked zero writes on repeat, collision handling and rollback. Windows RSDB and UI checks are pending. Key configuration lives in Python and never changes project settings.
+
+### Phase 3 verification
+
+The sample uses one-based `Indx` within each sibling group. The connector updates `ParentID` and subtree `Lvl` for items. Functions resolve their parent through `AnalysisID`. A move between analyses updates that ID throughout the moved FMEA branch. A cause also stores `FailureID` alongside `EffectID`. Moving an effect or cause updates both links where needed.
+
+[The structural checks](xfmea_structure.py) cover the incoming Jet relationships on all five supported tables in the supplied sample, including cascading deletes. The offline integration test compares these relationships with the reference list. Additional checks cover analysis ownership, links, generic record IDs and selected external fields. A generic numeric ID match can conservatively block an unrelated record. The checks do not interpret embedded content, custom schema extensions, external databases or every XFMEA business rule. Populated `TLHID` and mirror links are outside the tested sample. Do not enable cascading deletion or infer deletions from partial imports.
+
+On a Linux copy, [verify_structure.py](verify_structure.py) checked both branches after moving the pump and reopening. The offline tests also moved records between analyses and removed a leaf. SQLite tests exercise rollback, permission-independent session logic and the tester. The native RSDB permission check, transaction and XFMEA display still need Windows verification.
+
+### Record fields
+
+Use integer IDs returned by the actual project. The same number can refer to records of different types. The second argument of `add` is the parent ID. Supply `name` for an item. Omit the parent for a root or pass an existing item ID from this project. Other records require `description`. Adding the first function creates the item's FMEA analysis and hierarchy link. Every record supports `description` and `comments`. Non-items also support `short_description`. An automatically derived short label follows description edits up to 50 UTF-16 units. Custom labels are preserved.
 
 | Type | Parent | Additional fields |
 |---|---|---|
-| item | none for creation | name, part_number, version, supplier |
+| item | item or none | name, part_number, version, supplier |
 | function | item | requirement |
 | failure | function | mechanism |
 | effect | failure | severity, revised_severity, local_description, next_description |

@@ -37,6 +37,32 @@ class ProjectTests(unittest.TestCase):
         with self.assertRaises(LookupError):
             read_project(SAMPLE, 42)
 
+    def test_nested_copy_and_discard(self):
+        from verify_hierarchy import build, verify
+        self.require_writer()
+        with self.assertRaisesRegex(RuntimeError, "discard"):
+            with edit_project_copy(SAMPLE, self.target, project_id=1, user_id=1) as project:
+                build(project)
+                raise RuntimeError("discard")
+        self.assertFalse(self.target.exists())
+        ids = verify(SAMPLE, self.target)
+        with snapshot(self.target) as db:
+            rows = db.execute("SELECT HID, ParentID, Lvl, Indx FROM fmHierarchy ORDER BY HID")
+            vehicle, system, pump, sibling = ids[:4]
+            self.assertEqual([tuple(row) for row in rows][1:], [
+                (vehicle, None, 1, 2), (system, vehicle, 2, 1),
+                (pump, system, 3, 1), (sibling, system, 3, 2)])
+
+    def test_keys_round_trip_and_no_output_on_skip(self):
+        from verify_keys import verify, import_pump
+        self.require_writer()
+        verify(SAMPLE, self.target)
+        unused = self.target.with_name("unchanged.rsr23")
+        with edit_project_copy(self.target, unused, project_id=1, user_id=1) as p:
+            result = import_pump(p, "P-200", "Primary Pump")
+            self.assertEqual([r["action"] for r in result], ["skipped"] * 5)
+        self.assertFalse(unused.exists())
+
     def test_round_trip(self):
         self.require_writer()
         interim = self.target.with_name("interim.rsr23")
@@ -86,3 +112,34 @@ class ProjectTests(unittest.TestCase):
         self.assertEqual(records["failure"][1]["short_description"], "Short")
         self.assertEqual(records["effect"][1]["revised_severity"], 3)
         self.assertEqual(records["cause"][1]["revised_detection"], 1)
+
+    def test_structure_and_incoming_jet_references(self):
+        from contextlib import closing
+        from verify_structure import verify
+        from xfmea_jet import open_jet
+        from xfmea_project import _TABLES
+        from xfmea_structure import _INCOMING
+        self.require_writer()
+        verify(SAMPLE, self.target)
+        with closing(open_jet(self.target, readonly=True)) as db:
+            for kind, (name, *_) in _TABLES.items():
+                for relation in db.getRelationships(db.getTable(name)):
+                    if str(relation.getFromTable().getName()) == name:
+                        for column in relation.getToColumns():
+                            self.assertIn((str(relation.getToTable().getName()), str(column.getName())),
+                                          _INCOMING[kind])
+
+    def test_move_across_analyses_and_delete_existing_leaf(self):
+        from verify_hierarchy import build
+        self.require_writer()
+        with edit_project_copy(SAMPLE, self.target, project_id=1, user_id=1) as p:
+            _, _, pump, sibling, function, failure, effect, cause = build(p)
+            p.move("function", function, parent_id=sibling)
+            self.assertFalse(p.preview_delete("item", pump)["can_delete"])
+            p.move("failure", failure, parent_id=1)
+            p.move("effect", effect, parent_id=1)
+            p.move("cause", cause, parent_id=1)
+            p.delete("cause", 1)
+        with snapshot(self.target) as db:
+            result = read_failure(db, 1, 1)
+            self.assertEqual(result["effects"][0]["cause_ids"], [cause])

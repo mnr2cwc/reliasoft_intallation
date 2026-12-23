@@ -12,7 +12,7 @@ from xfmea_reader import read_effects, SchemaError
 # Identifiers are constants, never derived from user input or file contents.
 _COLUMNS = {
     "rsProject": "ProjectID Nm IsDeleted FMEAStructureTypeID",
-    "fmHierarchy": "ProjectID HID ParentID Nm Dsc Nr Ver Supplier Indx Comments",
+    "fmHierarchy": "ProjectID HID ParentID Lvl Nm Dsc Nr Ver Supplier Indx Comments",
     "fmHierarchyAnalysis": "ProjectID HID AnalysisID IsLinked",
     "fmAnalysis": "ProjectID AnalysisID SourceHID AnalysisType Nm",
     "fmFunction": "AnalysisID FunctionID Dsc Req Indx ShortDsc Comments",
@@ -22,6 +22,11 @@ _COLUMNS = {
     "fmEffectGrouped": "EffectID GroupedEffectID Indx Dsc SevInit SevRev SevMSRInit SevMSRRev",
     "fmCause": "AnalysisID FailureID CauseID EffectID Indx Dsc ShortDsc Comments OccInit DetInit OccRev DetRev",
 }
+
+
+_USER_TEXT = {f"ut{i}": f"UT{i}" for i in range(1, 6)}
+for _table in ("fmHierarchy", "fmFunction", "fmFailure", "fmEffect", "fmCause"):
+    _COLUMNS[_table] += " " + " ".join(_USER_TEXT.values())
 
 
 def _jet4_overflow(table, pointer):

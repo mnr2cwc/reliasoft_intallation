@@ -11,19 +11,19 @@ function Send-Reply($message) {
     [Console]::Out.Flush()
 }
 
+function Get-ProjectRights([int]$Id) {
+    if (-not $cn.UserCanAccessProject($Id, $cn.UserID)) { return }
+    $rights = $cn.get_UserProjectPermisions($Id)
+    if ($rights -notcontains [RSOfficeDataStructures.DBEnums.Permission]::Read) { return }
+    return @{id = $Id; editable = (-not $cn.IsAccessDBReadOnly -and -not $cn.TransactionInProgress -and
+        $rights -contains [RSOfficeDataStructures.DBEnums.Permission]::EditCreateProjectItems)}
+}
+
 function Confirm-Access {
-    if (-not $cn.Connected -or $cn.UserID -le 0 -or
-        -not $cn.UserCanAccessProject($ProjectId, $cn.UserID)) {
-        throw 'Project access unavailable'
-    }
-    $rights = $cn.get_UserProjectPermisions($ProjectId)
-    if ($rights -notcontains [RSOfficeDataStructures.DBEnums.Permission]::Read) {
-        throw 'Read access unavailable'
-    }
-    if ($Writable -and ($cn.IsAccessDBReadOnly -or $cn.TransactionInProgress -or
-        $rights -notcontains [RSOfficeDataStructures.DBEnums.Permission]::EditCreateProjectItems)) {
-        throw 'Edit access unavailable'
-    }
+    if (-not $cn.Connected -or $cn.UserID -le 0) { throw 'Login unavailable' }
+    $access = Get-ProjectRights $ProjectId
+    if ($null -eq $access) { throw 'Read access unavailable' }
+    if ($Writable -and -not $access.editable) { throw 'Edit access unavailable' }
 }
 
 function Invoke-Statement($request) {
@@ -44,7 +44,12 @@ function Invoke-Statement($request) {
             [void]$cmd.Parameters.Add($p)
         }
         if ($request.op -eq 'write') {
-            if (-not $Writable -or $null -eq $tx -or $cmd.CommandText -notmatch '^(UPDATE|INSERT INTO) ') {
+            if (-not $Writable -or $null -eq $tx) { throw 'Invalid write' }
+            if ($cmd.CommandText -match '^DELETE FROM \[fm(Hierarchy|Function|Failure|Effect|Cause)\] WHERE \[\w+ID\]=\? AND \[(Project|Analysis)ID\]=\?$') {
+                if (-not $canDelete) {
+                    throw 'Delete permission unavailable'
+                }
+            } elseif ($cmd.CommandText -notmatch '^(UPDATE|INSERT INTO) ') {
                 throw 'Invalid write'
             }
             if ($cmd.ExecuteNonQuery() -ne 1) { throw 'Unexpected affected row count' }
@@ -68,7 +73,7 @@ function Invoke-Statement($request) {
 }
 
 try {
-    if ([IntPtr]::Size -ne 4 -or $ProjectId -le 0) { throw 'Invalid host or project' }
+    if ([IntPtr]::Size -ne 4 -or $ProjectId -lt 0 -or ($ProjectId -eq 0 -and $Writable)) { throw 'Invalid host or project' }
     $dirs = @($env:XFMEA_API_DIR)
     if (-not $env:XFMEA_API_DIR) {
         foreach ($root in @(${env:ProgramFiles(x86)}, $env:ProgramFiles, $env:ProgramW6432)) {
@@ -94,7 +99,10 @@ try {
     $cn = [RSDB.RSConnection]::new([RSOfficeDataStructures.DBEnums.AppTypeID]::SynthesisAPI,
         $config, $settings, $true, $false, $false, $true, '', $false)
     $stage = 'checking project permissions'
-    Confirm-Access
+    if (-not $cn.Connected -or $cn.UserID -le 0) { throw 'Login unavailable' }
+    # Project zero is reserved for read-only discovery before a project is selected.
+    $discovery = $ProjectId -eq 0
+    if (-not $discovery) { Confirm-Access }
     $anchor = $cn.CreateCommand('SELECT 1')
     Send-Reply @{user = $cn.UserID}
     while ($null -ne ($line = [Console]::ReadLine())) {
@@ -111,11 +119,31 @@ try {
             break
         }
         switch ($stage) {
-            'query' { Send-Reply (Invoke-Statement $request) }
+            'projects' {
+                if ($ProjectId -ne 0) { throw 'Expected a discovery session' }
+                $ids = Invoke-Statement @{op='query'; bindings=@()
+                    sql='SELECT [ProjectID] FROM [rsProject] WHERE [IsDeleted]=0 ORDER BY [ProjectID]'}
+                $projects = @(foreach ($row in $ids.rows) {
+                    if ($row[0] -gt 0) { Get-ProjectRights $row[0] }
+                })
+                Send-Reply @{projects = $projects}
+            }
+            'selectProject' {
+                if (-not $discovery -or $request.id -le 0) { throw 'Invalid project selection' }
+                $ProjectId = [int]$request.id
+                Confirm-Access
+                Send-Reply @{ok = $true}
+            }
+            'query' {
+                if ($ProjectId -le 0) { throw 'Select a readable project first' }
+                Send-Reply (Invoke-Statement $request)
+            }
             'write' { Send-Reply (Invoke-Statement $request) }
             'begin' {
                 if (-not $Writable -or $null -ne $tx) { throw 'Invalid transaction' }
                 Confirm-Access
+                $rights = $cn.get_UserProjectPermisions($ProjectId)
+                $canDelete = $rights -contains [RSOfficeDataStructures.DBEnums.Permission]::DeleteProjectItems
                 $tx = $anchor.Connection.BeginTransaction()
                 Send-Reply @{ok = $true}
             }

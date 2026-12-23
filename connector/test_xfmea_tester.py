@@ -8,6 +8,7 @@ import unittest
 from unittest.mock import patch
 
 from test_rsdb_session import TestDatabase
+from verify_hierarchy import verify
 from xfmea_project import open_project
 from xfmea_tester import main
 
@@ -45,7 +46,7 @@ class TesterTests(unittest.TestCase):
 
     def test_create_hierarchy_edit_save_and_discard(self):
         answers = [f'"{self.path}"', "1", "2", "4", "1",
-                   "3", "1", "Pump", "part_number", "P-20", "",
+                   "3", "1", "", "Pump", "part_number", "P-20", "",
                    "3", "2", "3", "Deliver flow", "requirement", "R20", "",
                    "3", "3", "2", "Pump seized", "",
                    "3", "4", "2", "Loss of flow", "severity", "7", "",
@@ -66,6 +67,45 @@ class TesterTests(unittest.TestCase):
             self.assertEqual(project.get("function", 2)["requirement"], "R20")
             self.assertEqual(project.get("effect", 2)["description"], "Coolant loss")
             self.assertEqual(project.get("cause", 2)["parent_id"], 2)
+
+    def test_windows_hierarchy_verification_workflow(self):
+        output = self.path.with_name("verified.rsr23")
+        original = self.path.read_bytes()
+        with patch("sys.platform", "win32"):
+            verify(self.path, output)
+        self.assertEqual(self.path.read_bytes(), original)
+        self.assertTrue(output.is_file())
+        self.assertEqual([writable for _, _, writable in self.opens], [True, False])
+        self.assertEqual(self.db.calls.count("rollback"), 1)
+        self.assertEqual(self.db.calls.count("commit"), 1)
+
+    def test_list_before_selecting_project(self):
+        projects = [dict(id=7, name="Vehicle", editable=True, reason=None),
+                    dict(id=9, name="Locked", editable=False, reason="Project locked")]
+        with patch("xfmea_tester.list_projects", return_value=projects):
+            log = self.menu([], str(self.path), "--list-projects")
+        self.assertIn("#7  Vehicle  [editable]", log)
+        self.assertIn("#9  Locked  [cannot edit - Project locked]", log)
+        self.assertFalse(self.opens)
+
+    def test_child_search_navigation_and_reopen(self):
+        self.menu(["3", "item", "1", "Pump", "part_number", "P-20", "", "7", "0"], str(self.path))
+        log = self.menu(["8", "item", "", "p-20", "", "", "9", "item", "1", "0"],
+                        str(self.path), "--read-only")
+        self.assertIn("1 matches", log)
+        self.assertIn("Children (2)", log)
+        self.assertIn("Descendants (5)", log)
+        self.assertIn("Item #3  Pump", log)
+
+    def test_key_actions(self):
+        log = self.menu(["11", "item", "part_number,version", "root", "P-1", "A", "Pump", "",
+                         "11", "item", "part_number,version", "root", "P-1", "A", "",
+                         "12", "item", "part_number", "root", "P-1", "P-2", "7", "0"], str(self.path))
+        self.assertIn("Created (pending save)", log)
+        self.assertIn("Skipped", log)
+        self.assertIn("Updated (pending save)", log)
+        log = self.menu(["10", "item", "part_number", "", "P-2", "0"], str(self.path), "--read-only")
+        self.assertIn("Item #3  Pump", log)
 
     def test_cancel_invalid_input_and_clear(self):
         log = self.menu(["3", "1", ":back", "4", "4", "999",
@@ -97,3 +137,22 @@ class TesterTests(unittest.TestCase):
         with self.assertRaises(ValueError), open_project(self.path, 1, output=self.path, in_place=True):
             pass
         self.assertFalse(self.opens)
+
+    def test_structure_workflow(self):
+        from verify_structure import verify
+        with patch("sys.platform", "win32"):
+            verify(self.path, self.path.with_name("moved.rsr23"))
+        self.assertEqual(self.db.calls.count("rollback"), 1)
+        self.assertEqual(self.db.calls.count("commit"), 1)
+
+    def test_move_preview_confirm_and_save(self):
+        log = self.menu(["3", "item", "", "Temporary", "",
+                         "14", "item", "3", "1", "13", "item", "3", "1", "",
+                         "15", "item", "1", "15", "item", "3", "",
+                         "15", "item", "3", "DELETE 3", "7", "0"], str(self.path))
+        self.assertEqual(log.count("Moved, pending save"), 2)
+        self.assertIn("Deletion blocked", log)
+        self.assertEqual(log.count("Deleted, pending save"), 1)
+        log = self.menu(["1", "15", "cause", "1", "0"], str(self.path), "--read-only")
+        self.assertNotIn("Temporary", log)
+        self.assertIn("No known dependencies", log)
