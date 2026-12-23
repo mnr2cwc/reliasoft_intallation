@@ -1,0 +1,9 @@
+Python 64-bit
+64-bit Microsoft.ACE.OLEDB.16.0 not found
+64-bit Microsoft.ACE.OLEDB.12.0 not found
+32-bit Microsoft.ACE.OLEDB.16.0 registered
+32-bit Microsoft.ACE.OLEDB.12.0 registered
+32-bit Microsoft.Jet.OLEDB.4.0 registered
+Microsoft.ACE.OLEDB.16.0 InvalidOperationException 0x80131509
+Microsoft.ACE.OLEDB.12.0 InvalidOperationException 0x80131509
+No successful sample read in 64-bit Python.
