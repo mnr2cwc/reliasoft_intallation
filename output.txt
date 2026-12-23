@@ -5,7 +5,10 @@ Python 64-bit
 32-bit Microsoft.ACE.OLEDB.12.0 registered
 32-bit Microsoft.Jet.OLEDB.4.0 registered
 Testing 32-bit providers on temporary copies only.
-Microsoft.ACE.OLEDB.16.0 failed during open (OleDbException 0x80004005)
-Microsoft.ACE.OLEDB.12.0 failed during open (OleDbException 0x80004005)
-Microsoft.Jet.OLEDB.4.0 failed during open (OleDbException 0x80004005)
+Microsoft.ACE.OLEDB.16.0 failed during read open (OleDbException 0x80040E4D)
+  NativeError=-124782449 SQLState=3031 Not a valid password.
+Microsoft.ACE.OLEDB.12.0 failed during read open (OleDbException 0x80040E4D)
+  NativeError=-124782449 SQLState=3031 Not a valid password.
+Microsoft.Jet.OLEDB.4.0 failed during read open (OleDbException 0x80040E4D)
+  NativeError=-124782449 SQLState=3031 Not a valid password.
 32-bit check did not pass. PowerShell exit code 1
