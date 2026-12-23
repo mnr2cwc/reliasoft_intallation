@@ -71,17 +71,31 @@ def test_windows_helper(data, *, rsdb=False):
             for i in range(len(ACE) + 1):
                 (Path(folder) / f"sample{i}.mdb").write_bytes(data)
         print("Testing 32-bit providers on temporary copies only.", flush=True)
-        try:
-            result = subprocess.run(
-                [str(shell), "-NoProfile", "-NonInteractive", "-File", str(script), folder],
-                timeout=90, check=False,
-            )
-        except (OSError, subprocess.TimeoutExpired) as exc:
-            print("Could not complete the PowerShell check.", type(exc).__name__)
-            return 2
-        if result.returncode:
-            print("32-bit check did not pass. PowerShell exit code", result.returncode)
-        return result.returncode
+        # Run the vendor API and direct test in separate processes so a loaded
+        # library or an existing connection can't influence the second result.
+        for mode in (("Repository", "RSDB") if rsdb else ("OLEDB",)):
+            command = [str(shell), "-NoProfile", "-NonInteractive", "-File", str(script), folder]
+            if rsdb:
+                command.append(mode)
+            print(f"Starting {mode} check (90 second timeout).", flush=True)
+            try:
+                result = subprocess.run(command, timeout=90, check=False)
+            except subprocess.TimeoutExpired:
+                print(f"TIMEOUT {mode} did not finish in 90 seconds.")
+                return 2
+            except OSError as exc:
+                print(f"Could not start {mode}.", type(exc).__name__)
+                return 2
+            code = result.returncode
+            print(f"{mode} process exit {code} (0x{code & 0xffffffff:08X}).", flush=True)
+            if code:
+                return 1
+            # Some .NET applications terminate their host with status zero.
+            # Accept success only after the last verification and cleanup ran.
+            if rsdb and not (Path(folder) / f"{mode}.passed").exists():
+                print(f"INCOMPLETE {mode} exited without confirming success.")
+                return 2
+        return 0
 
 
 def main():

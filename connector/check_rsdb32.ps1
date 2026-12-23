@@ -1,10 +1,19 @@
 # Run via check_access.py --test-rsdb. Uses the installed database component's
 # public surface, independently of ReliaSoftAPI.Repository's private session.
-param([Parameter(Mandatory = $true)][string]$Folder)
+param(
+    [Parameter(Mandatory = $true)][string]$Folder,
+    [Parameter(Mandatory = $true)][ValidateSet('Repository','RSDB')][string]$Mode
+)
 $ErrorActionPreference = 'Stop'
 $demoHash = '82c017208017944f9d5f322f7fee35174f0938459fc4f29284b962e9bd24b071'
 $stage = 'checking the disposable sample'
 $cn = $null
+$repo = $null
+
+function Set-Stage([string]$Name) {
+    $script:stage = $Name
+    Write-Host "STEP $Name"
+}
 
 function Test-DemoEffect($connection) {
     if (-not $connection.Connected) { throw 'No connection' }
@@ -99,15 +108,51 @@ try {
     $version = $lib.GetName().Version
     Write-Host "RSDB $version"
     if ($version.Major -ne 23) { throw 'Expected RSDB 23' }
-    $stage = 'opening the demo using the default login'
-    # Explicit defaults for the filename overload in 23.0.1.0. No login override.
-    $cn = [RSDB.RSConnection]::new([RSOfficeDataStructures.DBEnums.AppTypeID]::SynthesisAPI,
-        [string]$copy, $null, $true, $false, $false, $true, $false, '', $false)
-    $stage = 'checking project access'
-    if (-not (Test-DemoEffect $cn)) { exit 1 }
+    if ($Mode -eq 'Repository') {
+        Set-Stage 'loading the installed ReliaSoft API'
+        [void][Reflection.Assembly]::LoadFrom((Join-Path $install 'ReliaSoftAPI23.dll'))
+        $repo = [ReliaSoftAPI.Repository]::new()
+        Set-Stage 'opening a copy with Repository.ConnectToAccessRepository'
+        if (-not $repo.ConnectToAccessRepository($copy)) {
+            Write-Host 'STOP The official API did not open the demo.'
+            exit 1
+        }
+        Set-Stage 'selecting project 1 through the API'
+        if (-not $repo.Project.SetCurrentProject(1)) {
+            Write-Host 'STOP The official API could not select project 1.'
+            exit 1
+        }
+        Write-Host 'PASS Official API opened the demo and selected project 1.'
+    } else {
+        Set-Stage 'preparing Access configuration and temporary backup folder'
+        $backup = Join-Path $Folder 'Backup'
+        [void][IO.Directory]::CreateDirectory($backup)
+        # Use the public configuration overload used by the 2023 API. Leave
+        # optional profile details empty and retain the normal user login.
+        $config = [RSDB.Utilities+DBConfig]::new(
+            [RSOfficeDataStructures.Enums.ConnectionType]::Access, [string]$copy,
+            '', '', 0, '', $false, '', '', '', $false, $false, '', $false, $false)
+        $settings = [RSDB.Settings]::new('', '', '', '', '', '', '', $true, $backup, 3)
+        Set-Stage 'opening a separate RSConnection with the default login'
+        $cn = [RSDB.RSConnection]::new([RSOfficeDataStructures.DBEnums.AppTypeID]::SynthesisAPI,
+            $config, $settings, $true, $false, $false, $true, '', $false)
+        Set-Stage 'checking connection and project access'
+        if (-not (Test-DemoEffect $cn)) { exit 1 }
+    }
 } catch {
     $err = $_.Exception.GetBaseException()
     Write-Host ("FAIL during {0} ({1} 0x{2:X8})" -f $stage, $err.GetType().Name, $err.HResult)
+    if ($err -is [NullReferenceException]) {
+        # Method names help locate initialization failures without logging
+        # paths, argument values, or exception messages.
+        $trace = [System.Diagnostics.StackTrace]::new($err, $false)
+        foreach ($frame in ($trace.GetFrames() | Select-Object -First 5)) {
+            $method = $frame.GetMethod()
+            if ($method -and $method.DeclaringType) {
+                Write-Host ("  at {0}.{1}" -f $method.DeclaringType.FullName, $method.Name)
+            }
+        }
+    }
     if ($err -is [IO.FileNotFoundException] -or $err -is [IO.FileLoadException]) {
         if ($err.FileName) { Write-Host ("Missing or incompatible component: " + [IO.Path]::GetFileName($err.FileName)) }
     }
@@ -118,6 +163,8 @@ try {
     }
     exit 1
 } finally {
+    if ($null -ne $repo) { $repo.DisconnectFromRepository() }
     if ($null -ne $cn) { $cn.Dispose() }
     # The Python parent removes the entire temporary folder after this process exits.
 }
+[IO.File]::WriteAllText((Join-Path $Folder "$Mode.passed"), 'PASS')

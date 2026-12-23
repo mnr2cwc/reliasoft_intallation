@@ -126,7 +126,11 @@ From the repo root, run the following with the usual 64-bit Windows Python and a
 python .\connector\check_access.py --test-rsdb
 ```
 
-The 32-bit Windows PowerShell helper opens a separate session using the default login on a disposable copy of the exact original demo. It checks access to project 1, reads effect 1, checks edit rights, changes only the description inside a transaction, reads it back, rolls back and checks the original value. It never commits. A pass demonstrates temporary SQL access only. It does not test persistence, history, locks, linked effects, recalculation or production use. A failed permission check stops the test. Avoid sharing credentials or personal paths in logs.
+The Python launcher starts two separate 32-bit Windows PowerShell processes, each with its own disposable copy of the original demo. The first calls `Repository.ConnectToAccessRepository` and selects project 1. Only after this succeeds does the second process use the public `RSConnection` configuration overload with default login and an explicit settings object. No connection is shared across processes.
+
+Each process has 90 seconds. `INCOMPLETE` means the process exited without confirming all steps. `TIMEOUT` means the launcher stopped waiting and terminated the process. The version line by itself only confirms assembly loading.
+
+The direct test uses the second copy. It checks access to project 1, reads effect 1, checks edit rights, changes only the description inside a transaction, reads it back, rolls back and checks the original value. It never commits. A pass demonstrates temporary SQL access only. It does not test persistence, history, locks, linked effects, recalculation or production use. A failed permission check stops the test. Avoid sharing credentials or personal paths in logs.
 
 ## Alternative Windows ODBC path (untested)
 
