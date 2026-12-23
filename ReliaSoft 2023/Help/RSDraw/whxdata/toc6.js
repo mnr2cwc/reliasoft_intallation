@@ -1,0 +1,1 @@
+gXMLBuffer ="<?xml version=\"1.0\" encoding=\"utf-8\" ?><data  src=\"toc.js\"  name=\"Working with Objects: Examples\"><item name=\"Drawing a Line\" url=\"Example_Drawing_a_Line.htm\" /><item name=\"Editing an Object\" url=\"Example_Editing_a_Line.htm\" /></data>";

@@ -1,0 +1,37 @@
+/*<meta />*/
+
+@import url('styles.css');
+
+@media print
+{
+	body h1
+	{
+		mc-heading-level: 1;
+	}
+
+	h5
+	{
+		mc-heading-level: 0;
+	}
+
+	h2.minitoc
+	{
+		mc-heading-level: 2;
+	}
+
+	h3.minitoc
+	{
+		mc-heading-level: 3;
+	}
+
+	h4.minitoc
+	{
+		mc-heading-level: 4;
+	}
+
+	h6
+	{
+		mc-heading-level: 0;
+	}
+}
+

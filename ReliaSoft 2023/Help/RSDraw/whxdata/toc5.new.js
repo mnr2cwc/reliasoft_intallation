@@ -1,0 +1,4 @@
+(function() {
+var toc =  [{"type":"item","name":"Tool Options Area","url":"Tool_Options_window.htm"},{"type":"item","name":"Lines Properties","url":"Lines_Properties.htm"},{"type":"item","name":"Fill Properties","url":"Fill_Properties.htm"},{"type":"item","name":"Points Properties","url":"Points_Properties.htm"},{"type":"item","name":"Angles Properties","url":"Angles_Properties.htm"},{"type":"item","name":"Text Properties","url":"Text_Properties.htm"},{"type":"item","name":"Color Properties","url":"Color_Properties.htm"}];
+window.rh.model.publish(rh.consts('KEY_TEMP_DATA'), toc, { sync:true });
+})();

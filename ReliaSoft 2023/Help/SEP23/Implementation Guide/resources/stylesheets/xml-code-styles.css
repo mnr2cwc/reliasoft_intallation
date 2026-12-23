@@ -1,0 +1,37 @@
+﻿
+.xmlCode-level1,
+.xmlCode-level2,
+.xmlCode-level3,
+.xmlCode-level4,
+.xmlCode-level5,
+.xmlCode-level6
+{
+	font-family: "Courier New", Courier, monospace;
+	line-height: 1;
+	margin-bottom: 4px;
+}
+
+.xmlCode-level2
+{
+	margin-left: 20px;
+}
+
+.xmlCode-level3
+{
+	margin-left: 40px;
+}
+
+.xmlCode-level4
+{
+	margin-left: 60px;
+}
+
+.xmlCode-level5
+{
+	margin-left: 80px;
+}
+
+.xmlCode-level6
+{
+	margin-left: 100px;
+}

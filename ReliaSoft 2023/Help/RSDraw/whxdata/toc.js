@@ -1,0 +1,1 @@
+gXMLBuffer ="<?xml version=\"1.0\" encoding=\"utf-8\" ?><data ><book name=\"ReliaSoft Draw\" src=\"toc1.js\" /><book name=\"RS Draw Interface\" src=\"toc2.js\" /><book name=\"Object Properties\" src=\"toc5.js\" /><book name=\"Working with Objects: Examples\" src=\"toc6.js\" /><book name=\"Saving an Image\" src=\"toc7.js\" /></data>";

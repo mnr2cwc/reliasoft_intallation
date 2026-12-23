@@ -1,0 +1,1 @@
+gXMLBuffer="<?xml version=\"1.0\" encoding=\"UTF-8\"?><cki><ck fm=\"Angles Properties\" to=\"Zoom Toolbar\" num=\"25\"/></cki>";

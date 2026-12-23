@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" class="_Skins_RS_Skin" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../" data-mc-has-content-body="True" data-mc-toc-path="SEP Dashboards|Tiles|FMEA Tiles" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic;Default" data-mc-preload-images="false" data-mc-in-preview-mode="false">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><title>FMEA Stats Tile</title>
+        <script type="text/javascript" async="async" src="" data-consent-src="https://www.googletagmanager.com/gtag/js?id=UA-73405023-4" data-category-consent="cookie_cat_statistic">
+        </script>
+        <link href="../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/foundation.6.2.3.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/stylesheets/print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <style>/*&lt;meta /&gt;*/
+
+.button.previous-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.next-topic-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.separator-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.print-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.needs-pie
+{
+	behavior: url('../Resources/Scripts/PIE-no-motw.htc');
+}
+
+</style>
+        <link href="resources/stylesheets/styles.css" rel="stylesheet" type="text/css" />
+        <script src="../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../Resources/Scripts/purify.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.config.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/foundation.6.2.3_custom.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/plugins.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/MadCapAll.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="https://code.jquery.com/jquery-2.2.4.min.js">
+        </script>
+        <script>/*<![CDATA[*/
+			if (window.location.hostname == 'help.reliasoft.com') {
+			const head = document.getElementsByTagName('head')[0];
+			const script = document.createElement('script');
+			script.type = 'text/javascript';
+			script.src = 'https://policy.app.cookieinformation.com/uc.js';
+			head.appendChild(script);
+			}/*]]>*/
+		</script>
+        <script type="text/javascript">/* <![CDATA[ */
+			window.dataLayer = window.dataLayer || [];
+			function gtag(){dataLayer.push(arguments);}
+			gtag('js', new Date());
+
+			gtag('config', 'UA-73405023-4');
+		/* ]]> */</script>
+        <script type="text/javascript" data-category-consent="cookie_cat_statistic">/* <![CDATA[ */	
+			$(document).ready(function(){
+			/* ----- record search terms with no results ------ */      
+			if($(".total-results").length == 0) {
+			/* not search results page */
+			} else {
+			/* check for any DOM changes in results number */
+			$(".total-results").on('DOMSubtreeModified', function () {
+			var totalResults = $(this).text();
+			/* strip quotes from term string */
+			var searchTerm = $(".query").text().replace(/\"/g, "");
+			/* if results number equals zero, send analytics event */
+			if (totalResults == "0") {
+			gtag('event', 'No results', {
+			'event_category': 'search',
+			'event_label': searchTerm,
+			});
+			}
+			});
+			}
+			});
+		/* ]]> */</script>
+    </head>
+    <body>
+        <div class="foundation-wrap off-canvas-wrapper">
+            <div class="off-canvas-wrapper-inner" data-off-canvas-wrapper="">
+                <aside class="off-canvas position-left" role="navigation" id="offCanvas" data-off-canvas="" data-position="left" data-mc-ignore="true">
+                    <ul class="off-canvas-accordion vertical menu off-canvas-list" data-accordion-menu="" data-mc-back-link="Back" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="True" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True">
+                    </ul>
+                </aside>
+                <div class="off-canvas-content inner-wrap" data-off-canvas-content="">
+                    <div data-sticky-container="" class="title-bar-container">
+                        <nav class="title-bar tab-bar sticky" role="banner" data-sticky="" data-options="marginTop:0" style="width:100%" data-sticky-on="only screen and (max-width: 1279px)" data-mc-ignore="true"><a class="skip-to-content fluid-skip showOnFocus" href="#">Skip To Main Content</a>
+                            <div class="middle title-bar-section outer-row clearfix">
+                                <div class="menu-icon-container relative clearfix">
+                                    <div class="central-account-wrapper">
+                                        <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                            <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                                <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <button class="menu-icon" aria-label="Show Navigation Panel" data-toggle="offCanvas"><span></span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="title-bar-layout outer-row">
+                                <div class="logo-wrapper"><a class="logo" href="sep.htm" alt="Logo"></a>
+                                </div>
+                                <div class="navigation-wrapper nocontent">
+                                    <ul class="navigation clearfix" role="navigation" data-mc-css-tree-node-has-children="has-children" data-mc-css-sub-menu="sub-menu" data-mc-expand-event="mouseenter" data-mc-top-nav-menu="True" data-mc-max-depth="3" data-mc-include-icon="False" data-mc-include-indicator="False" data-mc-include-children="True" data-mc-include-siblings="True" data-mc-include-parent="True" data-mc-toc="True">
+                                        <li class="placeholder" style="visibility:hidden"><a>placeholder</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="central-account-wrapper">
+                                    <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                        <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                            <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="nav-search-wrapper">
+                                    <div class="nav-search row">
+                                        <form class="search" action="#">
+                                            <div class="search-bar search-bar-container needs-pie">
+                                                <input class="search-field needs-pie" type="search" aria-label="Search Field" placeholder="Search" />
+                                                <div class="search-filter-wrapper"><span class="invisible-label" id="search-filters-label">Filter: </span>
+                                                    <div class="search-filter" aria-haspopup="true" aria-controls="sf-content" aria-expanded="false" aria-label="Search Filter" title="All Files" role="button" tabindex="0">
+                                                    </div>
+                                                    <div class="search-filter-content" id="sf-content">
+                                                        <ul>
+                                                            <li>
+                                                                <button class="mc-dropdown-item" aria-labelledby="search-filters-label filterSelectorLabel-00001"><span id="filterSelectorLabel-00001">All Files</span>
+                                                                </button>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                                <div class="search-submit-wrapper" dir="ltr">
+                                                    <div class="search-submit" title="Search" role="button" tabindex="0"><span class="invisible-label">Submit Search</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </nav>
+                    </div>
+                    <div class="main-section">
+                        <div class="row outer-row sidenav-layout">
+                            <nav class="sidenav-wrapper">
+                                <div class="sidenav-container">
+                                    <ul class="off-canvas-accordion vertical menu sidenav" data-accordion-menu="" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu accordion-menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="False" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True" data-mc-side-nav-menu="True">
+                                    </ul>
+                                </div>
+                            </nav>
+                            <div class="body-container">
+                                <div data-mc-content-body="True">
+                                    <p class="page-title"> <span class="mc-variable Primary.Product variable">SEP</span> Version <span class="mc-variable Primary.Version4digit variable">2023</span> <span class="Primary.Publication mc-variable"></span></p>
+                                    <div class="nocontent">
+                                        <div class="MCBreadcrumbsBox_0 breadcrumbs" role="navigation" aria-label="Breadcrumbs" data-mc-breadcrumbs-divider=" / " data-mc-breadcrumbs-count="3" data-mc-toc="True"><span class="MCBreadcrumbsPrefix"> </span>
+                                        </div>
+                                    </div>
+                                    <div class="buttons popup-container clearfix topicToolbarProxy mc-component nocontent" style="mc-topic-toolbar-items: Home PreviousTopic NextTopic Back Forward Separator Print;">
+                                        <div class="button-group-container-left">
+                                            <button class="button needs-pie previous-topic-button" title="Navigate previous" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate previous">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <button class="button needs-pie next-topic-button" title="Navigate next" disabled="true">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Navigate next">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                            <div class="button-separator">
+                                            </div>
+                                            <button class="button needs-pie print-button" title="Print">
+                                                <div>
+                                                    <div role="img" class="button-icon-wrapper" aria-label="Print">
+                                                        <div class="button-icon"> </div>
+                                                    </div>
+                                                </div>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div role="main" id="mc-main-content">
+                                        <div class="wrapper">
+                                            <div class="leftCol">
+                                                <h1><span class="mc-variable System.Title variable">FMEA Stats Tile</span>
+                                                </h1>
+                                                <p>This tile provides at-a-glance metrics for an FMEA or a combined 
+		 group FMEAs. These metrics may include record counts and % analyzed, 
+		 risk profiles and % reduction in RPN and new risks and actions 
+		 incurred within a specified time period, among others. </p>
+                                                <ul>
+                                                    <li>To change the project and/or select different FMEAs, 
+			 use the <span style="font-weight: bold;">Settings</span> dialog 
+			 box. (See "<a href="fmea_tiles.htm">Choose FMEAs to Display</a>.")</li>
+                                                    <li>To open the FMEA page for the selected project, click 
+			 the <span style="font-weight: bold;">Open Page</span> icon, 
+			 <img src="images/icon sep tile open.png" alt="" style="border: none;" border="0" />. </li>
+                                                </ul>
+                                                <p class="Note"><span style="font-weight: bold; font-style: italic;">Note:</span> 
+		 All stats are calculated based on unique records within the given 
+		 data set. If the same control, action and/or task resource appears 
+		 multiple times in the selected FMEA(s), each unique record is 
+		 counted only once. This also applies to records from linked FMEAs. 
+		 (See <a href="https://help.reliasoft.com/xfmea_rcm23/content/reliasoft_resources.htm" target="_blank">Resources</a> 
+		 and <a href="https://help.reliasoft.com/xfmea_rcm23/content/linked_fmeas.htm" target="_blank">Linked 
+		 FMEAs</a> in the <span class="mc-variable Primary.XFMEAProducts variable">XFMEA/RCM++</span> 
+		 help.)</p>
+                                                <h2><a name="Failure_Causes"></a>Failure Causes</h2>
+                                                <p>This stat is a count of the unique failure causes in the selected 
+		 FMEA(s).</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/sep fmea stat causes.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <h2><a name="__Analyzed"></a>% Analyzed</h2>
+                                                <p>This stat is the percentage of unique failure causes in the 
+		 selected FMEA(s) that have been "analyzed." A cause 
+		 is considered analyzed if it meets these conditions: </p>
+                                                <ul>
+                                                    <li>It can be assigned to a risk priority level.</li>
+                                                    <li>If the FMEA structure is “causes before effects,” its 
+			 effect has been defined and analyzed.</li>
+                                                    <li>Values have been assigned to all O and/or D ratings 
+			 that have been enabled.</li>
+                                                    <li>All enabled risk metrics (RPN, SxO, SOD and/or SD) have 
+			 been calculated. (See <a href="https://help.reliasoft.com/xfmea_rcm23/content/interface_styles.htm" target="_blank">Interface 
+			 Styles</a> in the <span class="mc-variable Primary.XFMEAProducts variable">XFMEA/RCM++</span> 
+			 documentation.) </li>
+                                                </ul>
+                                                <p>The percentage is calculated by summing all of the failure causes 
+		 that meet these criteria and then dividing by the sum of all failure 
+		 causes. (See <a href="fmea_stats_web_summary.htm">FMEA Stats (Web 
+		 Summary</a>) for more information.)</p>
+                                                <h2><a name="Controls___Actions"></a>Controls / Actions</h2>
+                                                <p>This stat lists the number of unique controls and actions in 
+		 the selected FMEA(s).</p>
+                                                <h2><a name="All_Records"></a>All Records</h2>
+                                                <p>This stat is a simple count of the numbers of each type of record 
+		 in the selected FMEA(s).</p>
+                                                <h2><a name="__Reduction_in_RPN"></a>% Reduction in Total RPN</h2>
+                                                <p>This stat indicates how much the risk priority number (RPN) 
+		 for all failure causes in the selected FMEAs has decreased. Because 
+		 the percentage will increase as you mitigate the risks in your 
+		 design, this stat allows you to track the progress and effectiveness 
+		 of your team's actions.</p>
+                                                <p>It will only display if both the initial and revised RPN have 
+		 been enabled for the project. </p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/sep-fmea-stats-rpn-redux.png" alt="" style="border: none;" border="0" />
+                                                </p>
+                                                <p>The % reduction in the total RPN is calculated as&#160;follows:&#160;</p>
+                                                <p style="text-align: center;"><span style="text-align: center;">(Sum 
+		 of initial RPNs for all causes&#160;– Sum of current RPNs for 
+		 all causes) / Sum of initial RPNs for all causes</span>
+                                                </p>
+                                                <p class="Note"><span style="font-weight: bold; font-style: italic;">Note:</span> 
+		 "Current" always represents the most recently calculated 
+		 metric for the failure cause. If a revised RPN is not calculated, 
+		 the initial RPN is used to represent the "current" risk.</p>
+                                                <p>For example, if your selected FMEA contains three failure causes 
+		 with the following RPNs, the % reduction would be calculated as 
+		 follows: <span style="text-align: center;">(792&#160;– 520) / 
+		 792 x 100 = 34.3%</span></p>
+                                                <table class="simple" cellspacing="0" width="40%">
+                                                    <col width="67" />
+                                                    <col width="67" />
+                                                    <col width="67" />
+                                                    <tr>
+                                                        <th>
+                                                            <p>&#160;</p>
+                                                        </th>
+                                                        <th>
+                                                            <p>Initial RPN</p>
+                                                        </th>
+                                                        <th>
+                                                            <p>Current RPN</p>
+                                                        </th>
+                                                    </tr>
+                                                    <tr>
+                                                        <td>Cause 1</td>
+                                                        <td>512</td>
+                                                        <td>240</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td>Cause 2</td>
+                                                        <td>216</td>
+                                                        <td>216</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td>Cause 
+				 3</td>
+                                                        <td>64</td>
+                                                        <td>64</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td><span style="font-weight: bold;">Total</span>
+                                                        </td>
+                                                        <td><span style="font-weight: bold;">792</span>
+                                                        </td>
+                                                        <td><span style="font-weight: bold;">520</span>
+                                                        </td>
+                                                    </tr>
+                                                </table>
+                                                <h2><a name="Risk_Profiles___Initial_and_Current_Revised_"></a>Risk 
+		 Profiles — Initial and Revised / Current</h2>
+                                                <p>These two stats — 
+		 <span style="font-weight: bold;">Risk Profile (Initial)</span> 
+		 and <span style="font-weight: bold;">Risk Profile (Revised / Current)</span>&#160;— provide a quick overview 
+		 of how many failure causes have been assigned to each risk priority 
+		 level. </p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/sep fmea risk profile.png" alt="" style="border: none;margin-left: 14px;margin-right: 14px;margin-top: 14px;margin-bottom: 14px;" border="0" />
+                                                </p>
+                                                <p>Causes are assigned to risk levels according to the "Highlight 
+		 Priority Based On” setting in the project’s interface style. A 
+		 priority of "unknown" indicates that a relevant risk 
+		 ranking, rating or metric has not been defined for the cause. 
+		 See <a href="viewing_fmeas_in_sep.htm">Viewing FMEAs in SEP</a> 
+		 and <a href="https://help.reliasoft.com/xfmea_rcm23/content/risk_priority_numbers_rpns.htm" target="_blank">RPNs and Related Metrics</a> in the <span class="mc-variable Primary.XFMEAProducts variable">XFMEA/RCM++</span> help.</p>
+                                                <p>To see the change between the initial and the revised / current 
+		 values, enable the <span style="font-weight: bold;">Show trend</span> 
+		 option.</p>
+                                                <h2><a name="Risk_Profile_with_Action_Status"></a>Risk Profile 
+		 with Action Status</h2>
+                                                <p>This matrix provides an alternative to the Risk Profile stats.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/sep fmeas risk w action status.png" alt="" style="border: none;margin-left: 14px;margin-right: 14px;margin-top: 14px;margin-bottom: 14px;" border="0" />
+                                                </p>
+                                                <ul>
+                                                    <li><span style="font-weight: bold;">Causes (Initial)</span> 
+			 - the number of causes with an initial risk that falls within 
+			 each risk priority level.</li>
+                                                    <li><span style="font-weight: bold;">At Least 1 Action </span>- 
+			 the percentage of causes in each risk level with at least 
+			 one assigned action.</li>
+                                                    <li><span style="font-weight: bold;">Actions Closed</span> 
+			 - the percentage of actions assigned to causes in each risk 
+			 level that are closed (completed and not pending approval). 
+			 If this is not 100%, the tile also displays the planned completion 
+			 date for the last open action.</li>
+                                                    <li><span style="font-weight: bold;">Causes (Revised/Current)</span> 
+			 - the number of causes where the revised / current risk falls 
+			 within each risk priority level, along with the percent change 
+			 from the initial risk. The arrow indicates whether this change 
+			 represents an increase or decrease. </li>
+                                                </ul>
+                                                <h2><a name="Risks_and_Actions_by_Period_"></a>Risks and Actions 
+		 by Period</h2>
+                                                <p>This stat allows you to monitor risks and actions for a specified 
+		 date range.</p>
+                                                <p style="text-align: center;">
+                                                    <img src="images/sep fmea risk by period.png" alt="" style="border: none;margin-left: 14px;margin-right: 14px;margin-top: 14px;margin-bottom: 14px;" border="0" />
+                                                </p>
+                                                <ul>
+                                                    <li><span style="font-weight: bold;">New Causes </span>- 
+			 the number of failure causes with a “created date” that falls 
+			 within the period.</li>
+                                                    <li><span style="font-weight: bold;">New Actions</span> 
+			 - the number of actions with a “created date” that falls within 
+			 the period.</li>
+                                                    <li><span style="font-weight: bold;">Actions Due/Overdue</span> 
+			 - the number of actions with a planned completion date that 
+			 falls within the period (“due”) or earlier (“overdue”) and 
+			 no actual completion date.</li>
+                                                    <li>Actions Closed<span style="font-weight: normal;"> 
+			 - the number of actions with an actual completion date that 
+			 falls within the period and that are not “Pending Approval.” 
+			 (See <a href="https://help.reliasoft.com/xfmea_rcm23/content/review_and_approve_actions.htm" style="font-weight: normal;" target="_blank">Review and Approve Actions</a> 
+			 in the help for the desktop applications.)</span></li>
+                                                </ul>
+                                                <p>To select a period, use the <span style="font-weight: bold;">Custom</span> 
+		 or <span style="font-weight: bold;">Preset</span> option in the 
+		 date range chooser (see "<a href="tile_settings_and_features.htm#Selecting_a_Date_Range">Selecting 
+		 a Date Range</a>").</p>
+                                                <p>If you are using the <span style="font-weight: bold;">Preset</span> 
+		 option to specify a date range, you can choose to show the change 
+		 since the last period by enabling the <span style="font-weight: bold;">Show 
+		 trend</span> option in the <span style="font-weight: bold;">Settings</span> 
+		 dialog box. </p>
+                                                <p class="Note"><span style="font-weight: bold; font-style: italic;">Note:</span> 
+		 The “last period” for the trend covers the same interval as the 
+		 one you specify in the date range chooser. For example, if you 
+		 specify a date range of “last 2 months” (such as May–June), the 
+		 tile will show the change in risks and actions since the prior 
+		 2 month period (in this case, March–April). The <span style="font-weight: bold;">Show 
+		 trend</span> option does not apply when you select “custom” dates 
+		 such as 1-Oct-2018 to 31-Dec 31-2018. -Dec 31-2018.</p>
+                                                <!-- closing leftCol div -->
+                                            </div>
+                                            <div class="rightCol" data-mc-conditions="Primary.online_only">
+                                                <h4>Related Topics and Links</h4>
+                                                <ul>
+                                                    <li><a href="fmea_tiles.htm">FMEA 
+			 Tiles</a>
+                                                    </li>
+                                                    <li><a href="failure_causes_grid_tile.htm">Failure 
+			 Causes Grid Tile</a>
+                                                    </li>
+                                                    <li><a href="fmea_stats_grid.htm">FMEA 
+			 Stats Grid Tile</a>
+                                                    </li>
+                                                    <li><a href="fmea_stats_web_summary.htm">FMEA 
+			 Stats (Web Summary)</a>
+                                                    </li>
+                                                </ul>
+                                                <h4>In This Topic</h4>
+                                                <ul>
+                                                    <li><a href="#Failure_Causes">Failure 
+			 Causes</a>
+                                                    </li>
+                                                    <li><a href="#__Analyzed">% Analyzed</a>
+                                                    </li>
+                                                    <li><a href="#Controls___Actions">Controls 
+			 / Actions</a>
+                                                    </li>
+                                                    <li><a href="#All_Records">All Records</a>
+                                                    </li>
+                                                    <li><a href="#__Reduction_in_RPN">% 
+			 Reduction in Total RPN</a>
+                                                    </li>
+                                                    <li><a href="#Risk_Profiles___Initial_and_Current_Revised_">Risk 
+			 Profiles — 
+			 Initial and Revised / Current</a>
+                                                    </li>
+                                                    <li><a href="#Risk_Profile_with_Action_Status">Risk 
+			 Profile with Action Status</a>
+                                                    </li>
+                                                    <li><a href="#Risks_and_Actions_by_Period_">Risks 
+			 and Actions by Period</a>
+                                                    </li>
+                                                </ul>
+                                                <!-- closing rightCol div -->
+                                            </div>
+                                            <!-- closing wrapper div -->
+                                        </div>
+                                    </div>
+                                    <p class="footer-text"><a href="copyright.htm"><span style="text-decoration: none;">© </span><span class="mc-variable Primary.Year variable">2023</span><span style="text-decoration: none;"> </span><span class="mc-variable Primary.Company variable">Hottinger Bruel &amp; Kjaer</span><span style="text-decoration: none;"> All rights reserved.</span></a>
+                                    </p>
+                                    <script type="text/javascript">/*<![CDATA[*/$('a[target="_blank"]').attr("rel", "noopener");/*]]>*/</script>
+                                </div>
+                            </div>
+                        </div>
+                    </div><a data-close="true"></a>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>

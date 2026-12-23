@@ -1,0 +1,1 @@
+define({r:0.5,st:'Stem',n:1,t:[0],m:[],u:['../chapter_toc.htm'],s:['$1','provid'],p:[['$1',18],['configured',14],['in',18],['perpetual',18],['that',14]]});

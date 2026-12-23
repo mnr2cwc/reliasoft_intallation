@@ -1,0 +1,1 @@
+gXMLBuffer ="<?xml version=\"1.0\" encoding=\"utf-8\" ?><data  src=\"toc.js\"  name=\"ReliaSoft Draw\"><item name=\"Introduction\" url=\"Introduction.htm\" /></data>";

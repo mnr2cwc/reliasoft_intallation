@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ppfml version="1.00" project="rsdraw2020" type="4">
+ <windowlist>
+ </windowlist>
+ <contextmap>
+ </contextmap>
+ <topiclist defaulttopic="Introduction.htm">
+  <topic>Angles_Properties.htm
+  </topic>
+  <topic>Draw_Toolbar.htm
+  </topic>
+  <topic>Preferences_Window.htm
+  </topic>
+  <topic>File_Menu.htm
+  </topic>
+  <topic>Example_Editing_a_Line.htm
+  </topic>
+  <topic>Points_Properties.htm
+  </topic>
+  <topic>Zoom_Toolbar.htm
+  </topic>
+  <topic>Help_Menu.htm
+  </topic>
+  <topic>Copyright.htm
+  </topic>
+  <topic>RS_Draw_Menu_Bar.htm
+  </topic>
+  <topic>Example_Drawing_a_Line.htm
+  </topic>
+  <topic>Fill_Properties.htm
+  </topic>
+  <topic>Edit_Toolbar.htm
+  </topic>
+  <topic>Shape_Menu.htm
+  </topic>
+  <topic>RS_Draw_Interface.htm
+  </topic>
+  <topic>Color_Properties.htm
+  </topic>
+  <topic>Lines_Properties.htm
+  </topic>
+  <topic>Standard_Toolbar.htm
+  </topic>
+  <topic>Canvas_Menu.htm
+  </topic>
+  <topic>Introduction.htm
+  </topic>
+  <topic>Text_Properties.htm
+  </topic>
+  <topic>Tool_Options_window.htm
+  </topic>
+  <topic>RS_Draw_Toolbars.htm
+  </topic>
+  <topic>Edit_Menu.htm
+  </topic>
+  <topic>Saving_an_Image.htm
+  </topic>
+ </topiclist>
+ <projectincludes>
+ </projectincludes>
+ <filenamemap>
+  <filenameentry moniker="wh_languagetype">en_US
+  </filenameentry>
+  <filenameentry moniker="startpage">index.htm
+  </filenameentry>
+  <filenameentry moniker="topicpage">index.htm
+  </filenameentry>
+  <filenameentry moniker="keywordinfo">SearchOptions.xml
+  </filenameentry>
+ </filenamemap>
+</ppfml>

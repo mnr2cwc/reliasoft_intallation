@@ -1,0 +1,1 @@
+gXMLBuffer ="<?xml version=\"1.0\" encoding=\"utf-8\" ?><data  src=\"toc.js\"  name=\"Saving an Image\"><item name=\"Saving an Image\" url=\"Saving_an_Image.htm\" /></data>";

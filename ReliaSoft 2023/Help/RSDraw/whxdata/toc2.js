@@ -1,0 +1,1 @@
+gXMLBuffer ="<?xml version=\"1.0\" encoding=\"utf-8\" ?><data  src=\"toc.js\"  name=\"RS Draw Interface\"><item name=\"RS Draw Interface\" url=\"RS_Draw_Interface.htm\" /><book name=\"RS Draw Menu Bar\" src=\"toc3.js\" /><book name=\"RS Draw Toolbars\" src=\"toc4.js\" /></data>";
