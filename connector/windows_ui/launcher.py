@@ -9,12 +9,14 @@ ROOT = Path(__file__).resolve().parent
 
 def find_installation():
     configured = os.environ.get("XFMEA_API_DIR")
+    machine_default = Path(r"C:\Program Files (x86)\ReliaSoft\ReliaSoft 2023")
     if configured:
-        folders = [Path(configured.strip('"'))]
+        folders = [Path(configured.strip('"')), machine_default]
     else:
-        folders = [Path(os.environ[var]) / "ReliaSoft" / "ReliaSoft 2023"
-                   for var in ("ProgramFiles(x86)", "ProgramFiles", "ProgramW6432")
-                   if os.environ.get(var)]
+        folders = [machine_default,
+                   *[Path(os.environ[var]) / "ReliaSoft" / "ReliaSoft 2023"
+                     for var in ("ProgramFiles(x86)", "ProgramFiles", "ProgramW6432")
+                     if os.environ.get(var)]]
     while True:
         for folder in folders:
             if folder.is_absolute() and all((folder / dll).is_file() for dll in

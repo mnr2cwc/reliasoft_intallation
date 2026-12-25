@@ -74,11 +74,9 @@ function Invoke-Statement($request) {
 
 try {
     if ([IntPtr]::Size -ne 4 -or $ProjectId -lt 0 -or ($ProjectId -eq 0 -and $Writable)) { throw 'Invalid host or project' }
-    $dirs = @($env:XFMEA_API_DIR)
-    if (-not $env:XFMEA_API_DIR) {
-        foreach ($root in @(${env:ProgramFiles(x86)}, $env:ProgramFiles, $env:ProgramW6432)) {
-            if ($root) { $dirs += Join-Path $root 'ReliaSoft\ReliaSoft 2023' }
-        }
+    $dirs = @($env:XFMEA_API_DIR, 'C:\Program Files (x86)\ReliaSoft\ReliaSoft 2023')
+    foreach ($root in @(${env:ProgramFiles(x86)}, $env:ProgramFiles, $env:ProgramW6432)) {
+        if ($root) { $dirs += Join-Path $root 'ReliaSoft\ReliaSoft 2023' }
     }
     $install = $dirs | Where-Object {
         $_ -and (Test-Path -LiteralPath (Join-Path $_ 'RSDB.DLL') -PathType Leaf) -and

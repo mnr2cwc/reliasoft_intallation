@@ -87,11 +87,9 @@ try {
     $copy = Join-Path $Folder (([Guid]::NewGuid().ToString('N')) + '.rsr23')
     [IO.File]::Copy($path, $copy, $false)
     $stage = 'finding ReliaSoft 2023'
-    $dirs = @($env:XFMEA_API_DIR)
-    if (-not $env:XFMEA_API_DIR) {
-        foreach ($root in @(${env:ProgramFiles(x86)}, $env:ProgramFiles, $env:ProgramW6432)) {
-            if ($root) { $dirs += Join-Path $root 'ReliaSoft\ReliaSoft 2023' }
-        }
+    $dirs = @($env:XFMEA_API_DIR, 'C:\Program Files (x86)\ReliaSoft\ReliaSoft 2023')
+    foreach ($root in @(${env:ProgramFiles(x86)}, $env:ProgramFiles, $env:ProgramW6432)) {
+        if ($root) { $dirs += Join-Path $root 'ReliaSoft\ReliaSoft 2023' }
     }
     $install = $dirs | Where-Object {
         $_ -and (Test-Path -LiteralPath (Join-Path $_ 'RSDB.DLL') -PathType Leaf) -and
