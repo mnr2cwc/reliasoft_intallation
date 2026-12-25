@@ -18,7 +18,7 @@ To distribute locally, build once from the same directory, then install the whee
 
 ```powershell
 python -m pip wheel --no-deps --wheel-dir .\connector\dist .\connector
-python -m pip install .\connector\dist\xfmea_connector-0.3.0-py3-none-any.whl
+python -m pip install .\connector\dist\xfmea_connector-0.3.1-py3-none-any.whl
 ```
 
 On Linux, sample reads and staged copy tests require `python -m pip install "./connector[offline]"` and the verified Jackcess libraries. Run `python -m xfmea_jet` once to fetch the pinned JARs. The supplied sample uses test user 1 for offline edits. Windows uses the authenticated account.
@@ -111,6 +111,8 @@ New non-items require a description. Ratings must exist on the project's scale. 
 ## Error handling
 
 Catch exceptions outside the context to discard uncommitted work. If handling an input error within a Windows session, check `needs_rollback` before continuing. For example, a stale expected value raises `ConflictError` before the edit starts.
+
+At the start of each Windows write transaction, the connector compares the cached analysis and record rows with the database. If they changed, roll back and review the refreshed project before editing again. A failed pre-commit check also requires rollback. If rollback or the subsequent reload fails, the session closes. Let the error leave the context and inspect the file before reopening it.
 
 - `RecordNotFoundError` and `AmbiguousMatchError` distinguish missing records from duplicate matches.
 - `ValidationError` covers invalid fields and relationships. Its subclasses include `ConflictError` and `DependencyError`.

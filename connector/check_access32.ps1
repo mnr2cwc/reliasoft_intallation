@@ -78,6 +78,7 @@ for ($i = 0; $i -lt $providers.Count; $i++) {
     }
     if (Test-EffectCopy $providers[$i] $path) {
         Write-Host "PASS 32-bit $($providers[$i]) read, edited and reopened the temporary effect."
+        [IO.File]::WriteAllText((Join-Path $Folder 'OLEDB.passed'), 'PASS')
         exit 0
     }
 }

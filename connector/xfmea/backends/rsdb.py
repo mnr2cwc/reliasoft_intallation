@@ -1,8 +1,10 @@
 """Parameterized Windows RSDB queries and transaction-aware table cache."""
 from datetime import datetime, timezone
+from operator import itemgetter
 
 from xfmea_standard import _COLUMNS
 from xfmea_write import _HISTORY, _one
+from ..exceptions import ConflictError
 from ..services.hierarchy import _EXTERNAL_FIELDS
 from ..services.schema import _TABLES, _assemble
 
@@ -112,9 +114,19 @@ class _Store:
         return False
 
     def begin(self):
-        if not self.pending:
-            self.connection.request("begin")
-            self.pending = True
+        if self.pending:
+            return False
+        self.connection.request("begin")
+        self.pending = True
+        # Compare raw rows before the first write can overwrite a newer value or
+        # delete a newly linked record. Public records omit some dependency fields.
+        for table, key in _KEYS.items():
+            if table == "rsNextID" or table not in self.tables:
+                continue
+            by_id = itemgetter(key)
+            if sorted(self.tables[table], key=by_id) != sorted(self._load(table), key=by_id):
+                raise ConflictError(f"{table} changed since loading. Roll back and review.")
+        return True
 
     def delete(self, name, row):
         key = _KEYS[name]

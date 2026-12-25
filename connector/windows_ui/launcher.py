@@ -41,10 +41,13 @@ def main():
         print("Creating a private Python environment in the extracted folder...")
         subprocess.run([sys.executable, "-I", "-m", "venv", ".venv"], check=True)
     print("Checking local packages...")
+    connectors = list((ROOT / "wheels").glob("xfmea_connector-*-py3-none-any.whl"))
+    if len(connectors) != 1:
+        raise SystemExit("Expected one connector wheel. Extract the complete ZIP into a new folder.")
     pip = [str(python), "-I", "-m", "pip", "--isolated", "--disable-pip-version-check"]
     subprocess.run([*pip, "install", "--no-index", "--no-cache-dir", "--only-binary=:all:",
                     "--find-links=wheels", "-r", "app/requirements-ui.txt",
-                    "xfmea-connector==0.3.0", "--quiet"], check=True)
+                    str(connectors[0]), "--quiet"], check=True)
     subprocess.run([*pip, "check"], check=True)
     print("Keep this window open. Press Ctrl+C to stop the app.")
     return subprocess.call([str(python), "-I", "-m", "streamlit", "run", "app/streamlit_app.py",

@@ -86,15 +86,19 @@ class ProjectSession(KeyedEditor):
         if not self._store.pending:
             return
         # Check links and counters before the irreversible commit as well as after.
-        expected = self._records
-        check = _Store(self._conn, self._project_id)
-        if check.records() != expected:
-            raise SessionError("Database read-back differs from the project session")
         assert self._editor is not None
+        expected = self._records
         counters = self._editor._counters.copy()
-        if counters:
+        check = _Store(self._conn, self._project_id)
+        try:
+            if check.records() != expected:
+                raise SessionError("Database read-back differs from the project session")
             Editor(check, self._project_id, self.user_id, expected)
             self._verify_counters(check, counters)
+        except Exception:
+            # A caught verification failure must not be retried on context exit.
+            self._editor._failed = True
+            raise
         try:
             self._conn.request("commit")
         except Exception as exc:
@@ -115,10 +119,13 @@ class ProjectSession(KeyedEditor):
         """Discard pending changes and keep earlier commits."""
         if self._closed or not self._writable:
             raise SessionError("No writable session")
+        # The old cache is unsafe if either the acknowledgement or reload fails.
+        self._closed = True
         if self._store.pending:
             self._conn.request("rollback")
             self._store.pending = False
         self._reload()
+        self._closed = False
 
 
 @contextmanager
@@ -176,6 +183,8 @@ def session(source, project_id, *, output=None, in_place=False):
                 project = ProjectSession(connection, project_id, writable)
                 try:
                     yield project
+                    if project._closed:
+                        raise SessionError("Project session closed after a transaction failure")
                     if in_place:
                         if project.pending:
                             connection.request("rollback")

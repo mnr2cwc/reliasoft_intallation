@@ -7,6 +7,7 @@ import unittest
 from unittest.mock import patch
 
 from verify_hierarchy import build, check
+from xfmea import ConflictError, DependencyError, SessionError
 from xfmea_project import list_projects, open_project, _DEFAULTS, _TABLES
 from xfmea_structure import _INCOMING, _LINKS, _SHARED
 from xfmea_rsdb import _COLS, _HISTORY, _NULLS
@@ -334,6 +335,50 @@ class SessionTests(unittest.TestCase):
             pass
         self.assertEqual(self.output.read_bytes(), b"keep")
 
+    def test_failed_rollback_cannot_auto_commit_on_exit(self):
+        with self.assertRaisesRegex(SessionError, "closed"), self.edit() as p:
+            p.update("item", 1, name="Discard")
+            with patch.object(self.backend, "request", side_effect=TimeoutError("lost")):
+                with self.assertRaises(TimeoutError):
+                    p.rollback()
+        self.assertNotIn("commit", self.backend.calls)
+        self.assertFalse(self.output.exists())
+
+    def test_failed_reload_after_rollback_invalidates_cached_records(self):
+        with self.assertRaisesRegex(SessionError, "closed"), self.edit() as p:
+            p.update("item", 1, name="Discard")
+            with patch.object(p, "_reload", side_effect=RuntimeError("reload failed")):
+                with self.assertRaisesRegex(RuntimeError, "reload failed"):
+                    p.rollback()
+            self.assertFalse(p.pending)
+            with self.assertRaisesRegex(SessionError, "closed"):
+                p.get("item", 1)
+        self.assertFalse(self.output.exists())
+
+    def test_update_only_commit_checks_analysis_links_before_saving(self):
+        with self.edit() as p:
+            p.update("effect", 1, description="Discard")
+            self.backend.db.execute("UPDATE fmHierarchyAnalysis SET IsLinked=1")
+            with self.assertRaisesRegex(ValueError, "Linked"):
+                p.commit()
+            self.assertTrue(p.needs_rollback)
+            p.rollback()
+            self.assertEqual(p.get("effect", 1)["description"], "Effect 1")
+        self.assertNotIn("commit", self.backend.calls)
+        self.assertFalse(self.output.exists())
+
+    def test_stale_session_cannot_overwrite_newer_value(self):
+        with self.edit() as p:
+            self.backend.db.execute("UPDATE fmHierarchy SET Nm='Newer' WHERE HID=1")
+            self.backend.db.commit()
+            with self.assertRaises(ConflictError):
+                p.update("item", 1, name="Stale edit", expected={"name": "System 1"})
+            self.assertTrue(p.needs_rollback)
+            p.rollback()
+            self.assertEqual(p.get("item", 1)["name"], "Newer")
+        self.assertNotIn("write", self.backend.calls)
+        self.assertFalse(self.output.exists())
+
     def test_project_guards_and_mismatch(self):
         with self.assertRaisesRegex(RuntimeError, "read-back"):
             with self.edit() as p:
@@ -518,6 +563,38 @@ class SessionTests(unittest.TestCase):
             p.rollback()
             self.assertEqual(p.get("cause", 1)["description"], "Cause 1")
             self.assertNotIn("write", self.backend.calls)
+
+    def test_recheck_cached_link_before_delete(self):
+        with self.edit() as p:
+            self.assertTrue(p.preview_delete("cause", 1)["can_delete"])
+            self.backend.db.execute("UPDATE fmCause SET MirrorGroupID=2")
+            self.backend.db.commit()
+            with self.assertRaises(ConflictError):
+                p.delete("cause", 1)
+            p.rollback()
+            self.assertFalse(p.preview_delete("cause", 1)["can_delete"])
+        self.assertNotIn("write", self.backend.calls)
+
+    def test_recheck_branch_move_after_transaction_begins(self):
+        original = self.backend.request
+
+        def change(op, **kwargs):
+            result = original(op, **kwargs)
+            if op == "begin":
+                self.backend.db.execute("INSERT INTO fmActionRelation(CauseID) VALUES(1)")
+            return result
+
+        with self.edit() as p:
+            destination = p.add("item", name="Destination")
+            p.commit()
+            writes = self.backend.calls.count("write")
+            with patch.object(self.backend, "request", change):
+                with self.assertRaisesRegex(DependencyError, "fmActionRelation"):
+                    p.move("function", 1, parent_id=destination)
+            self.assertTrue(p.needs_rollback)
+            self.assertEqual(self.backend.calls.count("write"), writes)
+            p.rollback()
+            self.assertEqual(p.get("function", 1)["parent_id"], 1)
 
     def test_interrupted_branch_move_requires_rollback(self):
         with self.edit() as p:

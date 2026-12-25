@@ -11,15 +11,16 @@ import check_access
 
 
 class HelperTests(unittest.TestCase):
-    def simulate(self, outcomes):
+    def simulate(self, outcomes, *, rsdb=True):
         calls = []
         folders = []
 
         def run(command, timeout, check):
             self.assertEqual(timeout, 90)
             self.assertFalse(check)
-            folder, mode = Path(command[-2]), command[-1]
-            self.assertEqual((folder / check_access.SAMPLE).read_bytes(), b"demo")
+            folder, mode = (Path(command[-2]), command[-1]) if rsdb else (Path(command[-1]), "OLEDB")
+            sample = check_access.SAMPLE if rsdb else "sample0.mdb"
+            self.assertEqual((folder / sample).read_bytes(), b"demo")
             folders.append(folder)
             calls.append(mode)
             code, passed = outcomes[mode]
@@ -36,13 +37,18 @@ class HelperTests(unittest.TestCase):
             log = StringIO()
             with patch.dict("os.environ", {"SystemRoot": root}), \
                     patch.object(subprocess, "run", side_effect=run), redirect_stdout(log):
-                status = check_access.test_windows_helper(b"demo", rsdb=True)
+                status = check_access.test_windows_helper(b"demo", rsdb=rsdb)
         self.assertTrue(all(not folder.exists() for folder in folders))
         return status, calls, log.getvalue()
 
     def test_two_independent_successes(self):
         status, calls, _ = self.simulate({"Repository": (0, True), "RSDB": (0, True)})
         self.assertEqual((status, calls), (0, ["Repository", "RSDB"]))
+
+    def test_oledb_requires_explicit_success(self):
+        for passed, expected in ((False, 2), (True, 0)):
+            status, calls, _ = self.simulate({"OLEDB": (0, passed)}, rsdb=False)
+            self.assertEqual((status, calls), (expected, ["OLEDB"]))
 
     def test_early_exit_is_incomplete(self):
         status, calls, log = self.simulate({"Repository": (0, False)})

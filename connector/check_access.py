@@ -92,7 +92,7 @@ def test_windows_helper(data, *, rsdb=False):
                 return 1
             # Some .NET applications terminate their host with status zero.
             # Accept success only after the last verification and cleanup ran.
-            if rsdb and not (Path(folder) / f"{mode}.passed").exists():
+            if not (Path(folder) / f"{mode}.passed").exists():
                 print(f"INCOMPLETE {mode} exited without confirming success.")
                 return 2
         return 0

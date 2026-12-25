@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "xfmea-connector"
-version = "0.3.0"
+version = "0.3.1"
 description = "Read and edit offline XFMEA 2023 Standard FMEA test copies"
 requires-python = ">=3.11"
 dynamic = ["optional-dependencies"]

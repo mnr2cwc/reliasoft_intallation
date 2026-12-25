@@ -272,6 +272,11 @@ class Editor(KeyedEditor):
             if refs:
                 raise DependencyError("Unsupported move with links to " + ", ".join(refs))
         self._begin()
+        if branch and self._store.begin():
+            # External references can change between the preview and transaction.
+            refs = blockers(self._store, _TABLES, branch, deleting=False)
+            if refs:
+                raise DependencyError("Move dependencies changed. Roll back and review " + ", ".join(refs))
         if branch and kind != "item":
             assert parent is not None
             if kind == "function":

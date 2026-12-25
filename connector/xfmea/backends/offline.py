@@ -48,7 +48,7 @@ class _JetStore:
 
     def begin(self):
         # The offline editor already owns an isolated staging file.
-        pass
+        return False
 
     def delete(self, name, row):
         self.getTable(name).deleteRow(row)
