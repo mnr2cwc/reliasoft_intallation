@@ -2,6 +2,8 @@ from importlib.util import find_spec
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
+from types import SimpleNamespace
+from unittest.mock import patch
 
 from example_fmea import create_example, edit_example
 from test_xfmea_standard import SAMPLE
@@ -14,6 +16,10 @@ from xfmea_write import _digest
 @unittest.skipUnless(SAMPLE.is_file() and find_spec("access_parser"), "Requires standard sample")
 class ProjectTests(unittest.TestCase):
     def setUp(self):
+        # These tests exercise Jackcess even on Windows. Keep the real platform
+        # for JPype and all other libraries, including Windows JVM discovery.
+        for module in ("xfmea.backends", "example_fmea", "verify_hierarchy", "verify_keys", "verify_structure"):
+            self.enterContext(patch(module + ".sys", SimpleNamespace(platform="offline")))
         directory = TemporaryDirectory()
         self.addCleanup(directory.cleanup)
         self.target = Path(directory.name) / "output.rsr23"

@@ -33,9 +33,11 @@ def main():
     os.chdir(ROOT)
     if not (ROOT / "app" / "streamlit_app.py").is_file():
         raise SystemExit("Extract the complete ZIP into a local folder before starting.")
-    folder = find_installation()
-    print("ReliaSoft folder", folder)
-    os.environ["XFMEA_API_DIR"] = str(folder)
+    tests = sys.argv[1:] == ["--tests"]
+    if not tests:
+        folder = find_installation()
+        print("ReliaSoft folder", folder)
+        os.environ["XFMEA_API_DIR"] = str(folder)
     python = ROOT / ".venv" / "Scripts" / "python.exe"
     if not python.is_file():
         print("Creating a private Python environment in the extracted folder...")
@@ -47,8 +49,13 @@ def main():
     pip = [str(python), "-I", "-m", "pip", "--isolated", "--disable-pip-version-check"]
     subprocess.run([*pip, "install", "--no-index", "--no-cache-dir", "--only-binary=:all:",
                     "--find-links=wheels", "-r", "app/requirements-ui.txt",
+                    *(["-r", "app/requirements-write.txt"] if tests else []),
                     str(connectors[0]), "--quiet"], check=True)
     subprocess.run([*pip, "check"], check=True)
+    if tests:
+        os.environ["XFMEA_JARS"] = str(ROOT / "jars")
+        print("Running automated tests on temporary copies and simulated Windows sessions...", flush=True)
+        return subprocess.call([str(python), "-I", "run_tests.py"])
     print("Keep this window open. Press Ctrl+C to stop the app.")
     return subprocess.call([str(python), "-I", "-m", "streamlit", "run", "app/streamlit_app.py",
                             "--server.address=127.0.0.1", "--browser.serverAddress=127.0.0.1",
@@ -61,6 +68,6 @@ if __name__ == "__main__":
     try:
         sys.exit(main())
     except KeyboardInterrupt:
-        print("Stopped.")
+        sys.exit("Stopped.")
     except (OSError, subprocess.CalledProcessError) as error:
         sys.exit(str(error))

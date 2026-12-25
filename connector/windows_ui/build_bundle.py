@@ -13,16 +13,30 @@ def build(wheels: Path, destination: Path) -> None:
         version = tomllib.load(metadata)["project"]["version"]
     connector_wheel = f"xfmea_connector-{version}-py3-none-any.whl"
     sources = {
+        "Run Unit Tests.cmd": HERE / "tests.cmd",
+        "run_tests.py": HERE / "run_tests.py",
+        "RSDatabase1.rsr23": CONNECTOR.parent / "RSDatabase1.rsr23",
         "Start XFMEA.cmd": HERE / "start.cmd",
         "launcher.py": HERE / "launcher.py",
         "README.txt": HERE / "README.txt",
         "RSDatabase1-Phase3.rsr23": CONNECTOR.parent / "RSDatabase1-Phase3.rsr23",
         "wheels/" + connector_wheel: CONNECTOR / "dist" / connector_wheel,
     }
-    for name in ("connector_checks.py", "streamlit_app.py", "ui_style.py", "requirements-ui.txt"):
+    for name in ("connector_checks.py", "streamlit_app.py", "ui_style.py", "requirements-ui.txt",
+                 "requirements-write.txt", "requirements-jet.txt", "requirements-standard.txt",
+                 "check_access.py", "check_access32.ps1", "check_rsdb32.ps1", "example_fmea.py",
+                 "verify_hierarchy.py", "verify_keys.py", "verify_structure.py", "examples/pump_import.py",
+                 "windows_ui/build_bundle.py"):
         sources["app/" + name] = CONNECTOR / name
-    if not list(wheels.glob("streamlit-1.69.0-*.whl")):
-        raise ValueError("Supply the Windows wheels directory")
+    for test in CONNECTOR.glob("test_*.py"):
+        sources["app/" + test.name] = test
+    for jar in (wheels.parent / "jars").glob("*.jar"):
+        sources["jars/" + jar.name] = jar
+    for package in ("streamlit-1.69.0", "access_parser", "jpype1", "jdk4py"):
+        if not list(wheels.glob(package + "-*.whl")):
+            raise ValueError(f"Missing Windows wheel for {package}")
+    if not any(name.startswith("jars/") for name in sources):
+        raise ValueError("Supply the Jackcess jars in a jars folder beside wheels")
     for wheel in sorted(wheels.glob("*.whl")):
         # A reused dependency folder may include the connector from an older ZIP.
         if wheel.name.lower().startswith("xfmea_connector-"):

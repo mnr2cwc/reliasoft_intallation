@@ -1,6 +1,6 @@
 from importlib.util import find_spec
 from pathlib import Path
-import sys
+from types import SimpleNamespace
 import unittest
 from unittest.mock import patch
 
@@ -46,10 +46,11 @@ class WindowsChecks(FileSessionCase):
         self.assertIn("No edit access", checks[1].detail)
 
 
-@unittest.skipUnless(find_spec("streamlit") and find_spec("access_parser") and sys.platform != "win32",
+@unittest.skipUnless(find_spec("streamlit") and find_spec("access_parser"),
                      "Requires optional Streamlit and offline sample reader")
 class StreamlitTests(unittest.TestCase):
     def test_select_search_and_switch(self):
+        self.enterContext(patch("xfmea.backends.sys", SimpleNamespace(platform="offline")))
         from streamlit.testing.v1 import AppTest
         root = Path(__file__).resolve().parent
         app = AppTest.from_file(str(root / "streamlit_app.py"), default_timeout=30).run()

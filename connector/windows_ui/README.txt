@@ -1,6 +1,16 @@
 XFMEA Connector | Windows test workspace
 
-Requirements
+Automated tests
+  Extract the entire ZIP to a new local folder. Double-click Run Unit Tests.cmd.
+  Only 64-bit Windows and x64 Python 3.12 with venv and pip are required.
+  The launcher installs the bundled test dependencies into .venv, including
+  a private Java runtime. No system Java installation or network is needed.
+  Keep both sample databases closed. Tests use temporary copies and simulate
+  Windows RSDB sessions. The console shows each result and stays open.
+  Expect 85 tests and OK. Skips count as an incomplete run.
+  For a live ReliaSoft test, use Start XFMEA.cmd and Run checks as described below.
+
+Requirements for the live checks
   64-bit Windows with x64 Python 3.12, including venv and pip
   Installed and licensed ReliaSoft 2023, with access to the test project
   Your workplace policy must permit the 32-bit Windows PowerShell worker
